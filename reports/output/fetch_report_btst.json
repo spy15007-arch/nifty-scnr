@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28 15:03 IST",
+ "at": "2026-11-29 15:03 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 495,
@@ -9,7 +9,7 @@
  "route": "candles",
  "scan": "btst",
  "scored": 488,
- "seconds": 1029,
+ "seconds": 1039,
  "store": {
   "cooldowns": 0,
   "errors": [],
@@ -18,11 +18,11 @@
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "EMBASSY",
-   "HFCL",
    "BIRET",
-   "STLTECH",
    "HEGRAPHITE",
+   "STLTECH",
+   "HFCL",
+   "EMBASSY",
    "BAGMANE"
   ],
   "not_found_n": 6,
@@ -31,15 +31,15 @@
    "calls": 513,
    "rate_limited": 18,
    "refused": 18,
-   "slowed_calls": 152,
-   "slowest_calls": 152,
+   "slowed_calls": 151,
+   "slowest_calls": 151,
    "wait_now_s": 2.5
   },
   "recovered": 0,
   "refused": [],
   "refused_n": 0,
   "requested": 501,
-  "seconds": 1029,
+  "seconds": 1039,
   "stopped": ""
  }
 }
