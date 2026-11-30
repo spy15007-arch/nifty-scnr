@@ -1,35 +1,27 @@
-# 🌙 BTST scan - Sun 29 Nov 2026, 3:03 PM IST
+# 🌙 BTST scan - Mon 30 Nov 2026, 2:46 PM IST
 
-*Based on the close of Fri 27 Nov 2026*
+*Live prices at 2:46 PM IST (today's volume projected to a full day)*
 
-**Market:** 🧭 🟢 Bullish · Nifty -1.1% last session · global supportive
+**Market:** 🧭 🟢 Bullish · Nifty +1.3% today · global supportive
 
 **Breadth:** 58% of liquid stocks are above their 50-day average (mixed)
 
-*Funnel: 495 stocks checked → 3 fresh breakouts + 82 about to break → 55 in the top half by quality → 0 listed, 55 already on the list*
+*Quick check of last night's 150-stock watchlist (27 Nov close) with live quotes; breadth is as of that close*
+
+*Funnel: 150 stocks checked → 9 fresh breakouts + 77 about to break → 65 in the top half by quality → 6 listed, 59 already on the list*
 
 | # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
 | :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| - | No new pick | - | - | - | - | - | - |
+| 1 | **INOXINDIA** 💪 | 👀 At the breakout level (volume not confirmed yet) | 56 | Buy at 2,229.45 (GTT / stop-limit buy order; skip if it opens above 2,296.30) | 2,016.30 (-9.6%) | 19.1% | 40% |
+| 2 | **GRASIM** | 👀 About to break out (2.7% below the 50-day high) | 86 | Buy at 3,256.50 (GTT / stop-limit buy order; skip if it opens above 3,354.15) | 3,067.05 (-5.8%) | 11.6% | 55% |
+| 3 | **NTPC** | 👀 About to break out (2.6% below the 50-day high) | 78 | Buy at 334.55 (GTT / stop-limit buy order; skip if it opens above 344.55) | 317.90 (-5.0%) | 9.9% | 59% |
+| 4 | **ABB** | 👀 About to break out (2.6% below the 50-day high) | 63 | Buy at 7,420.35 (GTT / stop-limit buy order; skip if it opens above 7,642.95) | 6,927.95 (-6.6%) | 13.3% | 39% |
+| 5 | **JSWCEMENT** | 👀 About to break out (0.5% below the 50-day high) | 59 | Buy at 128.20 (GTT / stop-limit buy order; skip if it opens above 132.00) | 121.05 (-5.5%) | 11.1% | 50% |
+| 6 | **BALKRISIND** | 👀 About to break out (1.7% below the 50-day high) | 54 | Buy at 2,440.40 (GTT / stop-limit buy order; skip if it opens above 2,513.60) | 2,287.35 (-6.3%) | 12.5% | 59% |
 
 *💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
 
-**Earlier picks, still strong** (picked before, order still waiting - no new order):
-
-- **RUBICON** 💪 - picked 2026-11-27, buy at 1,884.30 (order still waiting, valid 5 more sessions), quality 61/100, profit marks 2,088.70 · 2,293.05 · 2,497.45
-- **LICI** - picked 2026-11-20, buy at 418.65 (order still waiting, valid 1 more session), quality 90/100, profit marks 442.55 · 466.40 · 490.25
-- **POWERGRID** - picked 2026-11-20, buy at 274.60 (order still waiting, valid 1 more session), quality 78/100, profit marks 290.95 · 307.25 · 323.55
-- **ANTHEM** - picked 2026-11-27, buy at 995.95 (order still waiting, valid 5 more sessions), quality 70/100, profit marks 1,062.95 · 1,129.95 · 1,196.90
-- **STARHEALTH** - picked 2026-11-27, buy at 582.30 (order still waiting, valid 5 more sessions), quality 66/100, profit marks 624.35 · 666.40 · 708.45
-- **RKFORGE** - picked 2026-11-27, buy at 805.65 (order still waiting, valid 5 more sessions), quality 65/100, profit marks 881.10 · 956.55 · 1,032.00
-- **HAL** - picked 2026-11-27, buy at 5,158.30 (order still waiting, valid 5 more sessions), quality 62/100, profit marks 5,476.35 · 5,794.40 · 6,112.45
-- **HINDUNILVR** - picked 2026-11-27, buy at 2,175.05 (order still waiting, valid 5 more sessions), quality 60/100, profit marks 2,290.45 · 2,405.85 · 2,521.25
-- **PRIVISCL** - picked 2026-11-23, buy at 3,712.45 (order still waiting, valid 2 more sessions), quality 57/100, profit marks 4,011.10 · 4,309.70 · 4,608.35
-- **AETHER** - picked 2026-11-27, buy at 1,817.75 (order still waiting, valid 5 more sessions), quality 56/100, profit marks 1,998.05 · 2,178.35 · 2,358.65
-- **MRF** - picked 2026-11-26, buy at 131,963.40 (order still waiting, valid 4 more sessions), quality 55/100, profit marks 137,990.90 · 144,018.35 · 150,045.80
-- **ICICIGI** - picked 2026-11-20, buy at 1,789.60 (order still waiting, valid 1 more session), quality 54/100, profit marks 1,893.45 · 1,997.25 · 2,101.05
-
-Already on your list (not repeated): 360ONE, ACUTAAS, AETHER, ANANDRATHI, ANTHEM, APOLLOHOSP, CIPLA, CRAFTSMAN, CUPID, DELHIVERY, DIVISLAB, DLF, DRREDDY, GLAND, GLENMARK, HAL, HDFCAMC, HDFCBANK, HEROMOTOCO, HINDUNILVR
+Already on your list (not repeated): SBILIFE, 360ONE, TORNTPHARM, GLENMARK, NAVINFLUOR, BEL, CUPID, MANKIND, ANTHEM, MCX, PRIVISCL, SAGILITY, LAURUSLABS, DLF, ANURAS, ANANDRATHI, RELIANCE, ACUTAAS, PERSISTENT, HDFCBANK
 
 ---
 *Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*

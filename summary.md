@@ -1,4 +1,36 @@
 <!-- scan-section -->
+# 🌙 BTST scan - Mon 30 Nov 2026, 2:46 PM IST
+
+*Live prices at 2:46 PM IST (today's volume projected to a full day)*
+
+**Market:** 🧭 🟢 Bullish · Nifty +1.3% today · global supportive
+
+**Breadth:** 58% of liquid stocks are above their 50-day average (mixed)
+
+*Quick check of last night's 150-stock watchlist (27 Nov close) with live quotes; breadth is as of that close*
+
+*Funnel: 150 stocks checked → 9 fresh breakouts + 77 about to break → 65 in the top half by quality → 6 listed, 59 already on the list*
+
+| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
+| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
+| 1 | **INOXINDIA** 💪 | 👀 At the breakout level (volume not confirmed yet) | 56 | Buy at 2,229.45 (GTT / stop-limit buy order; skip if it opens above 2,296.30) | 2,016.30 (-9.6%) | 19.1% | 40% |
+| 2 | **GRASIM** | 👀 About to break out (2.7% below the 50-day high) | 86 | Buy at 3,256.50 (GTT / stop-limit buy order; skip if it opens above 3,354.15) | 3,067.05 (-5.8%) | 11.6% | 55% |
+| 3 | **NTPC** | 👀 About to break out (2.6% below the 50-day high) | 78 | Buy at 334.55 (GTT / stop-limit buy order; skip if it opens above 344.55) | 317.90 (-5.0%) | 9.9% | 59% |
+| 4 | **ABB** | 👀 About to break out (2.6% below the 50-day high) | 63 | Buy at 7,420.35 (GTT / stop-limit buy order; skip if it opens above 7,642.95) | 6,927.95 (-6.6%) | 13.3% | 39% |
+| 5 | **JSWCEMENT** | 👀 About to break out (0.5% below the 50-day high) | 59 | Buy at 128.20 (GTT / stop-limit buy order; skip if it opens above 132.00) | 121.05 (-5.5%) | 11.1% | 50% |
+| 6 | **BALKRISIND** | 👀 About to break out (1.7% below the 50-day high) | 54 | Buy at 2,440.40 (GTT / stop-limit buy order; skip if it opens above 2,513.60) | 2,287.35 (-6.3%) | 12.5% | 59% |
+
+*💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
+
+Already on your list (not repeated): SBILIFE, 360ONE, TORNTPHARM, GLENMARK, NAVINFLUOR, BEL, CUPID, MANKIND, ANTHEM, MCX, PRIVISCL, SAGILITY, LAURUSLABS, DLF, ANURAS, ANANDRATHI, RELIANCE, ACUTAAS, PERSISTENT, HDFCBANK
+
+---
+*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
+
+*Record since 21 Oct: 9 sold, 0% won, average -1.05R (-7.4% per trade after costs) - too few to judge yet (need 30+)
+Open now: 56 of 98 up, average +2.7% after costs (not final)*
+
+<!-- scan-section -->
 # 🌙 BTST scan - Sun 29 Nov 2026, 3:03 PM IST
 
 *Based on the close of Fri 27 Nov 2026*
@@ -1184,35 +1216,3 @@ BPCL 324.70 · NTPC 338.20
 
 *Record since 21 Oct: 4 sold, 0% won, average -1.05R (-7.5% per trade after costs) - too few to judge yet (need 30+)
 Open now: 46 of 71 up, average +2.9% after costs (not final)*
-
-<!-- scan-section -->
-# 🌙 BTST scan - Mon 16 Nov 2026, 2:46 PM IST
-
-*Live prices at 2:46 PM IST (today's volume projected to a full day)*
-
-**Market:** 🧭 🟢 Bullish · Nifty +0.3% today · global neutral
-
-**Breadth:** 59% of liquid stocks are above their 50-day average (mixed)
-
-*Quick check of last night's 150-stock watchlist (13 Nov close) with live quotes; breadth is as of that close*
-
-*Funnel: 150 stocks checked → 2 fresh breakouts + 62 about to break → 52 in the top half by quality → 1 listed, 51 already on the list*
-
-| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
-| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **ASIANPAINT** | 👀 About to break out (1.5% below the 50-day high) | 64 | Buy at 2,624.65 (GTT / stop-limit buy order; skip if it opens above 2,703.35) | 2,446.00 (-6.8%) | 13.6% | 52% |
-
-**Earlier picks, still strong** (picked before, order still waiting - no new order):
-
-- **ADANIENSOL** - picked 2026-11-13, buy at 1,483.00 (order still waiting, valid 5 more sessions), quality 84/100, profit marks 1,597.25 · 1,711.50 · 1,825.75
-- **CHOLAFIN** - picked 2026-11-12, buy at 1,873.15 (order still waiting, valid 4 more sessions), quality 72/100, profit marks 2,012.35 · 2,151.55 · 2,290.75
-- **VBL** - picked 2026-11-09, buy at 445.25 (order still waiting, valid 2 more sessions), quality 68/100, profit marks 480.65 · 516.00 · 551.35
-- **STARHEALTH** - picked 2026-11-08, buy at 589.20 (order still waiting, valid 1 more session), quality 68/100, profit marks 642.95 · 696.65 · 750.35
-
-Already on your list (not repeated): BAJFINANCE, NYKAA, BSE, BHARTIARTL, RELIANCE, MAHABANK, SBIN, GAIL, CHOLAFIN, UNIONBANK, KOTAKBANK, INDUSTOWER, ANGELONE, GLAND, ANANDRATHI, MCX, RADICO, FEDERALBNK, INDHOTEL, DLF
-
----
-*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
-
-*Record since 21 Oct: 4 sold, 0% won, average -1.05R (-7.5% per trade after costs) - too few to judge yet (need 30+)
-Open now: 46 of 68 up, average +3.4% after costs (not final)*
