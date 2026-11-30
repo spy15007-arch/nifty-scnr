@@ -1,68 +1,81 @@
-📈 <b>SWING SCAN</b> · Fri 27 Nov · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty -1.1% today · global hostile
-📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Mon 30 Nov · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +1.4% today · global neutral
+📊 <b>BREADTH</b> 61% (stocks above their 50-day average) - healthy market
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>GRASIM</b> 👀 · Quality 81/100 · picked 30 Nov
+Buy at <b>3,256.50</b> · order valid 5 more sessions
+Profit marks 3,445.95 · 3,635.35 · 3,824.75
+<b>RKFORGE</b> 👀 · Quality 69/100 · picked 27 Nov
+Buy at <b>805.65</b> · order valid 4 more sessions
+Profit marks 881.10 · 956.55 · 1,032.00
+<b>IDFCFIRSTB</b> 👀 · Quality 66/100 · picked 25 Nov
+Buy at <b>89.80</b> · order valid 2 more sessions
+Profit marks 96.10 · 102.40 · 108.70
++2 more earlier picks also still qualify (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. RUBICON</b> 👀 About to break out (0.6% below the 50-day high) · Quality 61/100
-Buy at <b>1,884.30</b> · skip if it opens above 1,940.80
-Stop <b>1,679.90</b> (-10.8%) · trail 21.7%
-Profit marks 2,088.70 · 2,293.05 · 2,497.45
-💪 strong uptrend · strong 12-mo return · near 52-wk high · delivery ~50%
-⚠️ Already spiked 9% in 5 days - buy in continuation, not on a dip
+<b>1. LUPIN</b> 👀 About to break out (1.1% below the 50-day high) · Quality 58/100 · Pharma
+Buy at <b>2,139.30</b> · skip if it opens above 2,203.45
+Stop <b>2,025.10</b> (-5.3%) · trail 10.7%
+Profit marks 2,253.50 · 2,367.65 · 2,481.85
+low volatility · very liquid · delivery ~55%
 
-<b>2. RKFORGE</b> 👀 About to break out (2.8% below the 50-day high) · Quality 65/100
-Buy at <b>805.65</b> · skip if it opens above 829.80
-Stop <b>730.20</b> (-9.4%) · trail 18.7%
-Profit marks 881.10 · 956.55 · 1,032.00
-near 52-wk high · 200-day trend rising · delivery ~48%
+<b>2. VBL</b> 👀 About to break out (1.0% below the 50-day high) · Quality 58/100 · FMCG
+Buy at <b>445.25</b> · skip if it opens above 458.60
+Stop <b>419.50</b> (-5.8%) · trail 11.6%
+Profit marks 471.00 · 496.70 · 522.45
+low volatility · very liquid · delivery ~53%
 
-<b>3. AETHER</b> 👀 About to break out (2.9% below the 50-day high) · Quality 57/100
-Buy at <b>1,817.75</b> · skip if it opens above 1,872.25
-Stop <b>1,637.45</b> (-9.9%) · trail 19.8%
-Profit marks 1,998.05 · 2,178.35 · 2,358.65
-strong 12-mo return · 200-day trend rising · delivery ~42%
+<b>3. PTCIL</b> 👀 About to break out (2.6% below the 50-day high) · Quality 57/100
+Buy at <b>26,137.20</b> · skip if it opens above 26,921.30
+Stop <b>24,011.05</b> (-8.1%) · trail 16.3%
+Profit marks 28,263.35 · 30,389.45 · 32,515.60
+near 52-wk high · 200-day trend rising · delivery ~43%
 
-+52 more qualify but are already on your list.
+<b>4. GVT&amp;D</b> 👀 About to break out (1.8% below the 50-day high) · Quality 57/100 · Energy
+Buy at <b>4,522.55</b> · skip if it opens above 4,658.20
+Stop <b>4,128.70</b> (-8.7%) · trail 17.4%
+Profit marks 4,916.40 · 5,310.25 · 5,704.05
+very liquid · strong 12-mo return · delivery ~43%
+
++72 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>INOXINDIA</b> 💪 · Quality 66/100 · 12-mo +85%
-5.5% below its 50-day high (2,265.00)
-<b>ASAHIINDIA</b> · Quality 52/100 · 12-mo +16%
-4.0% below its 50-day high (1,206.00)
-<b>KIMS</b> · Quality 66/100 · 12-mo +17%
-4.0% below its 50-day high (819.00)
-<b>ABB</b> · Quality 70/100 · 12-mo +37%
-4.7% below its 50-day high (7,405.50)
-<b>POWERINDIA</b> · Quality 52/100 · 12-mo +39%
-4.8% below its 50-day high (32,700.00)
-+4 more building up (all of them are in the dashboard)
+<b>BELRISE</b> · Quality 58/100 · 12-mo +53%
+3.2% below its 50-day high (254.28)
+<b>SOLARINDS</b> · Quality 63/100 · 12-mo +46%
+3.7% below its 50-day high (20,880.00)
+<b>EMCURE</b> · Quality 92/100 · 12-mo +72%
+4.2% below its 50-day high (2,429.90)
+<b>MOTILALOFS</b> · Quality 62/100 · 12-mo +29%
+4.6% below its 50-day high (1,277.80)
+<b>VIJAYA</b> · Quality 50/100 · 12-mo +56%
+5.2% below its 50-day high (1,659.20)
++2 more building up (all of them are in the dashboard)
 
 📒 <b>YOUR LIST</b>
-• <b>ZYDUSLIFE</b> - sold at 1,164.33: stop-loss hit (-1.1R, -7.3% after costs)
-• <b>ADANIENSOL</b> - sold at 1,368.75: stop-loss hit (-1.0R, -8.1% after costs)
-• <b>SUNPHARMA</b> - buy order expired; no trade
-• <b>LENSKART</b> - buy order expired; no trade
-• <b>PIDILITIND</b> - buy order expired; no trade
-• <b>ADANIPOWER</b> - buy order expired; no trade
-• <b>MANKIND</b> - bought at 2,710.45 (buy order triggered)
-• <b>SAGILITY</b> - bought at 47.10 (buy order triggered)
-• <b>MAXHEALTH</b> - bought at 1,104.35 (buy order triggered)
-• <b>TECHM</b> - bought at 1,863.75 (buy order triggered)
-• <b>ZENTEC</b> - bought at 1,809.35 (buy order triggered)
-• <b>MCX</b> - raise your stop-loss 3,229.25 → <b>3,277.53</b>
-• ...and 2 more update(s) in the dashboard
+• <b>KARURVYSYA</b> - sold at 355.10: stop-loss hit (-1.0R, -9.7% after costs)
+• <b>LICI</b> - buy order expired; no trade
+• <b>MEDANTA</b> - sold at 1,418.05: stop-loss hit (-1.0R, -7.7% after costs)
+• <b>TMCV</b> - buy order expired; no trade
+• <b>PNBHOUSING</b> - buy order expired; no trade
+• <b>ICICIGI</b> - buy order expired; no trade
+• <b>SRF</b> - bought at 2,575.05 (buy order triggered)
+• <b>POWERGRID</b> - bought at 274.60 (buy order triggered)
+• <b>PRIVISCL</b> - bought at 3,712.45 (buy order triggered)
+• <b>TECHM</b> - price series jumped (split/demerger?), dropped from the record
+• <b>MOTHERSON</b> - bought at 170.05 (buy order triggered)
+• <b>MRF</b> - bought at 131,963.40 (buy order triggered)
+• ...and 19 more update(s) in the dashboard
 
-<b>WAITING TO BUY (15)</b> - buy when the price rises to:
-HAL 5,158.30 · HINDUNILVR 2,175.05
-ABDL 856.45 · MOTHERSON 170.05
-JSWINFRA 376.30 · MRF 131,963.40
+<b>WAITING TO BUY (12)</b> - buy when the price rises to:
+INOXINDIA 2,229.45 · GRASIM 3,256.50
+NTPC 334.55 · ABB 7,420.35
+JSWCEMENT 128.20 · BALKRISIND 2,440.40
+RKFORGE 805.65 · AETHER 1,817.75
+STARHEALTH 582.30 · JSWINFRA 376.30
 IDFCFIRSTB 89.80 · LICHSGFIN 627.10
-PRIVISCL 3,712.45 · LICI 418.65
-TMCV 465.35 · PNBHOUSING 1,227.25
-ICICIGI 1,789.60 · SRF 2,575.05
-POWERGRID 274.60
-
-<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
