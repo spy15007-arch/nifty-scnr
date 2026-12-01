@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 16:47 IST",
+ "at": "2026-12-01 16:42 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 495,
@@ -9,13 +9,13 @@
  "route": "candles",
  "scan": "swing",
  "scored": 488,
- "seconds": 2468,
+ "seconds": 2182,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
     "Access denied because of exceeding access rate",
-    14
+    4
    ]
   ],
   "failed": 6,
@@ -23,28 +23,28 @@
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "HFCL",
-   "STLTECH",
    "EMBASSY",
+   "HFCL",
+   "BAGMANE",
    "HEGRAPHITE",
    "BIRET",
-   "BAGMANE"
+   "STLTECH"
   ],
   "not_found_n": 6,
   "not_reached": 0,
   "pace": {
-   "calls": 689,
-   "rate_limited": 194,
-   "refused": 194,
-   "slowed_calls": 657,
-   "slowest_calls": 657,
+   "calls": 618,
+   "rate_limited": 123,
+   "refused": 123,
+   "slowed_calls": 566,
+   "slowest_calls": 566,
    "wait_now_s": 2.5
   },
-  "recovered": 14,
+  "recovered": 4,
   "refused": [],
   "refused_n": 0,
   "requested": 501,
-  "seconds": 2468,
+  "seconds": 2182,
   "stopped": ""
  }
 }
