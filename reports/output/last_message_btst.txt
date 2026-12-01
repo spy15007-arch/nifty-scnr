@@ -1,49 +1,29 @@
-🌙 <b>BTST SCAN</b> · Mon 30 Nov, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +1.3% today · global supportive
-📊 <b>BREADTH</b> 58% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Tue 01 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.7% today · global neutral
+📊 <b>BREADTH</b> 61% (stocks above their 50-day average) - healthy market
 
-ℹ️ Quick check of last night's 150-stock watchlist (27 Nov close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (30 Nov close) with live quotes; breadth is as of that close
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>GRASIM</b> 👀 · Quality 87/100 · picked 30 Nov
+Buy at <b>3,256.50</b> · order valid 5 more sessions
+Profit marks 3,445.95 · 3,635.35 · 3,824.75
+<b>NTPC</b> 👀 · Quality 74/100 · picked 30 Nov
+Buy at <b>334.55</b> · order valid 5 more sessions
+Profit marks 351.20 · 367.80 · 384.45
+<b>LICHSGFIN</b> 👀 · Quality 68/100 · picked 23 Nov
+Buy at <b>627.10</b> · order valid 1 more session
+Profit marks 675.45 · 723.75 · 772.05
++3 more earlier picks also still qualify (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. INOXINDIA</b> 👀 At the breakout level (volume not confirmed yet) · Quality 56/100
-Buy at <b>2,229.45</b> · skip if it opens above 2,296.30
-Stop <b>2,016.30</b> (-9.6%) · trail 19.1%
-Profit marks 2,442.60 · 2,655.75 · 2,868.90
-💪 strong uptrend · strong 12-mo return · near 52-wk high · delivery ~40%
+<b>1. SOLARINDS</b> 👀 About to break out (2.8% below the 50-day high) · Quality 56/100
+Buy at <b>20,921.80</b> · skip if it opens above 21,549.45
+Stop <b>19,624.25</b> (-6.2%) · trail 12.4%
+Profit marks 22,219.35 · 23,516.90 · 24,814.40
+strong 12-mo return · very liquid · delivery ~38%
+⚠️ 200-day trend rising, but already spiked 12% in 5 days - buy in continuation, not on a dip
 
-<b>2. GRASIM</b> 👀 About to break out (2.7% below the 50-day high) · Quality 86/100
-Buy at <b>3,256.50</b> · skip if it opens above 3,354.15
-Stop <b>3,067.05</b> (-5.8%) · trail 11.6%
-Profit marks 3,445.95 · 3,635.35 · 3,824.75
-near 52-wk high · low volatility · delivery ~55%
-
-<b>3. NTPC</b> 👀 About to break out (2.6% below the 50-day high) · Quality 78/100 · Energy
-Buy at <b>334.55</b> · skip if it opens above 344.55
-Stop <b>317.90</b> (-5.0%) · trail 9.9%
-Profit marks 351.20 · 367.80 · 384.45
-low volatility · very liquid · delivery ~59%
-
-<b>4. ABB</b> 👀 About to break out (2.6% below the 50-day high) · Quality 63/100 · Energy
-Buy at <b>7,420.35</b> · skip if it opens above 7,642.95
-Stop <b>6,927.95</b> (-6.6%) · trail 13.3%
-Profit marks 7,912.75 · 8,405.15 · 8,897.55
-strong 12-mo return · near 52-wk high · delivery ~39%
-⚠️ 200-day trend rising, but already spiked 4% in 5 days - buy in continuation, not on a dip
-
-<b>5. JSWCEMENT</b> 👀 About to break out (0.5% below the 50-day high) · Quality 59/100
-Buy at <b>128.20</b> · skip if it opens above 132.00
-Stop <b>121.05</b> (-5.5%) · trail 11.1%
-Profit marks 135.35 · 142.45 · 149.55
-low volatility · near 52-wk high · delivery ~50%
-
-<b>6. BALKRISIND</b> 👀 About to break out (1.7% below the 50-day high) · Quality 54/100
-Buy at <b>2,440.40</b> · skip if it opens above 2,513.60
-Stop <b>2,287.35</b> (-6.3%) · trail 12.5%
-Profit marks 2,593.45 · 2,746.50 · 2,899.55
-low volatility · near 52-wk high · delivery ~59%
-
-+59 more qualify but are already on your list.
-
-<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
++64 more qualify but are already on your list.
