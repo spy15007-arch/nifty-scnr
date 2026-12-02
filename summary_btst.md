@@ -1,23 +1,29 @@
-# 🌙 BTST scan - Wed 2 Dec 2026, 11:44 AM IST
+# 🌙 BTST scan - Wed 2 Dec 2026, 2:46 PM IST
 
-*Live prices at 11:44 AM IST (today's volume projected to a full day)*
+*Live prices at 2:46 PM IST (today's volume projected to a full day)*
 
-**Market:** 🧭 🟢 Bullish · Nifty -1.1% today · global neutral
+**Market:** 🧭 🟢 Bullish · Nifty -1.0% today · global neutral
 
 **Breadth:** 64% of liquid stocks are above their 50-day average (healthy)
 
 *Quick check of last night's 150-stock watchlist (1 Dec close) with live quotes; breadth is as of that close*
 
-*Funnel: 150 stocks checked → 0 fresh breakouts + 55 about to break → 53 in the top half by quality → 4 listed, 49 already on the list*
+*Funnel: 150 stocks checked → 2 fresh breakouts + 54 about to break → 54 in the top half by quality → 0 listed, 54 already on the list*
 
 | # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
 | :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **KAJARIACER** | 👀 About to break out (2.4% below the 50-day high) | 86 | Buy at 1,268.45 (GTT / stop-limit buy order; skip if it opens above 1,306.50) | 1,192.40 (-6.0%) | 12.0% | 64% |
-| 2 | **ASAHIINDIA** | 👀 About to break out (2.1% below the 50-day high) | 58 | Buy at 1,211.35 (GTT / stop-limit buy order; skip if it opens above 1,247.65) | 1,124.45 (-7.2%) | 14.3% | 45% |
-| 3 | **ABBOTINDIA** | 👀 About to break out (1.3% below the 50-day high) | 55 | Buy at 27,985.90 (GTT / stop-limit buy order; skip if it opens above 28,825.45) | 26,348.15 (-5.9%) | 11.7% | 56% |
-| 4 | **JKCEMENT** | 👀 About to break out (1.8% below the 50-day high) | 55 | Buy at 5,606.20 (GTT / stop-limit buy order; skip if it opens above 5,774.35) | 5,214.70 (-7.0%) | 14.0% | 53% |
+| - | No new pick | - | - | - | - | - | - |
 
-Already on your list (not repeated): MARICO, MANKIND, CUPID, GLAND, DIVISLAB, PTCIL, BOSCHLTD, SONACOMS, NAVINFLUOR, GLENMARK, HAL, AUROPHARMA, LUPIN, HINDUNILVR, GAIL, RUBICON, SANSERA, HDFCBANK, INDHOTEL, MRF
+**Earlier picks, still strong** (picked before, order still waiting - no new order):
+
+- **KAJARIACER** - picked 2026-12-02, buy at 1,268.45 (order still waiting, valid 5 more sessions), quality 86/100, profit marks 1,344.50 · 1,420.50 · 1,496.50
+- **IDFCFIRSTB** - picked 2026-11-25, buy at 89.80 (order still waiting, valid 1 more session), quality 77/100, profit marks 96.10 · 102.40 · 108.70
+- **ASAHIINDIA** - picked 2026-12-02, buy at 1,211.35 (order still waiting, valid 5 more sessions), quality 59/100, profit marks 1,298.25 · 1,385.10 · 1,471.95
+- **ABBOTINDIA** - picked 2026-12-02, buy at 27,985.90 (order still waiting, valid 5 more sessions), quality 57/100, profit marks 29,623.65 · 31,261.35 · 32,899.05
+- **SOLARINDS** - picked 2026-12-01, buy at 20,921.80 (order still waiting, valid 5 more sessions), quality 57/100, profit marks 22,219.35 · 23,516.90 · 24,814.40
+- **JKCEMENT** - picked 2026-12-02, buy at 5,606.20 (order still waiting, valid 5 more sessions), quality 54/100, profit marks 5,997.70 · 6,389.20 · 6,780.65
+
+Already on your list (not repeated): MARICO, MANKIND, CUPID, GLAND, DIVISLAB, PTCIL, BOSCHLTD, SONACOMS, NAVINFLUOR, GLENMARK, HAL, AUROPHARMA, ANTHEM, LUPIN, HINDUNILVR, GAIL, RUBICON, SANSERA, HDFCBANK, INDHOTEL
 
 ---
 *Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*

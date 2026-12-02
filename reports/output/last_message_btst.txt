@@ -1,34 +1,19 @@
-🌙 <b>BTST SCAN</b> · Wed 02 Dec, 11:44 AM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -1.1% today · global neutral
+🌙 <b>BTST SCAN</b> · Wed 02 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -1.0% today · global neutral
 📊 <b>BREADTH</b> 64% (stocks above their 50-day average) - healthy market
 
 ℹ️ Quick check of last night's 150-stock watchlist (1 Dec close) with live quotes; breadth is as of that close
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+<b>NO NEW PICK.</b> 150 stocks checked, 56 in a breakout setup, 54 passed the quality filter - all already on your list.
 
-<b>1. KAJARIACER</b> 👀 About to break out (2.4% below the 50-day high) · Quality 86/100
-Buy at <b>1,268.45</b> · skip if it opens above 1,306.50
-Stop <b>1,192.40</b> (-6.0%) · trail 12.0%
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>KAJARIACER</b> 👀 · Quality 86/100 · picked 2 Dec
+Buy at <b>1,268.45</b> · order valid 5 more sessions
 Profit marks 1,344.50 · 1,420.50 · 1,496.50
-near 52-wk high · low volatility · delivery ~64%
-
-<b>2. ASAHIINDIA</b> 👀 About to break out (2.1% below the 50-day high) · Quality 58/100
-Buy at <b>1,211.35</b> · skip if it opens above 1,247.65
-Stop <b>1,124.45</b> (-7.2%) · trail 14.3%
+<b>IDFCFIRSTB</b> 👀 · Quality 77/100 · picked 25 Nov
+Buy at <b>89.80</b> · order valid 1 more session
+Profit marks 96.10 · 102.40 · 108.70
+<b>ASAHIINDIA</b> 👀 · Quality 59/100 · picked 2 Dec
+Buy at <b>1,211.35</b> · order valid 5 more sessions
 Profit marks 1,298.25 · 1,385.10 · 1,471.95
-near 52-wk high · no recent spike · delivery ~45%
-
-<b>3. ABBOTINDIA</b> 👀 About to break out (1.3% below the 50-day high) · Quality 55/100 · Pharma
-Buy at <b>27,985.90</b> · skip if it opens above 28,825.45
-Stop <b>26,348.15</b> (-5.9%) · trail 11.7%
-Profit marks 29,623.65 · 31,261.35 · 32,899.05
-low volatility · near 52-wk high · delivery ~56%
-
-<b>4. JKCEMENT</b> 👀 About to break out (1.8% below the 50-day high) · Quality 55/100
-Buy at <b>5,606.20</b> · skip if it opens above 5,774.35
-Stop <b>5,214.70</b> (-7.0%) · trail 14.0%
-Profit marks 5,997.70 · 6,389.20 · 6,780.65
-near 52-wk high · no recent spike · delivery ~53%
-
-+49 more qualify but are already on your list.
++3 more earlier picks also still qualify (on your list)
