@@ -1,53 +1,65 @@
-📈 <b>SWING SCAN</b> · Wed 02 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -1.3% today · global neutral
-📊 <b>BREADTH</b> 59% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Thu 03 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty 0.0% today · global supportive
+📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 495 stocks checked, 81 in a breakout setup, 56 passed the quality filter - all already on your list.
+ℹ️ Partial scan: 382 of 501 stocks loaded - the broker kept refusing requests, so the 75-minute limit ran out and 114 stocks were not checked. The broker said: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url…
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>KAJARIACER</b> 👀 · Quality 83/100 · picked 2 Dec
-Buy at <b>1,268.45</b> · order valid 5 more sessions
+<b>KAJARIACER</b> 👀 · Quality 86/100 · picked 2 Dec
+Buy at <b>1,268.45</b> · order valid 4 more sessions
 Profit marks 1,344.50 · 1,420.50 · 1,496.50
-<b>JKCEMENT</b> 👀 · Quality 54/100 · picked 2 Dec
-Buy at <b>5,606.20</b> · order valid 5 more sessions
-Profit marks 5,997.70 · 6,389.20 · 6,780.65
-<b>SOLARINDS</b> 👀 · Quality 53/100 · picked 1 Dec
-Buy at <b>20,921.80</b> · order valid 4 more sessions
-Profit marks 22,219.35 · 23,516.90 · 24,814.40
-+2 more earlier picks also still qualify (on your list)
+<b>NTPC</b> 👀 · Quality 78/100 · picked 30 Nov
+Buy at <b>334.55</b> · order valid 2 more sessions
+Profit marks 351.20 · 367.80 · 384.45
+<b>BEL</b> 👀 · Quality 70/100 · picked 3 Dec
+Buy at <b>429.70</b> · order valid 5 more sessions
+Profit marks 450.95 · 472.15 · 493.35
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. MOTILALOFS</b> 👀 About to break out (2.3% below the 50-day high) · Quality 61/100
+Buy at <b>1,280.40</b> · skip if it opens above 1,318.80
+Stop <b>1,173.55</b> (-8.3%) · trail 16.7%
+Profit marks 1,387.25 · 1,494.10 · 1,600.95
+200-day trend rising · near 52-wk high · delivery ~37%
+
++44 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>ENGINERSIN</b> 💪 · Quality 57/100 · 12-mo +57%
-5.4% below its 50-day high (323.65)
-<b>BHEL</b> · Quality 80/100 · 12-mo +58%
-3.8% below its 50-day high (464.00)
-<b>BELRISE</b> · Quality 72/100 · 12-mo +54%
-4.6% below its 50-day high (254.28)
-<b>MOTILALOFS</b> · Quality 69/100 · 12-mo +29%
-4.6% below its 50-day high (1,277.80)
-<b>GRAPHITE</b> · Quality 62/100 · 12-mo +48%
-4.8% below its 50-day high (861.50)
-+2 more building up (all of them are in the dashboard)
+<b>ENGINERSIN</b> 💪 · Quality 54/100 · 12-mo +56%
+4.1% below its 50-day high (323.65)
+<b>BHEL</b> · Quality 80/100 · 12-mo +54%
+3.9% below its 50-day high (464.00)
+<b>ZYDUSLIFE</b> · Quality 92/100 · 12-mo +28%
+4.8% below its 50-day high (1,266.60)
+<b>BELRISE</b> · Quality 71/100 · 12-mo +52%
+5.1% below its 50-day high (254.28)
+<b>NEULANDLAB</b> · Quality 77/100 · 12-mo +30%
+5.9% below its 50-day high (23,050.00)
 
 📒 <b>YOUR LIST</b>
-• <b>BAJAJFINSV</b> - sold at 1,830.93: stop-loss hit (-1.1R, -6.7% after costs)
-• <b>SAGILITY</b> - sold at 43.86: stop-loss hit (-1.1R, -7.2% after costs)
-• <b>IDFCFIRSTB</b> - buy order expired; no trade
-• <b>MAXHEALTH</b> - sold at 1,031.00: stop-loss hit (-1.1R, -7.0% after costs)
-• <b>ABB</b> - bought at 7,420.35 (buy order triggered)
-• <b>GESHIP</b> - bought at 1,650.30 (buy order triggered)
-• <b>INDHOTEL</b> - raise your stop-loss 800.22 → <b>802.84</b>
-• <b>DIVISLAB</b> - raise your stop-loss 10,520.79 → <b>10,773.03</b>
-• <b>TRENT</b> - raise your stop-loss 2,853.29 → <b>2,960.55</b>
-• <b>NAVINFLUOR</b> - raise your stop-loss 8,669.23 → <b>8,915.19</b>
+• <b>INDUSTOWER</b> - sold at 374.15: stop-loss hit (-1.1R, -6.9% after costs)
+• <b>CANBK</b> - sold at 128.96: stop-loss hit (-1.1R, -6.3% after costs)
+• <b>JSWINFRA</b> - buy order expired; no trade
+• <b>BALKRISIND</b> - sold at 2,289.61: stop-loss hit (-1.1R, -6.6% after costs)
+• <b>ABBOTINDIA</b> - bought at 27,985.90 (buy order triggered)
+• <b>DRREDDY</b> - raise your stop-loss 1,244.95 → <b>1,248.60</b>
+• <b>SONACOMS</b> - raise your stop-loss 782.72 → <b>804.73</b>
+• <b>DIVISLAB</b> - raise your stop-loss 10,773.03 → <b>10,972.91</b>
+• <b>GROWW</b> - raise your stop-loss 188.71 → <b>190.40</b>
+• <b>AUROPHARMA</b> - raise your stop-loss 1,629.38 → <b>1,632.50</b>
+• <b>GLENMARK</b> - raise your stop-loss 2,500.75 → <b>2,515.34</b>
+• <b>HONASA</b> - raise your stop-loss 452.76 → <b>454.84</b>
+• ...and 2 more update(s) in the dashboard
 
-<b>WAITING TO BUY (12)</b> - buy when the price rises to:
-KAJARIACER 1,268.45 · ASAHIINDIA 1,211.35
-ABBOTINDIA 27,985.90 · JKCEMENT 5,606.20
+<b>WAITING TO BUY (11)</b> - buy when the price rises to:
+BEL 429.70 · KAJARIACER 1,268.45
+ASAHIINDIA 1,211.35 · JKCEMENT 5,606.20
 SOLARINDS 20,921.80 · HCLTECH 1,471.95
 GICRE 354.00 · GRASIM 3,256.50
 NTPC 334.55 · VBL 445.25
-GVT&amp;D 4,522.55 · JSWINFRA 376.30
+GVT&amp;D 4,522.55
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>

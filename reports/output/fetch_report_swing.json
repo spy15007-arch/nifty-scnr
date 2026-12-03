@@ -1,50 +1,62 @@
 {
- "at": "2026-12-02 16:48 IST",
+ "at": "2026-12-03 17:23 IST",
  "budget_s": 4500,
  "kind": "universe",
- "loaded": 495,
+ "loaded": 382,
  "market_line_source": "NIFTYBEES",
  "quote_note": "",
  "requested": 501,
  "route": "candles",
  "scan": "swing",
- "scored": 488,
- "seconds": 2566,
+ "scored": 377,
+ "seconds": 4503,
  "store": {
-  "cooldowns": 0,
+  "cooldowns": 1,
   "errors": [
    [
+    "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url\u2026",
+    43
+   ],
+   [
     "Access denied because of exceeding access rate",
-    10
+    9
    ]
   ],
-  "failed": 6,
-  "loaded": 495,
+  "failed": 119,
+  "loaded": 382,
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "BAGMANE",
    "EMBASSY",
-   "STLTECH",
    "BIRET",
-   "HEGRAPHITE",
-   "HFCL"
+   "HFCL",
+   "BAGMANE",
+   "HEGRAPHITE"
   ],
-  "not_found_n": 6,
-  "not_reached": 0,
+  "not_found_n": 5,
+  "not_reached": 62,
   "pace": {
-   "calls": 686,
-   "rate_limited": 191,
-   "refused": 191,
-   "slowed_calls": 674,
-   "slowest_calls": 674,
-   "wait_now_s": 2.5
+   "calls": 797,
+   "rate_limited": 111,
+   "refused": 415,
+   "slowed_calls": 759,
+   "slowest_calls": 556,
+   "wait_now_s": 1.2
   },
-  "recovered": 10,
-  "refused": [],
-  "refused_n": 0,
+  "recovered": 0,
+  "refused": [
+   "ACUTAAS",
+   "DIVISLAB",
+   "ETERNAL",
+   "FEDERALBNK",
+   "GESHIP",
+   "GLAND",
+   "GLENMARK",
+   "GROWW"
+  ],
+  "refused_n": 52,
   "requested": 501,
-  "seconds": 2566,
-  "stopped": ""
+  "seconds": 4503,
+  "stopped": "time budget"
  }
 }
