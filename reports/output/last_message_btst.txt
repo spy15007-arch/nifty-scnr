@@ -1,19 +1,24 @@
-🌙 <b>BTST SCAN</b> · Wed 02 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -1.0% today · global neutral
-📊 <b>BREADTH</b> 64% (stocks above their 50-day average) - healthy market
+🌙 <b>BTST SCAN</b> · Thu 03 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.3% today · global neutral
+📊 <b>BREADTH</b> 59% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (1 Dec close) with live quotes; breadth is as of that close
-
-<b>NO NEW PICK.</b> 150 stocks checked, 56 in a breakout setup, 54 passed the quality filter - all already on your list.
+ℹ️ Quick check of last night's 150-stock watchlist (2 Dec close) with live quotes; breadth is as of that close
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>KAJARIACER</b> 👀 · Quality 86/100 · picked 2 Dec
+<b>KAJARIACER</b> 👀 · Quality 84/100 · picked 2 Dec
 Buy at <b>1,268.45</b> · order valid 5 more sessions
 Profit marks 1,344.50 · 1,420.50 · 1,496.50
-<b>IDFCFIRSTB</b> 👀 · Quality 77/100 · picked 25 Nov
-Buy at <b>89.80</b> · order valid 1 more session
-Profit marks 96.10 · 102.40 · 108.70
-<b>ASAHIINDIA</b> 👀 · Quality 59/100 · picked 2 Dec
-Buy at <b>1,211.35</b> · order valid 5 more sessions
-Profit marks 1,298.25 · 1,385.10 · 1,471.95
-+3 more earlier picks also still qualify (on your list)
+<b>NTPC</b> 👀 · Quality 79/100 · picked 30 Nov
+Buy at <b>334.55</b> · order valid 3 more sessions
+Profit marks 351.20 · 367.80 · 384.45
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. BEL</b> 👀 About to break out (1.3% below the 50-day high) · Quality 72/100
+Buy at <b>429.70</b> · skip if it opens above 442.55
+Stop <b>408.45</b> (-4.9%) · trail 9.9%
+Profit marks 450.95 · 472.15 · 493.35
+low volatility · very liquid · delivery ~52%
+
++52 more qualify but are already on your list.
