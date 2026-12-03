@@ -4655,6 +4655,8 @@ class ResearchRun(E2EHarness, unittest.TestCase):
         self.assertLessEqual({"z_run_up", "run_up", "pb1_status", "pb2_status"}, set(trades.columns))
         self.assertTrue([n for n in names if n.startswith("backtest_swing_turnup_yahoo_") and n.endswith("_trades.csv")], names)      # the early turn-up lane has its own files,
         self.assertTrue([n for n in names if n.startswith("backtest_swing_turnup_yahoo_") and n.endswith(".md")], names)             # named so no study mistakes them for the shipped replay
+        self.assertTrue([n for n in names if n.startswith("backtest_swing_bigday_yahoo_") and n.endswith("_trades.csv")], names)     # the big-day lane too (its file may hold no signal at all)
+        self.assertTrue([n for n in names if n.startswith("backtest_swing_bigday_yahoo_") and n.endswith(".md")], names)
 
     def test_a_failing_early_lane_never_fails_the_yahoo_run(self):
         frames = {f"{sym}.NS": d.rename(columns=str.title) for sym, d in self.bars.items()}
@@ -4666,6 +4668,19 @@ class ResearchRun(E2EHarness, unittest.TestCase):
         names = os.listdir("reports/output")
         self.assertTrue(any(n.startswith("backtest_swing_yahoo_") and n.endswith("_trades.csv") for n in names), names)          # the shipped replay is saved
         self.assertFalse(any("turnup" in n for n in names), names)
+        self.assertTrue(any("bigday" in n for n in names), names)                                                                  # the other lane is not affected by it
+
+    def test_a_failing_big_day_lane_never_fails_the_yahoo_run(self):
+        frames = {f"{sym}.NS": d.rename(columns=str.title) for sym, d in self.bars.items()}
+        with mock.patch.dict(sys.modules, {"yfinance": fake_yfinance(frames, [])}), \
+                mock.patch("data.yahoo_bars.time.sleep", lambda s: None), \
+                mock.patch("backtest.big_day_study.candidates", side_effect=RuntimeError("the lane broke")):
+            code = self._backtest({"TRADING_BACKTEST_SOURCE": "yahoo", "TRADING_BACKTEST_DAYS": "80"})
+        self.assertEqual(code, 0)
+        names = os.listdir("reports/output")
+        self.assertTrue(any(n.startswith("backtest_swing_yahoo_") and n.endswith("_trades.csv") for n in names), names)          # the shipped replay is saved
+        self.assertTrue(any("turnup" in n for n in names), names)                                                                  # so is the other lane
+        self.assertFalse(any("bigday" in n for n in names), names)
 
     def test_the_broker_route_is_unchanged(self):
         store = self._make_store(self.bars)
@@ -4903,6 +4918,295 @@ class TurnUpStudy(unittest.TestCase):
                 saved = fh.read()
         self.assertIn("# Early turn-up lane: a first look", saved)
         self.assertIn("hist.csv", saved)
+
+
+class BigDayStudy(unittest.TestCase):
+    """The big-day lane of backtest/big_day_study.py: the big-volume days the quality gate drops - its rule, its place in the replay and its test. Hand-worked numbers throughout."""
+
+    @classmethod
+    def setUpClass(cls):
+        from backtest import big_day_study as bds
+        from backtest import engine
+        cls.engine, cls.bds = engine, bds
+        cls.bars = cls.jumpy_market()
+        cls.plain = engine.run_backtest(cls.bars, "swing", test_days=120)
+        cls.lane = bds.label(engine.run_backtest(cls.bars, "swing", test_days=120, candidates_fn=bds.candidates))
+
+    @staticmethod
+    def jumpy_market():
+        """100 random-walk stocks of 420 bars; 60 of them jump on one day inside the last 110 bars: all four prices step up by 5.5% to 8.5% and stay there, on 2.6 to 3.8 times the usual volume."""
+        bars = make_market(n_stocks=100, n_bars=420, seed=3, plant=False)
+        for k, sym in enumerate(sorted(bars)[:60]):
+            pos, jump = 306 + (2 * k) % 108, 1.055 + 0.005 * (k % 7)
+            d = bars[sym]
+            for col in ("open", "high", "low", "close"):
+                d.iloc[pos:, d.columns.get_loc(col)] *= jump
+            d.iloc[pos, d.columns.get_loc("volume")] *= 2.6 + 0.3 * (k % 5)
+        return bars
+
+    # ---- the rule ---------------------------------------------------------------------------------------------------------------
+    def frame(self, rows):
+        """feats and scored for candidates(): one row per stock. The base row is a PRIMED big day (closing at 99 under a prior 50-day high of 100 and today's high of 100.5, up 6% on 2.5 times the
+        volume, closing at 80% of its range) with a score of 30; a row names what differs."""
+        base = {k: 1.0 for k in self.engine._NEED}
+        base.update(close=99.0, high=100.5, piv50=100.0, piv_incl=100.5, gain1d=0.06, close_pos=0.8, rv15=2.5)
+        feats, q = {}, {}
+        for sym, over in rows.items():
+            over = dict(over)
+            q[sym] = over.pop("q", 30.0)
+            feats[sym] = {**base, **over}
+        return pd.DataFrame.from_dict(feats, orient="index")[list(self.engine._NEED)], pd.DataFrame({"quality_pct": pd.Series(q)})
+
+    def test_a_big_day_needs_both_the_gain_and_the_volume_and_a_missing_number_is_a_no(self):
+        got = self.bds.big_day_flags([0.05, 0.0499, 0.06, 0.06, np.nan, 0.06], [2.0, 2.5, 1.99, np.nan, 3.0, 2.0])
+        np.testing.assert_array_equal(got, [True, False, False, False, False, True])
+
+    def test_the_lane_is_a_big_day_that_passes_the_shipped_setup_test_and_scores_below_the_gate(self):
+        feats, scored = self.frame({
+            "PRIM": {},                                                                    # primed, a big day, score 30: in
+            "FRSH": dict(close=102.0, high=102.3, piv_incl=102.3, q=40.0),                 # closed above the 100 high, +2% or more, on volume, near the top of its range: fresh, in
+            "EDGE": dict(q=49.9),                                                          # just under the gate: in
+            "GATE": dict(q=50.0),                                                          # at the gate: the shipped rule keeps it, so it is not the lane's
+            "TOPQ": dict(q=80.0),
+            "GAIN": dict(gain1d=0.0499),                                                   # not a big day
+            "THIN": dict(rv15=1.99),
+            "FAR": dict(close=97.0),                                                       # 3.5% under today's high: not near it
+            "NOSC": dict(q=float("nan")),                                                  # no score
+            "NOVL": dict(rv15=float("nan")),
+            "NOPV": dict(piv50=float("nan")),                                              # no prior 50-day high: the shipped setup test finds nothing
+        })
+        got = self.bds.candidates(0, None, feats, scored, {}, [], 50.0)
+        self.assertEqual(sorted(g[2] for g in got), ["EDGE", "FRSH", "PRIM"])
+        by = {g[2]: g for g in got}
+        self.assertEqual((by["FRSH"][0], by["PRIM"][0], by["EDGE"][0]), (0, 1, 1))              # the shipped order: fresh first, then by score
+        self.assertEqual((by["PRIM"][1], by["EDGE"][1]), (-30.0, -49.9))
+        self.assertEqual((by["FRSH"][3]["setup"], by["PRIM"][3]["setup"]), ("fresh", "primed"))
+        self.assertAlmostEqual(by["FRSH"][3]["trigger"], 102.3 * 1.001)                         # the shipped triggers: the day's high x 1.001 / the 50-day high x 1.002
+        self.assertAlmostEqual(by["PRIM"][3]["trigger"], 100.5 * 1.002)
+        self.assertEqual(self.bds.candidates(0, None, feats.iloc[0:0], scored.iloc[0:0], {}, [], 50.0), [])
+        self.assertEqual(self.bds.candidates(0, None, None, scored, {}, [], 50.0), [])
+
+    def test_the_gate_is_the_one_the_replay_passes_in(self):
+        feats, scored = self.frame({"A": dict(q=30.0), "B": dict(q=60.0)})
+        self.assertEqual([g[2] for g in self.bds.candidates(0, None, feats, scored, {}, [], 25.0)], [])          # a lower gate drops A from the lane (and the shipped rule would take it)
+        self.assertEqual([g[2] for g in self.bds.candidates(0, None, feats, scored, {}, [], 70.0)], ["A", "B"])  # a higher one puts both below it
+
+    def test_label_names_the_lane_after_the_replay_and_only_once(self):
+        trades = [{"setup": "fresh", "R": 1.0}, {"setup": "primed", "R": 2.0}]
+        self.assertEqual([t["setup"] for t in self.bds.label(trades)], ["big_fresh", "big_primed"])
+        self.assertEqual([t["setup"] for t in self.bds.label(trades)], ["big_fresh", "big_primed"])             # a second call leaves it alone
+        self.assertEqual([t["R"] for t in trades], [1.0, 2.0])
+        self.assertEqual(self.bds.label([]), [])
+
+    # ---- its place in the replay ------------------------------------------------------------------------------------------------
+    def test_the_lane_goes_through_the_same_plan_and_records_as_the_shipped_picks(self):
+        self.assertGreater(len(self.lane), 10)
+        self.assertLessEqual({t["setup"] for t in self.lane}, {"big_fresh", "big_primed"})
+        self.assertEqual(set(self.lane[0]), set(self.plain[0]))                                   # the same columns, so every study can read it
+        for t in self.lane:
+            self.assertLess(t["quality_pct"], config.QUALITY_GATE_PCT)                            # D3
+            self.assertGreaterEqual(t["gain1d"], self.bds.BIG_GAIN)                               # D2
+            self.assertGreaterEqual(t["rv15"], self.bds.BIG_RV)
+            f = fp.feature_frame(fp.clean_bars(self.bars[t["symbol"]]))
+            row = f[f.index.strftime("%Y-%m-%d") == t["signal_date"]].iloc[0]
+            want = pl.tick_up(row["high"] * 1.001) if t["setup"] == "big_fresh" else pl.tick_up(row["piv_incl"] * 1.002)
+            self.assertAlmostEqual(t["trigger"], want, places=6)                                  # D4: the shipped trigger of its own setup
+        by_stock: dict = {}
+        for t in self.lane:
+            by_stock.setdefault(t["symbol"], []).append(t["signal_date"])
+        for dates in by_stock.values():                                                           # the same cool-down as the shipped picks
+            for a, b in zip(dates[:-1], dates[1:]):
+                self.assertGreaterEqual(int(np.busday_count(a, b)), config.COOLDOWN_SESSIONS)
+
+    def test_no_stock_day_is_in_both_the_lane_and_the_shipped_picks_and_the_shipped_replay_is_untouched(self):
+        self.assertTrue(all(t["quality_pct"] >= config.QUALITY_GATE_PCT for t in self.plain))
+        self.assertTrue([t for t in self.plain if t["gain1d"] >= 0.05 and t["rv15"] >= 2.0])     # the shipped rule lists big days too, when they score at or above the gate
+        self.assertFalse({(t["symbol"], t["signal_date"]) for t in self.plain} & {(t["symbol"], t["signal_date"]) for t in self.lane})
+        again = self.engine.run_backtest(self.bars, "swing", test_days=120)
+        self.assertEqual(ResearchStudy._core(self.plain), ResearchStudy._core(again))
+        self.assertTrue(self.plain and all(t["setup"] in ("fresh", "primed") for t in self.plain))
+
+    # ---- the test -----------------------------------------------------------------------------------------------------------------
+    @staticmethod
+    def two_lanes(lane_mean, shipped_mean, seed=5, lane_n=6):
+        """Ten years of months. In each: `lane_n` filled lane trades and 12 filled shipped trades (plus 2 orders of each kind that never fill). Both kinds share the month's mood (a common shock) and
+        each trade's R is drawn around `mean + shock` with a spread of 1.2. Every lane signal is a big day scoring 30; a quarter of the shipped ones are big days (they score 70 like the rest)."""
+        rng = np.random.default_rng(seed)
+        rows, k = [], 0
+        for m in pd.period_range("2016-01", "2026-09", freq="M"):
+            shock = rng.normal(0.0, 0.25)
+            days = pd.bdate_range(m.start_time, m.end_time)
+            for kind, n, mean, q in (("lane", lane_n, lane_mean, 30.0), ("shipped", 12, shipped_mean, 70.0)):
+                for j in range(n + 2):
+                    day = days[(j * 2) % max(len(days) - 8, 1)]
+                    filled = j < n
+                    r = float(rng.normal(mean + shock, 1.2)) if filled else float("nan")
+                    setup = ("big_primed" if j % 3 else "big_fresh") if kind == "lane" else ("primed" if j % 3 else "fresh")
+                    big = kind == "lane" or j % 4 == 0
+                    k += 1
+                    rows.append({"symbol": f"{kind[0].upper()}{k}", "signal_date": day, "fill_date": day + pd.offsets.BDay(1) if filled else pd.NaT,
+                                 "exit_date": day + pd.offsets.BDay(6) if filled else pd.NaT, "status": "CLOSED" if filled else "UNFILLED", "R": r,
+                                 "net": r * 0.05 if filled else float("nan"), "risk_pct": 0.05, "regime": "healthy", "setup": setup, "quality_pct": q,
+                                 "sma200_chg": 0.0, "trigger": 100.0, "ext_pct": -0.01, "rv15": 2.5 if big else 1.0, "gain1d": 0.06 if big else 0.01, "path_R": ""})
+        return pd.DataFrame(rows)
+
+    def answer(self, lane_mean, shipped_mean, **kw):
+        lines = self.bds.analyse(self.two_lanes(lane_mean, shipped_mean), boot=300)
+        return next(x for x in lines if x.startswith("RESULT:")), lines
+
+    def test_the_groups_are_told_apart_by_the_setup_name(self):
+        book = PortfolioStudy.book([PortfolioStudy.filled("A", "2026-01-05", 1.0, setup="big_primed"), PortfolioStudy.filled("B", "2026-01-06", 2.0, setup="primed"),
+                                    PortfolioStudy.filled("C", "2026-01-07", 3.0, setup="fresh"), PortfolioStudy.filled("D", "2026-01-08", 4.0, setup="big_fresh"),
+                                    PortfolioStudy.filled("E", "2026-01-09", 5.0, setup="turn"), {"symbol": "F", "signal": "2026-01-12", "setup": "big_primed"}])
+        lane, shipped = self.bds.groups(book)
+        np.testing.assert_array_equal(lane, [1, 0, 0, 1, 0, 1])
+        np.testing.assert_array_equal(shipped, [0, 1, 1, 0, 0, 0])
+
+    def test_the_lane_must_pay_on_its_own_with_its_range_above_zero(self):
+        self.assertTrue(self.bds.pays_ok({"point": 0.20, "lo": 0.001}))
+        self.assertFalse(self.bds.pays_ok({"point": 0.19, "lo": 0.10}))                           # too little
+        self.assertFalse(self.bds.pays_ok({"point": 0.80, "lo": 0.0}))                            # luck cannot be ruled out
+        self.assertFalse(self.bds.pays_ok(None))
+
+    def test_a_lane_that_pays_and_clearly_beats_the_shipped_picks_is_proposed_not_switched_on(self):
+        text, lines = self.answer(0.9, 0.3)
+        self.assertIn("worth adding", text)
+        self.assertIn("PROPOSED to the user", text)
+        self.assertIn("nothing is switched on without his yes", text)
+        for need in ("== 2. Rule L1", "== 3. Rule G1", "== 4. Rule G2", "== 5. Rule G3", "== 6. The answer ==", "== 7. For information only"):
+            self.assertTrue(any(need in x for x in lines), need)
+
+    def test_a_lane_that_earns_clearly_less_says_the_gate_is_right_and_changes_nothing(self):
+        text, _ = self.answer(-0.1, 0.5)
+        self.assertIn("WORSE rule is met", text)
+        self.assertIn("the gate is right to drop them", text)
+        self.assertIn("Nothing changes in the scanner", text)
+        self.assertNotIn("worth adding", text)
+
+    def test_a_lane_no_better_than_the_shipped_picks_is_not_shown_to_be_either(self):
+        text, _ = self.answer(0.5, 0.5)
+        self.assertIn("Neither side is shown", text)
+        self.assertIn("nothing changes in the scanner", text)
+        self.assertNotIn("worth adding", text)
+
+    def test_a_lane_that_beats_the_shipped_picks_but_does_not_pay_is_not_added(self):
+        text, _ = self.answer(0.1, -0.5)
+        self.assertIn("its own bar was missed", text)
+        self.assertNotIn("worth adding", text)
+
+    def test_a_part_of_the_history_with_too_few_lane_trades_cannot_be_judged_and_blocks_the_better_side(self):
+        df = self.two_lanes(0.9, 0.3)
+        df = df[~(df["setup"].isin(self.bds.LANE_SETUPS) & (df["signal_date"] < "2020-01-01"))]       # no lane trades at all in 2016-19
+        lines = self.bds.analyse(df, boot=300)
+        text = next(x for x in lines if x.startswith("RESULT:"))
+        self.assertIn("Neither side is shown", text)
+        self.assertIn("rule G3", text)
+        self.assertNotIn("worth adding", text)
+        self.assertTrue(any("(too few trades to judge)" in x for x in lines))
+
+    def test_a_lane_too_small_to_matter_is_not_judged(self):
+        df = self.two_lanes(0.9, 0.3)
+        lane_rows = df[df["setup"].isin(self.bds.LANE_SETUPS)].head(50)
+        small = pd.concat([lane_rows, df[~df["setup"].isin(self.bds.LANE_SETUPS)]])
+        filled = int((lane_rows["status"] == "CLOSED").sum())
+        self.assertLess(filled, self.bds.MIN_LANE_FILLED)
+        lines = self.bds.analyse(small, boot=300)
+        self.assertTrue(lines[-1].startswith("RESULT:") and f"only {filled} filled trades" in lines[-1] and "nothing changes in the scanner" in lines[-1], lines[-1])
+        self.assertFalse(any("== 3. Rule G1" in x for x in lines))
+
+    def test_an_empty_side_says_what_to_run(self):
+        df = self.two_lanes(0.5, 0.5)
+        for keep in (~df["setup"].isin(self.bds.LANE_SETUPS), df["setup"].isin(self.bds.LANE_SETUPS)):
+            lines = self.bds.analyse(df[keep], boot=50)
+            self.assertEqual(len(lines), 1)
+            self.assertIn("Backtest & Calibrate", lines[0])
+
+    def test_the_information_part_counts_the_shipped_big_days_the_lane_by_year_and_what_the_real_scan_would_block(self):
+        df = self.two_lanes(0.9, 0.3)
+        _, lines = self.answer(0.9, 0.3)
+        text = "\n".join(lines)
+        for need in ("The lane year by year", "By setup:", "lane, fresh breakout", "lane, about to break out", "The lane by quality score", "quality under 25", "quality 25 to 50",
+                     "The lane by the market regime", "The lane by the 200-day trend", "Matched episodes: of"):
+            self.assertIn(need, text)
+        ship = df["setup"].isin(self.bds.SHIPPED_SETUPS)
+        big = ship & (df["gain1d"] >= 0.05) & (df["rv15"] >= 2.0)
+        line = next(x for x in lines if x.startswith("shipped, a big day"))
+        self.assertEqual(line.split()[4:6], [str(int(big.sum())), str(int((big & (df["status"] == "CLOSED")).sum()))])        # signals, filled
+        self.assertTrue(any(x.startswith("shipped, not a big day") for x in lines))
+        n_lane = int(df["setup"].isin(self.bds.LANE_SETUPS).sum())
+        self.assertTrue(any(f"Blocked in the real scan: of {n_lane} lane signals, 0 were" in x for x in lines))               # every stock is its own here: nothing is blocked
+
+    def test_the_real_scan_would_block_a_lane_signal_on_a_stock_the_shipped_rule_holds_or_listed_lately(self):
+        book = PortfolioStudy.book([
+            {"symbol": "A", "signal": "2026-01-05", "fill": "2026-01-06", "exit": "2026-02-10", "R": 1.0, "setup": "primed"},   # held until 10 Feb
+            {"symbol": "A", "signal": "2026-02-03", "fill": "2026-02-04", "exit": "2026-02-20", "R": 1.0, "setup": "big_primed"},   # ... so this one is blocked
+            {"symbol": "A", "signal": "2026-03-02", "fill": "2026-03-03", "exit": "2026-03-20", "R": 1.0, "setup": "big_primed"},   # long after: free
+            {"symbol": "B", "signal": "2026-01-05", "setup": "primed"},                                                              # never bought, but listed
+            {"symbol": "B", "signal": "2026-01-15", "fill": "2026-01-16", "exit": "2026-01-30", "R": 1.0, "setup": "big_fresh"},     # 8 sessions later: still in the cool-down
+            {"symbol": "B", "signal": "2026-02-02", "fill": "2026-02-03", "exit": "2026-02-20", "R": 1.0, "setup": "big_fresh"},     # 20 sessions later: free
+            {"symbol": "C", "signal": "2026-01-12", "fill": "2026-01-13", "exit": "2026-01-30", "R": 1.0, "setup": "big_primed"},    # no shipped signal on C
+            {"symbol": "D", "signal": "2026-02-03", "fill": "2026-02-04", "exit": "2026-02-20", "R": 1.0, "setup": "big_primed"},    # the shipped listing comes LATER: no block
+            {"symbol": "D", "signal": "2026-02-10", "fill": "2026-02-11", "exit": "2026-02-27", "R": 1.0, "setup": "fresh"},
+        ])
+        lane, shipped = self.bds.groups(book)
+        hit = self.bds.blocked(book, lane, shipped)
+        got = {(str(book.symbol[i]), str(book.sig[i])): bool(hit[i]) for i in np.nonzero(lane)[0]}
+        self.assertEqual(got, {("A", "2026-02-03"): True, ("A", "2026-03-02"): False, ("B", "2026-01-15"): True, ("B", "2026-02-02"): False,
+                               ("C", "2026-01-12"): False, ("D", "2026-02-03"): False})
+        self.assertFalse(hit[shipped].any())                                                       # only lane signals are ever marked
+
+    def test_the_matched_episodes_follow_each_lane_signal_to_the_next_shipped_listing_of_the_same_stock(self):
+        rows = [("A", "2026-01-05", 100.0, "big_primed"), ("A", "2026-01-20", 110.0, "primed"),     # listed 15 days later, 10% higher
+                ("B", "2026-01-05", 50.0, "big_fresh"),                                               # never listed
+                ("C", "2026-01-05", 80.0, "big_primed"), ("C", "2026-03-30", 90.0, "fresh"),          # listed 84 days later: too long
+                ("D", "2025-12-20", 70.0, "primed"), ("D", "2026-01-05", 75.0, "big_primed")]         # listed BEFORE: not a later entry
+        df = pd.DataFrame(rows, columns=["symbol", "signal_date", "trigger", "setup"])
+        df["signal_date"] = pd.to_datetime(df["signal_date"])
+        ep = self.bds.episodes(df)
+        self.assertEqual((ep["n"], ep["listed"]), (4, 1))
+        self.assertAlmostEqual(ep["share"], 0.25)
+        self.assertAlmostEqual(ep["median_premium"], 0.10)
+        self.assertEqual(ep["median_days"], 15.0)
+        self.assertEqual(self.bds.episodes(df[~df["setup"].isin(self.bds.LANE_SETUPS)])["n"], 0)
+
+    # ---- the files and the command line -------------------------------------------------------------------------------------------
+    def test_the_command_line_reads_the_two_files_prints_the_study_and_saves_it(self):
+        import contextlib
+        import io
+        df = self.two_lanes(0.9, 0.3)
+        with tempfile.TemporaryDirectory() as tmp:
+            shipped_csv, lane_csv, out = os.path.join(tmp, "shipped.csv"), os.path.join(tmp, "lane.csv"), os.path.join(tmp, "out", "study.md")
+            is_lane = df["setup"].isin(self.bds.LANE_SETUPS)
+            df[~is_lane].to_csv(shipped_csv, index=False)
+            df[is_lane].to_csv(lane_csv, index=False)
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                code = self.bds.main([shipped_csv, lane_csv, "--write", out])
+            self.assertEqual(code, 0)
+            self.assertIn("== 6. The answer ==", buf.getvalue())
+            self.assertIn("RESULT:", buf.getvalue())
+            with open(out, encoding="utf-8") as fh:
+                saved = fh.read()
+        self.assertIn("# Big-day lane study", saved)
+        self.assertIn("shipped.csv and lane.csv", saved)
+
+    def test_the_replays_own_files_can_be_read_by_the_study_and_an_empty_lane_file_says_what_to_run(self):
+        import contextlib
+        import io
+        with tempfile.TemporaryDirectory() as tmp:
+            plain_md = self.engine.write_backtest_report(self.plain, self.engine.summarize_backtest(self.plain), "swing", n_stocks=100, out_dir=tmp, tag="yahoo")
+            lane_md = self.engine.write_backtest_report(self.lane, self.engine.summarize_backtest(self.lane), "swing", n_stocks=100, out_dir=tmp, tag="bigday_yahoo")
+            none_md = self.engine.write_backtest_report([], self.engine.summarize_backtest([]), "swing", n_stocks=100, out_dir=tmp, tag="bigday_none")
+            csv = lambda p: p.replace(".md", "_trades.csv")                                         # noqa: E731
+            self.assertIn("bigday_yahoo", os.path.basename(lane_md))
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                self.assertEqual(self.bds.main([csv(plain_md), csv(lane_md)]), 0)
+            self.assertIn(f"Finished signals: {len([t for t in self.lane if t['status'] in ('CLOSED', 'UNFILLED')])} of the big-day lane", buf.getvalue())
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                self.assertEqual(self.bds.main([csv(plain_md), csv(none_md)]), 0)
+            self.assertIn("Backtest & Calibrate", buf.getvalue())
 
 
 class HoldLimitStudy(unittest.TestCase):

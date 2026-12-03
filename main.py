@@ -783,6 +783,7 @@ def cmd_backtest(scan_mode: str = "swing", test_days: int | None = None) -> int:
     logger.info(f"Summary: {stats}")
     if source == "yahoo":
         _early_turn_up_lane(bars, scan_mode, test_days, note)
+        _big_day_lane(bars, scan_mode, test_days, note)
     return 0
 
 
@@ -798,6 +799,20 @@ def _early_turn_up_lane(bars: dict, scan_mode: str, test_days: int, note: str) -
         logger.info(f"Early turn-up lane report written to {path}")
     except Exception:  # noqa: BLE001 - research only
         logger.warning("The early turn-up lane could not be replayed", exc_info=True)
+
+
+def _big_day_lane(bars: dict, scan_mode: str, test_days: int, note: str) -> None:
+    """RESEARCH (2 Dec 2026, backtest/big_day_study.py): the big-volume days the quality gate drops, replayed on the same bars with the same trade plan and written to their
+    own file (backtest_<mode>_bigday_yahoo_<date>_trades.csv, setups named big_fresh / big_primed), so the shipped file and every study made on it stay exactly as they were.
+    A failure here is logged and never fails the run: the shipped replay above is already saved."""
+    try:
+        from backtest import big_day_study
+        from backtest.engine import run_backtest, summarize_backtest, write_backtest_report
+        lane = big_day_study.label(run_backtest(bars, scan_mode=scan_mode, test_days=test_days, candidates_fn=big_day_study.candidates))
+        path = write_backtest_report(lane, summarize_backtest(lane), scan_mode, n_stocks=len(bars), tag="bigday_yahoo", data_note=note)
+        logger.info(f"Big-day lane report written to {path}")
+    except Exception:  # noqa: BLE001 - research only
+        logger.warning("The big-day lane could not be replayed", exc_info=True)
 
 
 # --------------------------------------------------------------------------- #
