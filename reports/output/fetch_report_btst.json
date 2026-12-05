@@ -1,43 +1,48 @@
 {
- "at": "2026-12-04 14:47 IST",
- "budget_s": 1139,
- "kind": "watchlist",
- "loaded": 150,
- "market_line_source": "^NSEI",
+ "at": "2026-12-05 15:02 IST",
+ "budget_s": 4500,
+ "kind": "universe",
+ "loaded": 496,
+ "market_line_source": "NIFTYBEES",
  "quote_note": "",
- "requested": 150,
- "route": "quotes",
+ "requested": 500,
+ "route": "candles",
  "scan": "btst",
- "scored": 150,
- "seconds": 98,
+ "scored": 489,
+ "seconds": 1013,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
-    "Access denied because of exceeding access rate",
+    "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Read timed out. (read timeout=7)",
     1
    ]
   ],
-  "failed": 0,
-  "loaded": 7,
+  "failed": 4,
+  "loaded": 496,
   "no_data": [],
   "no_data_n": 0,
-  "not_found": [],
-  "not_found_n": 0,
+  "not_found": [
+   "EMBASSY",
+   "STLTECH",
+   "BAGMANE",
+   "BIRET"
+  ],
+  "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 19,
-   "rate_limited": 12,
-   "refused": 12,
-   "slowed_calls": 16,
-   "slowest_calls": 16,
-   "wait_now_s": 2.5
+   "calls": 515,
+   "rate_limited": 18,
+   "refused": 19,
+   "slowed_calls": 157,
+   "slowest_calls": 157,
+   "wait_now_s": 0.4
   },
   "recovered": 1,
   "refused": [],
   "refused_n": 0,
-  "requested": 7,
-  "seconds": 86,
+  "requested": 500,
+  "seconds": 1013,
   "stopped": ""
  }
 }
