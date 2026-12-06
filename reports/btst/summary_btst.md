@@ -1,4 +1,4 @@
-# 🌙 BTST scan - Sat 5 Dec 2026, 3:02 PM IST
+# 🌙 BTST scan - Sun 6 Dec 2026, 3:03 PM IST
 
 *Based on the close of Fri 04 Dec 2026*
 

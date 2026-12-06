@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 15:02 IST",
+ "at": "2026-12-06 15:03 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 496,
@@ -9,40 +9,35 @@
  "route": "candles",
  "scan": "btst",
  "scored": 489,
- "seconds": 1013,
+ "seconds": 1041,
  "store": {
   "cooldowns": 0,
-  "errors": [
-   [
-    "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Read timed out. (read timeout=7)",
-    1
-   ]
-  ],
+  "errors": [],
   "failed": 4,
   "loaded": 496,
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
    "EMBASSY",
-   "STLTECH",
    "BAGMANE",
-   "BIRET"
+   "BIRET",
+   "STLTECH"
   ],
   "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 515,
+   "calls": 514,
    "rate_limited": 18,
-   "refused": 19,
-   "slowed_calls": 157,
-   "slowest_calls": 157,
-   "wait_now_s": 0.4
+   "refused": 18,
+   "slowed_calls": 152,
+   "slowest_calls": 152,
+   "wait_now_s": 2.5
   },
-  "recovered": 1,
+  "recovered": 0,
   "refused": [],
   "refused_n": 0,
   "requested": 500,
-  "seconds": 1013,
+  "seconds": 1041,
   "stopped": ""
  }
 }
