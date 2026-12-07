@@ -1,53 +1,54 @@
-📈 <b>SWING SCAN</b> · Fri 04 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.4% today · global supportive
-📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Mon 07 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.4% today · global hostile
+📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 495 stocks checked, 77 in a breakout setup, 53 passed the quality filter - all already on your list.
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>BEL</b> 👀 · Quality 78/100 · picked 3 Dec
-Buy at <b>429.70</b> · order valid 4 more sessions
-Profit marks 450.95 · 472.15 · 493.35
-<b>MOTILALOFS</b> 👀 · Quality 70/100 · picked 3 Dec
-Buy at <b>1,280.40</b> · order valid 4 more sessions
-Profit marks 1,387.25 · 1,494.10 · 1,600.95
-<b>VBL</b> 👀 · Quality 64/100 · picked 30 Nov
-Buy at <b>445.25</b> · order valid 1 more session
-Profit marks 471.00 · 496.70 · 522.45
+<b>1. UNITDSPR</b> 👀 About to break out (2.8% below the 50-day high) · Quality 76/100 · FMCG
+Buy at <b>1,523.15</b> · skip if it opens above 1,568.80
+Stop <b>1,434.40</b> (-5.8%) · trail 11.6%
+Profit marks 1,611.90 · 1,700.60 · 1,789.30
+near 52-wk high · low volatility · delivery ~54%
+
+<b>2. RBLBANK</b> 👀 About to break out (3.0% below the 50-day high) · Quality 52/100
+Buy at <b>430.50</b> · skip if it opens above 443.40
+Stop <b>398.35</b> (-7.5%) · trail 14.9%
+Profit marks 462.65 · 494.80 · 526.90
+near 52-wk high · strong 12-mo return · delivery ~45%
+⚠️ 200-day trend rising, but already spiked 6% in 5 days - buy in continuation, not on a dip
+
++65 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>ACE</b> · Quality 63/100 · 12-mo +34%
-3.5% below its 50-day high (1,368.00)
-<b>POWERINDIA</b> · Quality 60/100 · 12-mo +48%
-4.0% below its 50-day high (33,600.00)
-<b>GRAPHITE</b> · Quality 56/100 · 12-mo +49%
-4.1% below its 50-day high (861.50)
-<b>BELRISE</b> · Quality 70/100 · 12-mo +45%
-4.6% below its 50-day high (254.28)
-<b>RBLBANK</b> · Quality 61/100 · 12-mo +31%
-4.8% below its 50-day high (429.60)
-+2 more building up (all of them are in the dashboard)
+<b>GRAPHITE</b> · Quality 64/100 · 12-mo +48%
+4.5% below its 50-day high (861.50)
+<b>ZYDUSLIFE</b> · Quality 89/100 · 12-mo +28%
+4.9% below its 50-day high (1,266.60)
+<b>GRANULES</b> · Quality 77/100 · 12-mo +51%
+5.2% below its 50-day high (884.00)
+<b>BELRISE</b> · Quality 84/100 · 12-mo +43%
+5.8% below its 50-day high (254.28)
 
 📒 <b>YOUR LIST</b>
-• <b>CHOLAFIN</b> - sold at 1,733.96: stop-loss hit (-1.0R, -7.8% after costs)
-• <b>CEMPRO</b> - sold at 1,271.91: stop-loss hit (-1.0R, -10.6% after costs)
-• <b>RELIANCE</b> - sold at 1,326.88: stop-loss hit (-1.1R, -4.6% after costs)
-• <b>LAURUSLABS</b> - raise your stop-loss 2,194.85 → <b>2,210.46</b>
-• <b>KOTAKBANK</b> - raise your stop-loss 458.68 → <b>467.73</b>
-• <b>BSE</b> - raise your stop-loss 3,446.76 → <b>3,481.74</b>
-• <b>DIVISLAB</b> - raise your stop-loss 10,972.91 → <b>11,111.36</b>
-• <b>GAIL</b> - raise your stop-loss 167.98 → <b>168.13</b>
-• <b>MCX</b> - raise your stop-loss 3,446.20 → <b>3,455.95</b>
-• <b>BOSCHLTD</b> - raise your stop-loss 47,686.81 → <b>47,775.69</b>
-• <b>GROWW</b> - raise your stop-loss 190.40 → <b>199.96</b>
-• <b>AUROPHARMA</b> - raise your stop-loss 1,632.50 → <b>1,652.67</b>
-• ...and 5 more update(s) in the dashboard
+• <b>GRASIM</b> - buy order expired; no trade
+• <b>NTPC</b> - buy order expired; no trade
+• <b>VBL</b> - buy order expired; no trade
+• <b>GVT&amp;D</b> - buy order expired; no trade
+• <b>HCLTECH</b> - bought at 1,471.95 (buy order triggered)
+• <b>DRREDDY</b> - raise your stop-loss 1,248.60 → <b>1,277.04</b>
+• <b>LAURUSLABS</b> - raise your stop-loss 2,210.46 → <b>2,346.91</b>
+• <b>COFORGE</b> - raise your stop-loss 1,849.51 → <b>1,861.16</b>
+• <b>SONACOMS</b> - raise your stop-loss 804.73 → <b>813.03</b>
+• <b>DIVISLAB</b> - raise your stop-loss 11,111.36 → <b>11,140.78</b>
+• <b>GAIL</b> - raise your stop-loss 168.13 → <b>171.74</b>
+• <b>BOSCHLTD</b> - raise your stop-loss 47,775.69 → <b>49,815.19</b>
+• ...and 6 more update(s) in the dashboard
 
-<b>WAITING TO BUY (12)</b> - buy when the price rises to:
-BEL 429.70 · MOTILALOFS 1,280.40
-KAJARIACER 1,268.45 · ASAHIINDIA 1,211.35
-JKCEMENT 5,606.20 · SOLARINDS 20,921.80
-HCLTECH 1,471.95 · GICRE 354.00
-GRASIM 3,256.50 · NTPC 334.55
-VBL 445.25 · GVT&amp;D 4,522.55
+<b>WAITING TO BUY (10)</b> - buy when the price rises to:
+NEULANDLAB 22,990.90 · ACE 1,370.75
+NH 2,074.15 · BEL 429.70
+MOTILALOFS 1,280.40 · KAJARIACER 1,268.45
+ASAHIINDIA 1,211.35 · JKCEMENT 5,606.20
+SOLARINDS 20,921.80 · GICRE 354.00
