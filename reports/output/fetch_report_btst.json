@@ -1,43 +1,14 @@
 {
- "at": "2026-12-06 15:03 IST",
- "budget_s": 4500,
- "kind": "universe",
- "loaded": 496,
- "market_line_source": "NIFTYBEES",
+ "at": "2026-12-07 14:46 IST",
+ "budget_s": 0,
+ "kind": "watchlist",
+ "loaded": 150,
+ "market_line_source": "^NSEI",
  "quote_note": "",
- "requested": 500,
- "route": "candles",
+ "requested": 150,
+ "route": "quotes",
  "scan": "btst",
- "scored": 489,
- "seconds": 1041,
- "store": {
-  "cooldowns": 0,
-  "errors": [],
-  "failed": 4,
-  "loaded": 496,
-  "no_data": [],
-  "no_data_n": 0,
-  "not_found": [
-   "EMBASSY",
-   "BAGMANE",
-   "BIRET",
-   "STLTECH"
-  ],
-  "not_found_n": 4,
-  "not_reached": 0,
-  "pace": {
-   "calls": 514,
-   "rate_limited": 18,
-   "refused": 18,
-   "slowed_calls": 152,
-   "slowest_calls": 152,
-   "wait_now_s": 2.5
-  },
-  "recovered": 0,
-  "refused": [],
-  "refused_n": 0,
-  "requested": 500,
-  "seconds": 1041,
-  "stopped": ""
- }
+ "scored": 150,
+ "seconds": 11,
+ "store": {}
 }
