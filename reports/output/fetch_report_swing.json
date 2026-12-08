@@ -1,50 +1,52 @@
 {
- "at": "2026-12-07 16:50 IST",
+ "at": "2026-12-08 16:50 IST",
  "budget_s": 4500,
  "kind": "universe",
- "loaded": 495,
+ "loaded": 496,
  "market_line_source": "NIFTYBEES",
  "quote_note": "",
  "requested": 500,
  "route": "candles",
  "scan": "swing",
- "scored": 488,
- "seconds": 2660,
+ "scored": 489,
+ "seconds": 2663,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
     "Access denied because of exceeding access rate",
-    15
+    22
+   ],
+   [
+    "Too many requests [AB1021]",
+    1
    ]
   ],
-  "failed": 5,
-  "loaded": 495,
+  "failed": 4,
+  "loaded": 496,
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "BAGMANE",
-   "STLTECH",
+   "BIRET",
    "EMBASSY",
-   "BIRET"
+   "BAGMANE",
+   "STLTECH"
   ],
   "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 726,
-   "rate_limited": 231,
-   "refused": 231,
-   "slowed_calls": 711,
-   "slowest_calls": 711,
+   "calls": 720,
+   "rate_limited": 224,
+   "refused": 224,
+   "slowed_calls": 710,
+   "slowest_calls": 710,
    "wait_now_s": 2.5
   },
-  "recovered": 13,
-  "refused": [
-   "SRF"
-  ],
-  "refused_n": 1,
+  "recovered": 23,
+  "refused": [],
+  "refused_n": 0,
   "requested": 500,
-  "seconds": 2660,
+  "seconds": 2663,
   "stopped": ""
  }
 }
