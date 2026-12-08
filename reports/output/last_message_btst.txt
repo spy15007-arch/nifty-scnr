@@ -1,33 +1,24 @@
-🌙 <b>BTST SCAN</b> · Mon 07 Dec, 2:46 PM · live prices
+🌙 <b>BTST SCAN</b> · Tue 08 Dec, 2:46 PM · live prices
 🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.2% today · global hostile
-📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
+📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (4 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (7 Dec close) with live quotes; breadth is as of that close
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>BEL</b> 👀 · Quality 79/100 · picked 3 Dec
-Buy at <b>429.70</b> · order valid 4 more sessions
-Profit marks 450.95 · 472.15 · 493.35
+<b>UNITDSPR</b> 👀 · Quality 75/100 · picked 7 Dec
+Buy at <b>1,523.15</b> · order valid 5 more sessions
+Profit marks 1,611.90 · 1,700.60 · 1,789.30
+<b>ACE</b> 👀 · Quality 69/100 · picked 7 Dec
+Buy at <b>1,370.75</b> · order valid 5 more sessions
+Profit marks 1,472.30 · 1,573.80 · 1,675.35
 
 <b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. NEULANDLAB</b> 👀 About to break out (2.8% below the 50-day high) · Quality 72/100
-Buy at <b>22,990.90</b> · skip if it opens above 23,680.60
-Stop <b>21,507.70</b> (-6.5%) · trail 12.9%
-Profit marks 24,474.10 · 25,957.30 · 27,440.45
-200-day trend rising · near 52-wk high · delivery ~50%
+<b>1. JINDALSTEL</b> 👀 About to break out (2.8% below the 50-day high) · Quality 56/100 · Metal
+Buy at <b>1,177.90</b> · skip if it opens above 1,213.20
+Stop <b>1,100.20</b> (-6.6%) · trail 13.2%
+Profit marks 1,255.60 · 1,333.30 · 1,411.00
+near 52-wk high · low volatility · delivery ~45%
 
-<b>2. ACE</b> 👀 About to break out (1.6% below the 50-day high) · Quality 62/100
-Buy at <b>1,370.75</b> · skip if it opens above 1,411.85
-Stop <b>1,269.20</b> (-7.4%) · trail 14.8%
-Profit marks 1,472.30 · 1,573.80 · 1,675.35
-near 52-wk high · 200-day trend rising · delivery ~43%
-
-<b>3. NH</b> 👀 About to break out (2.0% below the 50-day high) · Quality 57/100
-Buy at <b>2,074.15</b> · skip if it opens above 2,136.35
-Stop <b>1,937.65</b> (-6.6%) · trail 13.2%
-Profit marks 2,210.65 · 2,347.10 · 2,483.55
-near 52-wk high · low volatility · delivery ~51%
-
-+54 more qualify but are already on your list.
++59 more qualify but are already on your list.
