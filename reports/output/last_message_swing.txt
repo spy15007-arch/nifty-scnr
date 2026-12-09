@@ -1,53 +1,63 @@
-📈 <b>SWING SCAN</b> · Tue 08 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.4% today · global hostile
-📊 <b>BREADTH</b> 61% (stocks above their 50-day average) - healthy market
+📈 <b>SWING SCAN</b> · Wed 09 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.1% today · global neutral
+📊 <b>BREADTH</b> 62% (stocks above their 50-day average) - healthy market
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>CPPLUS</b> 👀 💪 · Quality 93/100 · picked 8 Dec
+Buy at <b>4,629.25</b> · order valid 4 more sessions
+Profit marks 4,986.00 · 5,342.75 · 5,699.50
+<b>KALYANKJIL</b> 👀 💪 · Quality 58/100 · picked 9 Dec
+Buy at <b>730.85</b> · order valid 5 more sessions
+Profit marks 806.70 · 882.50 · 958.30
+<b>ENGINERSIN</b> 👀 💪 · Quality 55/100 · picked 9 Dec
+Buy at <b>324.30</b> · order valid 5 more sessions
+Profit marks 353.90 · 383.45 · 413.05
++4 more earlier picks also still qualify (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. CPPLUS</b> 👀 About to break out (2.1% below the 50-day high) · Quality 90/100
-Buy at <b>4,629.25</b> · skip if it opens above 4,768.10
-Stop <b>4,272.50</b> (-7.7%) · trail 15.4%
-Profit marks 4,986.00 · 5,342.75 · 5,699.50
-💪 strong uptrend · strong 12-mo return · near 52-wk high · delivery ~48%
-⚠️ Already spiked 6% in 5 days - buy in continuation, not on a dip
+<b>1. INDUSINDBK</b> 👀 About to break out (2.6% below the 50-day high) · Quality 52/100 · Bank
+Buy at <b>1,006.65</b> · skip if it opens above 1,036.80
+Stop <b>926.25</b> (-8.0%) · trail 16.0%
+Profit marks 1,087.05 · 1,167.45 · 1,247.80
+very liquid · near 52-wk high · delivery ~49%
 
-+59 more qualify but are already on your list.
++63 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>GRAPHITE</b> · Quality 64/100 · 12-mo +50%
-4.1% below its 50-day high (861.50)
-<b>GRANULES</b> · Quality 76/100 · 12-mo +49%
-4.2% below its 50-day high (884.00)
-<b>TITAN</b> · Quality 83/100 · 12-mo +24%
-4.5% below its 50-day high (5,056.60)
-<b>ZYDUSLIFE</b> · Quality 90/100 · 12-mo +29%
-4.9% below its 50-day high (1,266.60)
-<b>POWERINDIA</b> · Quality 82/100 · 12-mo +43%
-5.4% below its 50-day high (33,600.00)
-+1 more building up (all of them are in the dashboard)
+<b>IGIL</b> · Quality 58/100 · 12-mo +50%
+3.9% below its 50-day high (507.35)
+<b>VIJAYA</b> · Quality 53/100 · 12-mo +58%
+4.0% below its 50-day high (1,663.20)
+<b>GRAPHITE</b> · Quality 71/100 · 12-mo +52%
+4.0% below its 50-day high (861.50)
+<b>GRANULES</b> · Quality 83/100 · 12-mo +47%
+5.0% below its 50-day high (884.00)
+<b>TITAN</b> · Quality 84/100 · 12-mo +23%
+5.8% below its 50-day high (5,056.60)
 
 📒 <b>YOUR LIST</b>
-• <b>SOLARINDS</b> - buy order expired; no trade
-• <b>GICRE</b> - buy order expired; no trade
-• <b>ASAHIINDIA</b> - bought at 1,211.35 (buy order triggered)
-• <b>DRREDDY</b> - raise your stop-loss 1,277.04 → <b>1,285.74</b>
-• <b>COFORGE</b> - raise your stop-loss 1,861.16 → <b>1,874.79</b>
-• <b>ATHERENERG</b> - raise your stop-loss 1,566.50 → <b>1,588.98</b>
-• <b>GAIL</b> - raise your stop-loss 171.74 → <b>175.76</b>
-• <b>MCX</b> - raise your stop-loss 3,455.95 → <b>3,459.06</b>
-• <b>BOSCHLTD</b> - raise your stop-loss 49,815.19 → <b>49,970.04</b>
-• <b>NAVINFLUOR</b> - raise your stop-loss 9,028.78 → <b>9,323.77</b>
-• <b>MAHABANK</b> - raise your stop-loss 83.93 → <b>84.04</b>
-• <b>MEESHO</b> - raise your stop-loss 223.52 → <b>224.54</b>
-• ...and 1 more update(s) in the dashboard
+• <b>SHREECEM</b> - sold at 23,765.61: stop-loss hit (-1.1R, -6.4% after costs)
+• <b>MGL</b> - sold at 1,057.51: stop-loss hit (-1.0R, -7.7% after costs)
+• <b>PTCIL</b> - sold at 24,011.08: stop-loss hit (-1.0R, -8.5% after costs)
+• <b>KAJARIACER</b> - buy order expired; no trade
+• <b>JKCEMENT</b> - buy order expired; no trade
+• <b>MOTILALOFS</b> - bought at 1,280.40 (buy order triggered)
+• <b>NH</b> - bought at 2,074.15 (buy order triggered)
+• <b>ANANDRATHI</b> - raise your stop-loss 2,168.17 → <b>2,173.94</b>
+• <b>COFORGE</b> - raise your stop-loss 1,874.79 → <b>1,882.64</b>
+• <b>SONACOMS</b> - raise your stop-loss 813.03 → <b>817.02</b>
+• <b>ETERNAL</b> - raise your stop-loss 321.29 → <b>338.58</b>
+• <b>MCX</b> - raise your stop-loss 3,459.06 → <b>3,485.03</b>
+• ...and 10 more update(s) in the dashboard
 
 <b>WAITING TO BUY (10)</b> - buy when the price rises to:
-JINDALSTEL 1,177.90 · NEULANDLAB 22,990.90
-ACE 1,370.75 · NH 2,074.15
-UNITDSPR 1,523.15 · RBLBANK 430.50
-BEL 429.70 · MOTILALOFS 1,280.40
-KAJARIACER 1,268.45 · JKCEMENT 5,606.20
+KALYANKJIL 730.85 · ENGINERSIN 324.30
+ZYDUSLIFE 1,269.15 · JINDALSTEL 1,177.90
+CPPLUS 4,629.25 · NEULANDLAB 22,990.90
+ACE 1,370.75 · UNITDSPR 1,523.15
+RBLBANK 430.50 · BEL 429.70
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
