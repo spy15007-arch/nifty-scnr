@@ -1,24 +1,36 @@
-🌙 <b>BTST SCAN</b> · Tue 08 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.2% today · global hostile
-📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Wed 09 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty 0.0% today · global neutral
+📊 <b>BREADTH</b> 61% (stocks above their 50-day average) - healthy market
 
-ℹ️ Quick check of last night's 150-stock watchlist (7 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (8 Dec close) with live quotes; breadth is as of that close
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>UNITDSPR</b> 👀 · Quality 75/100 · picked 7 Dec
-Buy at <b>1,523.15</b> · order valid 5 more sessions
-Profit marks 1,611.90 · 1,700.60 · 1,789.30
-<b>ACE</b> 👀 · Quality 69/100 · picked 7 Dec
-Buy at <b>1,370.75</b> · order valid 5 more sessions
-Profit marks 1,472.30 · 1,573.80 · 1,675.35
+<b>CPPLUS</b> 👀 💪 · Quality 91/100 · picked 8 Dec
+Buy at <b>4,629.25</b> · order valid 5 more sessions
+Profit marks 4,986.00 · 5,342.75 · 5,699.50
 
 <b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. JINDALSTEL</b> 👀 About to break out (2.8% below the 50-day high) · Quality 56/100 · Metal
-Buy at <b>1,177.90</b> · skip if it opens above 1,213.20
-Stop <b>1,100.20</b> (-6.6%) · trail 13.2%
-Profit marks 1,255.60 · 1,333.30 · 1,411.00
-near 52-wk high · low volatility · delivery ~45%
+<b>1. KALYANKJIL</b> 👀 About to break out (2.3% below the 50-day high) · Quality 51/100
+Buy at <b>730.85</b> · skip if it opens above 752.75
+Stop <b>655.00</b> (-10.4%) · trail 20.7%
+Profit marks 806.70 · 882.50 · 958.30
+💪 strong uptrend · very liquid · near 52-wk high · delivery ~20%
 
-+59 more qualify but are already on your list.
+<b>2. ENGINERSIN</b> 👀 About to break out (1.5% below the 50-day high) · Quality 50/100
+Buy at <b>324.30</b> · skip if it opens above 334.00
+Stop <b>294.70</b> (-9.1%) · trail 18.2%
+Profit marks 353.90 · 383.45 · 413.05
+💪 strong uptrend · near 52-wk high · strong 12-mo return · delivery ~36%
+⚠️ Already spiked 4% in 5 days - buy in continuation, not on a dip
+
+<b>3. ZYDUSLIFE</b> 👀 About to break out (2.9% below the 50-day high) · Quality 86/100 · Pharma
+Buy at <b>1,269.15</b> · skip if it opens above 1,307.20
+Stop <b>1,189.15</b> (-6.3%) · trail 12.6%
+Profit marks 1,349.15 · 1,429.10 · 1,509.10
+near 52-wk high · 200-day trend rising · delivery ~55%
+
++61 more qualify but are already on your list.
+
+<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
