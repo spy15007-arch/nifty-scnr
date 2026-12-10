@@ -1,4 +1,73 @@
 <!-- scan-section -->
+# 📈 Swing scan - Thu 10 Dec 2026, 4:51 PM IST
+
+*Based on the close of Thu 10 Dec 2026*
+
+**Market:** 🧭 🟢 Bullish · Nifty -0.7% today · global neutral
+
+**Breadth:** 59% of liquid stocks are above their 50-day average (mixed)
+
+*Funnel: 496 stocks checked → 2 fresh breakouts + 72 about to break → 47 in the top half by quality → 0 listed, 47 already on the list*
+
+| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
+| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
+| - | No new pick | - | - | - | - | - | - |
+
+**Earlier picks, still strong** (picked before, order still waiting - no new order):
+
+- **SUNPHARMA** - picked 2026-12-10, buy at 1,973.95 (order still waiting, valid 5 more sessions), quality 92/100, profit marks 2,081.85 · 2,189.75 · 2,297.65
+- **PIDILITIND** - picked 2026-12-10, buy at 1,633.30 (order still waiting, valid 5 more sessions), quality 86/100, profit marks 1,728.90 · 1,824.50 · 1,920.05
+- **ZYDUSLIFE** - picked 2026-12-09, buy at 1,269.15 (order still waiting, valid 4 more sessions), quality 81/100, profit marks 1,349.15 · 1,429.10 · 1,509.10
+- **ACE** - picked 2026-12-07, buy at 1,370.75 (order still waiting, valid 2 more sessions), quality 59/100, profit marks 1,472.30 · 1,573.80 · 1,675.35
+
+Already on your list (not repeated): 360ONE, ABB, ACE, ACUTAAS, ANANDRATHI, APOLLOHOSP, ATHERENERG, AXISBANK, BEL, BOSCHLTD, COFORGE, CRAFTSMAN, CUPID, DELHIVERY, DIVISLAB, DRREDDY, EICHERMOT, ETERNAL, GAIL, GLENMARK
+
+**Building up, near a breakout** (watch only - no order yet): strong stocks 3%-6% below their 50-day high; one joins the picks when it gets within 3% of that high.
+
+| Stock | Quality | Below its 50-day high | 50-day high | 12-month return |
+| :-- | :-: | :-: | --: | :-: |
+| **TITAN** | 80 | 4.8% | 5,056.60 | +26% |
+| **GRAPHITE** | 73 | 4.9% | 861.50 | +50% |
+| **VIJAYA** | 62 | 4.9% | 1,663.20 | +57% |
+| **GRANULES** | 81 | 5.1% | 884.00 | +48% |
+
+## Trades already on your list
+
+YOUR LIST
+• BEL - buy order expired; no trade
+• CPPLUS - bought at 4,629.25 (buy order triggered)
+
+BOUGHT, NOT SOLD YET (108) - sell if the price falls to:
+CPPLUS 4,272.51 · NH 1,937.69
+MOTILALOFS 1,173.56 · ASAHIINDIA 1,124.49
+ABBOTINDIA 26,348.18 · GESHIP 1,539.34
+HCLTECH 1,385.26 · INOXINDIA 2,016.31
+ABB 6,927.95 · JSWCEMENT 123.73
+LUPIN 2,025.13 · HAL 4,840.25
+HINDUNILVR 2,059.65 · ABDL 782.77
+RUBICON 1,693.92 · RKFORGE 730.20
+AETHER 1,637.46 · ANTHEM 953.43
+STARHEALTH 540.27 · MOTHERSON 154.71
+MRF 125,935.94 · ZENTEC 1,764.44↑
+INDIGO 5,326.52 · CIPLA 1,386.26
+↑ = moved up today
+...and 84 more in the dashboard
+
+WAITING TO BUY (11) - buy when the price rises to:
+SUNPHARMA 1,973.95 · PIDILITIND 1,633.30
+KALYANKJIL 730.85 · ENGINERSIN 324.30
+ZYDUSLIFE 1,269.15 · INDUSINDBK 1,006.65
+JINDALSTEL 1,177.90 · NEULANDLAB 22,990.90
+ACE 1,370.75 · UNITDSPR 1,523.15
+RBLBANK 430.50
+
+---
+*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
+
+*Record since 21 Oct: 24 sold, 0% won, average -1.05R (-7.5% per trade after costs) - too few to judge yet (need 30+)
+Open now: 74 of 108 up, average +5.7% after costs (not final)*
+
+<!-- scan-section -->
 # 🌙 BTST scan - Thu 10 Dec 2026, 2:46 PM IST
 
 *Live prices at 2:46 PM IST (today's volume projected to a full day)*
@@ -1128,50 +1197,3 @@ POWERGRID 274.60
 
 *Record since 21 Oct: 9 sold, 0% won, average -1.05R (-7.4% per trade after costs) - too few to judge yet (need 30+)
 Open now: 56 of 98 up, average +2.7% after costs (not final)*
-
-<!-- scan-section -->
-# 🌙 BTST scan - Fri 27 Nov 2026, 3:05 PM IST
-
-*Live prices at 3:05 PM IST (today's volume projected to a full day)*
-
-**Market:** 🧭 🟢 Mildly bullish · Nifty -1.1% today · global hostile
-
-**Breadth:** 58% of liquid stocks are above their 50-day average (mixed)
-
-*Quick check of last night's 142-stock watchlist (25 Nov close) with live prices; breadth is as of that close*
-
-*Live quotes not used (quotes matched only 20 of 150 stocks); candles were fetched one by one instead*
-
-*Funnel: 142 stocks checked → 0 fresh breakouts + 59 about to break → 51 in the top half by quality → 3 listed, 48 already on the list*
-
-| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
-| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **HAL** | 👀 About to break out (1.2% below the 50-day high) | 66 | Buy at 5,158.30 (GTT / stop-limit buy order; skip if it opens above 5,313.00) | 4,840.25 (-6.2%) | 12.3% | 44% |
-| 2 | **HINDUNILVR** | 👀 About to break out (1.8% below the 50-day high) | 61 | Buy at 2,175.05 (GTT / stop-limit buy order; skip if it opens above 2,240.30) | 2,059.65 (-5.3%) | 10.6% | 55% |
-| 3 | **ABDL** | 👀 About to break out (2.6% below the 50-day high) | 56 | Buy at 856.45 (GTT / stop-limit buy order; skip if it opens above 882.10) | 782.75 (-8.6%) | 17.2% | 47% |
-
-**Earlier picks, still strong** (picked before, order still waiting - no new order):
-
-- **SUNPHARMA** - picked 2026-11-19, buy at 1,947.80 (order still waiting, valid 1 more session), quality 93/100, profit marks 2,065.25 · 2,182.65 · 2,300.05
-- **LICI** - picked 2026-11-20, buy at 418.65 (order still waiting, valid 2 more sessions), quality 91/100, profit marks 442.55 · 466.40 · 490.25
-- **PIDILITIND** - picked 2026-11-19, buy at 1,632.20 (order still waiting, valid 1 more session), quality 86/100, profit marks 1,727.75 · 1,823.25 · 1,918.75
-- **POWERGRID** - picked 2026-11-20, buy at 274.60 (order still waiting, valid 2 more sessions), quality 80/100, profit marks 290.95 · 307.25 · 323.55
-- **IDFCFIRSTB** - picked 2026-11-25, buy at 89.80 (order still waiting, valid 4 more sessions), quality 67/100, profit marks 96.10 · 102.40 · 108.70
-
-Already on your list (not repeated): TATACONSUM, HEROMOTOCO, DLF, UNITDSPR, GLENMARK, BEL, DRREDDY, MANKIND, TRENT, DIVISLAB, CIPLA, LAURUSLABS, APOLLOHOSP, ANANDRATHI, DELHIVERY, RELIANCE, HDFCBANK, SHREECEM, M&M, ANURAS
-
-## Trades already on your list
-
-YOUR LIST
-• IGIL - buy order expired; no trade
-• PRESTIGE - bought at 1,707.55 (buy order triggered)
-• LODHA - bought at 1,245.10 (buy order triggered)
-• TORNTPHARM - bought at 5,020.05 (buy order triggered)
-• LAURUSLABS - raise your stop-loss 2,097.89 → 2,136.27
-• MARICO - raise your stop-loss 820.38 → 823.80
-
----
-*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
-
-*Record since 21 Oct: 7 sold, 0% won, average -1.05R (-7.3% per trade after costs) - too few to judge yet (need 30+)
-Open now: 59 of 95 up, average +3.1% after costs (not final)*
