@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 14:46 IST",
+ "at": "2026-12-11 14:47 IST",
  "budget_s": 1126,
  "kind": "watchlist",
  "loaded": 150,
@@ -9,30 +9,35 @@
  "route": "quotes",
  "scan": "btst",
  "scored": 150,
- "seconds": 18,
+ "seconds": 91,
  "store": {
   "cooldowns": 0,
-  "errors": [],
+  "errors": [
+   [
+    "Access denied because of exceeding access rate",
+    2
+   ]
+  ],
   "failed": 0,
-  "loaded": 4,
+  "loaded": 6,
   "no_data": [],
   "no_data_n": 0,
   "not_found": [],
   "not_found_n": 0,
   "not_reached": 0,
   "pace": {
-   "calls": 4,
-   "rate_limited": 0,
-   "refused": 0,
-   "slowed_calls": 0,
-   "slowest_calls": 0,
-   "wait_now_s": 0.4
+   "calls": 18,
+   "rate_limited": 12,
+   "refused": 12,
+   "slowed_calls": 14,
+   "slowest_calls": 14,
+   "wait_now_s": 2.5
   },
-  "recovered": 0,
+  "recovered": 2,
   "refused": [],
   "refused_n": 0,
-  "requested": 4,
-  "seconds": 7,
+  "requested": 6,
+  "seconds": 77,
   "stopped": ""
  }
 }
