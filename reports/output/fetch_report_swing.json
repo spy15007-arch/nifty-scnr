@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 16:51 IST",
+ "at": "2026-12-11 16:49 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 496,
@@ -9,13 +9,21 @@
  "route": "candles",
  "scan": "swing",
  "scored": 488,
- "seconds": 2728,
+ "seconds": 2637,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
     "Access denied because of exceeding access rate",
-    11
+    15
+   ],
+   [
+    "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url\u2026",
+    3
+   ],
+   [
+    "Too many requests [AB1021]",
+    1
    ]
   ],
   "failed": 4,
@@ -23,26 +31,26 @@
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "STLTECH",
-   "BAGMANE",
    "BIRET",
-   "EMBASSY"
+   "EMBASSY",
+   "BAGMANE",
+   "STLTECH"
   ],
   "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 719,
-   "rate_limited": 223,
-   "refused": 223,
-   "slowed_calls": 710,
-   "slowest_calls": 710,
+   "calls": 713,
+   "rate_limited": 210,
+   "refused": 217,
+   "slowed_calls": 700,
+   "slowest_calls": 700,
    "wait_now_s": 2.5
   },
-  "recovered": 11,
+  "recovered": 19,
   "refused": [],
   "refused_n": 0,
   "requested": 500,
-  "seconds": 2728,
+  "seconds": 2637,
   "stopped": ""
  }
 }

@@ -1,46 +1,48 @@
-📈 <b>SWING SCAN</b> · Thu 10 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.7% today · global neutral
-📊 <b>BREADTH</b> 59% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Fri 11 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.6% today · global supportive
+📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 496 stocks checked, 74 in a breakout setup, 47 passed the quality filter - all already on your list.
+<b>NO NEW PICK.</b> 496 stocks checked, 91 in a breakout setup, 59 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>SUNPHARMA</b> 👀 · Quality 92/100 · picked 10 Dec
-Buy at <b>1,973.95</b> · order valid 5 more sessions
+<b>SUNPHARMA</b> 👀 · Quality 90/100 · picked 10 Dec
+Buy at <b>1,973.95</b> · order valid 4 more sessions
 Profit marks 2,081.85 · 2,189.75 · 2,297.65
-<b>PIDILITIND</b> 👀 · Quality 86/100 · picked 10 Dec
-Buy at <b>1,633.30</b> · order valid 5 more sessions
-Profit marks 1,728.90 · 1,824.50 · 1,920.05
-<b>ZYDUSLIFE</b> 👀 · Quality 81/100 · picked 9 Dec
-Buy at <b>1,269.15</b> · order valid 4 more sessions
+<b>ZYDUSLIFE</b> 👀 · Quality 77/100 · picked 9 Dec
+Buy at <b>1,269.15</b> · order valid 3 more sessions
 Profit marks 1,349.15 · 1,429.10 · 1,509.10
-+1 more earlier pick also still qualifies (on your list)
+<b>RBLBANK</b> 👀 · Quality 70/100 · picked 7 Dec
+Buy at <b>430.50</b> · order valid 1 more session
+Profit marks 462.65 · 494.80 · 526.90
++3 more earlier picks also still qualify (on your list)
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>TITAN</b> · Quality 80/100 · 12-mo +26%
+<b>MEDANTA</b> · Quality 64/100 · 12-mo +24%
+3.4% below its 50-day high (1,543.40)
+<b>TITAN</b> · Quality 79/100 · 12-mo +27%
 4.8% below its 50-day high (5,056.60)
 <b>GRAPHITE</b> · Quality 73/100 · 12-mo +50%
-4.9% below its 50-day high (861.50)
-<b>VIJAYA</b> · Quality 62/100 · 12-mo +57%
-4.9% below its 50-day high (1,663.20)
-<b>GRANULES</b> · Quality 81/100 · 12-mo +48%
-5.1% below its 50-day high (884.00)
+5.2% below its 50-day high (861.50)
+<b>URBANCO</b> · Quality 59/100 · 12-mo +46%
+5.6% below its 50-day high (201.09)
 
 📒 <b>YOUR LIST</b>
-• <b>BEL</b> - buy order expired; no trade
-• <b>CPPLUS</b> - bought at 4,629.25 (buy order triggered)
-• <b>ETERNAL</b> - raise your stop-loss 338.58 → <b>342.20</b>
-• <b>ATHERENERG</b> - raise your stop-loss 1,588.98 → <b>1,590.62</b>
-• <b>GAIL</b> - raise your stop-loss 175.76 → <b>176.09</b>
-• <b>BANKBARODA</b> - raise your stop-loss 259.16 → <b>259.43</b>
-• <b>SAILIFE</b> - raise your stop-loss 1,657.85 → <b>1,672.80</b>
-• <b>CUPID</b> - raise your stop-loss 386.43 → <b>386.92</b>
-• <b>ITCHOTELS</b> - raise your stop-loss 168.53 → <b>169.89</b>
-• <b>ZENTEC</b> - raise your stop-loss 1,744.03 → <b>1,764.44</b>
+• <b>JSWCEMENT</b> - sold at 123.73: stop-loss hit (-1.1R, -5.9% after costs)
+• <b>PIDILITIND</b> - bought at 1,633.30 (buy order triggered)
+• <b>ETERNAL</b> - raise your stop-loss 342.20 → <b>343.33</b>
+• <b>GAIL</b> - raise your stop-loss 176.09 → <b>176.39</b>
+• <b>MARICO</b> - raise your stop-loss 827.22 → <b>835.82</b>
+• <b>BANKBARODA</b> - raise your stop-loss 259.43 → <b>264.66</b>
+• <b>AXISBANK</b> - raise your stop-loss 1,297.06 → <b>1,309.10</b>
+• <b>MAHABANK</b> - raise your stop-loss 88.72 → <b>89.95</b>
+• <b>SANSERA</b> - raise your stop-loss 4,266.85 → <b>4,276.58</b>
+• <b>FLUOROCHEM</b> - raise your stop-loss 4,610.41 → <b>4,678.50</b>
+• <b>CRAFTSMAN</b> - raise your stop-loss 11,026.89 → <b>11,351.47</b>
 
-<b>WAITING TO BUY (11)</b> - buy when the price rises to:
-SUNPHARMA 1,973.95 · PIDILITIND 1,633.30
+<b>WAITING TO BUY (13)</b> - buy when the price rises to:
+VIJAYA 1,666.55 · ASTERDM 804.45
+ANURAS 1,440.90 · SUNPHARMA 1,973.95
 KALYANKJIL 730.85 · ENGINERSIN 324.30
 ZYDUSLIFE 1,269.15 · INDUSINDBK 1,006.65
 JINDALSTEL 1,177.90 · NEULANDLAB 22,990.90
