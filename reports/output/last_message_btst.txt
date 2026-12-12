@@ -1,40 +1,20 @@
-🌙 <b>BTST SCAN</b> · Fri 11 Dec, 2:47 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.8% today · global supportive
-📊 <b>BREADTH</b> 59% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Sat 12 Dec · close of Fri 11 Dec
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.6% last session · global supportive
+📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (10 Dec close) with live quotes; breadth is as of that close
+<b>NO NEW PICK.</b> 496 stocks checked, 90 in a breakout setup, 59 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>SUNPHARMA</b> 👀 · Quality 88/100 · picked 10 Dec
-Buy at <b>1,973.95</b> · order valid 5 more sessions
+<b>SUNPHARMA</b> 👀 · Quality 90/100 · picked 10 Dec
+Buy at <b>1,973.95</b> · order valid 4 more sessions
 Profit marks 2,081.85 · 2,189.75 · 2,297.65
-<b>NEULANDLAB</b> 👀 · Quality 79/100 · picked 7 Dec
-Buy at <b>22,990.90</b> · order valid 2 more sessions
-Profit marks 24,474.10 · 25,957.30 · 27,440.45
-<b>ZYDUSLIFE</b> 👀 · Quality 76/100 · picked 9 Dec
-Buy at <b>1,269.15</b> · order valid 4 more sessions
+<b>ZYDUSLIFE</b> 👀 · Quality 77/100 · picked 9 Dec
+Buy at <b>1,269.15</b> · order valid 3 more sessions
 Profit marks 1,349.15 · 1,429.10 · 1,509.10
-+1 more earlier pick also still qualifies (on your list)
+<b>RBLBANK</b> 👀 · Quality 70/100 · picked 7 Dec
+Buy at <b>430.50</b> · order valid 1 more session
+Profit marks 462.65 · 494.80 · 526.90
++3 more earlier picks also still qualify (on your list)
 
-<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
-
-<b>1. VIJAYA</b> 👀 About to break out (2.5% below the 50-day high) · Quality 56/100
-Buy at <b>1,666.55</b> · skip if it opens above 1,716.50
-Stop <b>1,522.40</b> (-8.6%) · trail 17.3%
-Profit marks 1,810.70 · 1,954.85 · 2,099.00
-200-day trend rising · near 52-wk high · delivery ~37%
-
-<b>2. ASTERDM</b> 👀 About to break out (1.1% below the 50-day high) · Quality 55/100
-Buy at <b>804.45</b> · skip if it opens above 828.55
-Stop <b>743.10</b> (-7.6%) · trail 15.2%
-Profit marks 865.80 · 927.10 · 988.40
-200-day trend rising · near 52-wk high · delivery ~54%
-
-<b>3. ANURAS</b> 👀 About to break out (1.0% below the 50-day high) · Quality 54/100
-Buy at <b>1,440.90</b> · skip if it opens above 1,484.10
-Stop <b>1,366.85</b> (-5.1%) · trail 10.3%
-Profit marks 1,514.95 · 1,588.95 · 1,663.00
-near 52-wk high · low volatility · delivery ~47%
-
-+54 more qualify but are already on your list.
+📒 <b>YOUR LIST</b>
+• <b>FLUOROCHEM</b> - raise your stop-loss 4,678.50 → <b>4,683.13</b>
