@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 15:03 IST",
+ "at": "2026-12-13 15:03 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 496,
@@ -9,7 +9,7 @@
  "route": "candles",
  "scan": "btst",
  "scored": 488,
- "seconds": 1016,
+ "seconds": 1020,
  "store": {
   "cooldowns": 0,
   "errors": [],
@@ -20,8 +20,8 @@
   "not_found": [
    "STLTECH",
    "BIRET",
-   "EMBASSY",
-   "BAGMANE"
+   "BAGMANE",
+   "EMBASSY"
   ],
   "not_found_n": 4,
   "not_reached": 0,
@@ -37,7 +37,7 @@
   "refused": [],
   "refused_n": 0,
   "requested": 500,
-  "seconds": 1016,
+  "seconds": 1020,
   "stopped": ""
  }
 }
