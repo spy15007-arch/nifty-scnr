@@ -1,22 +1,23 @@
-# 🌙 BTST scan - Tue 15 Dec 2026, 11:17 AM IST
+# 🌙 BTST scan - Tue 15 Dec 2026, 2:47 PM IST
 
-*Live prices at 11:17 AM IST (today's volume projected to a full day)*
+*Live prices at 2:47 PM IST (today's volume projected to a full day)*
 
-**Market:** 🧭 🟢 Bullish · Nifty -0.2% today · global hostile
+**Market:** 🧭 🟢 Bullish · Nifty 0.0% today · global hostile
 
 **Breadth:** 60% of liquid stocks are above their 50-day average (mixed)
 
 *Quick check of last night's 150-stock watchlist (14 Dec close) with live quotes; breadth is as of that close*
 
-*Funnel: 150 stocks checked → 1 fresh breakouts + 60 about to break → 55 in the top half by quality → 1 listed, 54 already on the list*
+*Funnel: 150 stocks checked → 3 fresh breakouts + 64 about to break → 59 in the top half by quality → 0 listed, 59 already on the list*
 
 | # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
 | :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **GRANULES** | 👀 About to break out (2.0% below the 50-day high) | 87 | Buy at 864.45 (GTT / stop-limit buy order; skip if it opens above 890.35) | 815.55 (-5.7%) | 11.3% | 48% |
+| - | No new pick | - | - | - | - | - | - |
 
 **Earlier picks, still strong** (picked before, order still waiting - no new order):
 
-- **LICI** - picked 2026-12-14, buy at 420.75 (order still waiting, valid 5 more sessions), quality 90/100, profit marks 440.15 · 459.50 · 478.85
+- **LICI** - picked 2026-12-14, buy at 420.75 (order still waiting, valid 5 more sessions), quality 89/100, profit marks 440.15 · 459.50 · 478.85
+- **ANURAS** - picked 2026-12-11, buy at 1,440.90 (order still waiting, valid 4 more sessions), quality 66/100, profit marks 1,514.95 · 1,588.95 · 1,663.00
 
 Already on your list (not repeated): LAURUSLABS, SUNPHARMA, HDFCAMC, COFORGE, ICICIBANK, MANKIND, PIDILITIND, HDFCBANK, MOTILALOFS, 360ONE, DIVISLAB, EICHERMOT, PRIVISCL, APOLLOHOSP, NAVINFLUOR, INOXINDIA, MEDANTA, BEL, AXISBANK, M&M
 

@@ -1,21 +1,15 @@
-🌙 <b>BTST SCAN</b> · Tue 15 Dec, 11:17 AM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.2% today · global hostile
+🌙 <b>BTST SCAN</b> · Tue 15 Dec, 2:47 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty 0.0% today · global hostile
 📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
 ℹ️ Quick check of last night's 150-stock watchlist (14 Dec close) with live quotes; breadth is as of that close
 
+<b>NO NEW PICK.</b> 150 stocks checked, 67 in a breakout setup, 59 passed the quality filter - all already on your list.
+
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LICI</b> 👀 · Quality 90/100 · picked 14 Dec
+<b>LICI</b> 👀 · Quality 89/100 · picked 14 Dec
 Buy at <b>420.75</b> · order valid 5 more sessions
 Profit marks 440.15 · 459.50 · 478.85
-
-<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
-
-<b>1. GRANULES</b> 👀 About to break out (2.0% below the 50-day high) · Quality 87/100
-Buy at <b>864.45</b> · skip if it opens above 890.35
-Stop <b>815.55</b> (-5.7%) · trail 11.3%
-Profit marks 913.35 · 962.20 · 1,011.10
-200-day trend rising · strong 12-mo return · delivery ~48%
-
-+53 more qualify but are already on your list.
+<b>ANURAS</b> 👀 · Quality 66/100 · picked 11 Dec
+Buy at <b>1,440.90</b> · order valid 4 more sessions
+Profit marks 1,514.95 · 1,588.95 · 1,663.00
