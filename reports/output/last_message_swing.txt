@@ -1,47 +1,55 @@
-📈 <b>SWING SCAN</b> · Mon 14 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.4% today · global neutral
-📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
-
-<b>NO NEW PICK.</b> 496 stocks checked, 92 in a breakout setup, 62 passed the quality filter - all already on your list.
+📈 <b>SWING SCAN</b> · Tue 15 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.3% today · global neutral
+📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LICI</b> 👀 · Quality 90/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 5 more sessions
+<b>LICI</b> 👀 · Quality 89/100 · picked 14 Dec
+Buy at <b>420.75</b> · order valid 4 more sessions
 Profit marks 440.15 · 459.50 · 478.85
-<b>VIJAYA</b> 👀 · Quality 61/100 · picked 11 Dec
-Buy at <b>1,666.55</b> · order valid 4 more sessions
-Profit marks 1,810.70 · 1,954.85 · 2,099.00
-<b>ANURAS</b> 👀 · Quality 59/100 · picked 11 Dec
-Buy at <b>1,440.90</b> · order valid 4 more sessions
+<b>ANURAS</b> 👀 · Quality 65/100 · picked 11 Dec
+Buy at <b>1,440.90</b> · order valid 3 more sessions
 Profit marks 1,514.95 · 1,588.95 · 1,663.00
-+1 more earlier pick also still qualifies (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. LTTS</b> 👀 About to break out (2.7% below the 50-day high) · Quality 55/100
+Buy at <b>4,619.25</b> · skip if it opens above 4,757.80
+Stop <b>4,310.20</b> (-6.7%) · trail 13.4%
+Profit marks 4,928.30 · 5,237.30 · 5,546.30
+near 52-wk high · 200-day trend rising · delivery ~43%
+
++55 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>GRANULES</b> · Quality 84/100 · 12-mo +50%
-4.8% below its 50-day high (884.00)
-<b>BELRISE</b> · Quality 81/100 · 12-mo +47%
-5.5% below its 50-day high (249.90)
-<b>TITAN</b> · Quality 85/100 · 12-mo +25%
-5.7% below its 50-day high (5,056.60)
+<b>BELRISE</b> · Quality 57/100 · 12-mo +50%
+3.2% below its 50-day high (249.90)
+<b>BHARATFORG</b> · Quality 58/100 · 12-mo +44%
+3.6% below its 50-day high (2,049.00)
+<b>LENSKART</b> · Quality 99/100 · 12-mo +79%
+4.6% below its 50-day high (762.75)
+<b>JYOTICNC</b> · Quality 57/100 · 12-mo +28%
+4.8% below its 50-day high (1,222.90)
+<b>TITAN</b> · Quality 89/100 · 12-mo +27%
+5.4% below its 50-day high (5,056.60)
 
 📒 <b>YOUR LIST</b>
-• <b>HEROMOTOCO</b> - sold at 5,238.44: stop-loss hit (-1.1R, -6.2% after costs)
-• <b>NEULANDLAB</b> - bought at 22,990.90 (buy order triggered)
-• <b>ACE</b> - buy order expired; no trade
-• <b>UNITDSPR</b> - buy order expired; no trade
-• <b>RBLBANK</b> - buy order expired; no trade
-• <b>ZYDUSLIFE</b> - bought at 1,269.15 (buy order triggered)
-• <b>SUNPHARMA</b> - bought at 1,973.95 (buy order triggered)
-• <b>ASTERDM</b> - bought at 804.45 (buy order triggered)
-• <b>LAURUSLABS</b> - raise your stop-loss 2,346.91 → <b>2,366.52</b>
-• <b>COFORGE</b> - raise your stop-loss 1,882.64 → <b>1,889.67</b>
-• <b>DIVISLAB</b> - raise your stop-loss 11,140.78 → <b>11,158.09</b>
-• <b>BOSCHLTD</b> - raise your stop-loss 50,346.08 → <b>51,053.94</b>
-• ...and 4 more update(s) in the dashboard
+• <b>JINDALSTEL</b> - buy order expired; no trade
+• <b>INDUSINDBK</b> - bought at 1,006.65 (buy order triggered)
+• <b>MEDANTA</b> - bought at 1,546.50 (buy order triggered)
+• <b>LAURUSLABS</b> - raise your stop-loss 2,366.52 → <b>2,410.44</b>
+• <b>SONACOMS</b> - raise your stop-loss 817.02 → <b>829.64</b>
+• <b>DIVISLAB</b> - raise your stop-loss 11,158.09 → <b>11,179.72</b>
+• <b>ETERNAL</b> - raise your stop-loss 343.33 → <b>343.84</b>
+• <b>ATHERENERG</b> - raise your stop-loss 1,590.62 → <b>1,610.94</b>
+• <b>MARICO</b> - raise your stop-loss 835.82 → <b>837.75</b>
+• <b>BOSCHLTD</b> - raise your stop-loss 51,053.94 → <b>51,319.38</b>
+• <b>AUROPHARMA</b> - raise your stop-loss 1,664.31 → <b>1,666.14</b>
+• <b>NAVINFLUOR</b> - raise your stop-loss 9,581.99 → <b>9,622.85</b>
+• ...and 5 more update(s) in the dashboard
 
-<b>WAITING TO BUY (8)</b> - buy when the price rises to:
-LICI 420.75 · MEDANTA 1,546.50
+<b>WAITING TO BUY (6)</b> - buy when the price rises to:
+GRANULES 864.45 · LICI 420.75
 VIJAYA 1,666.55 · ANURAS 1,440.90
 KALYANKJIL 730.85 · ENGINERSIN 324.30
-INDUSINDBK 1,006.65 · JINDALSTEL 1,177.90

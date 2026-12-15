@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 16:53 IST",
+ "at": "2026-12-15 16:56 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 496,
@@ -9,17 +9,21 @@
  "route": "candles",
  "scan": "swing",
  "scored": 488,
- "seconds": 2838,
+ "seconds": 2997,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
     "Access denied because of exceeding access rate",
-    22
+    16
+   ],
+   [
+    "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Read timed out. (read timeout=7)",
+    1
    ],
    [
     "Too many requests [AB1021]",
-    3
+    1
    ]
   ],
   "failed": 4,
@@ -27,26 +31,26 @@
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "EMBASSY",
-   "BAGMANE",
    "BIRET",
+   "BAGMANE",
+   "EMBASSY",
    "STLTECH"
   ],
   "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 763,
-   "rate_limited": 267,
-   "refused": 267,
-   "slowed_calls": 761,
-   "slowest_calls": 761,
+   "calls": 781,
+   "rate_limited": 284,
+   "refused": 285,
+   "slowed_calls": 779,
+   "slowest_calls": 779,
    "wait_now_s": 2.5
   },
-  "recovered": 25,
+  "recovered": 18,
   "refused": [],
   "refused_n": 0,
   "requested": 500,
-  "seconds": 2838,
+  "seconds": 2997,
   "stopped": ""
  }
 }
