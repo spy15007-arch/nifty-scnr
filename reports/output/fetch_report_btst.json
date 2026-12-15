@@ -1,6 +1,6 @@
 {
- "at": "2026-12-14 14:46 IST",
- "budget_s": 0,
+ "at": "2026-12-15 11:17 IST",
+ "budget_s": 4500,
  "kind": "watchlist",
  "loaded": 150,
  "market_line_source": "^NSEI",
@@ -9,6 +9,35 @@
  "route": "quotes",
  "scan": "btst",
  "scored": 150,
- "seconds": 11,
- "store": {}
+ "seconds": 37,
+ "store": {
+  "cooldowns": 0,
+  "errors": [
+   [
+    "Access denied because of exceeding access rate",
+    1
+   ]
+  ],
+  "failed": 0,
+  "loaded": 2,
+  "no_data": [],
+  "no_data_n": 0,
+  "not_found": [],
+  "not_found_n": 0,
+  "not_reached": 0,
+  "pace": {
+   "calls": 5,
+   "rate_limited": 3,
+   "refused": 3,
+   "slowed_calls": 2,
+   "slowest_calls": 2,
+   "wait_now_s": 2.5
+  },
+  "recovered": 1,
+  "refused": [],
+  "refused_n": 0,
+  "requested": 2,
+  "seconds": 26,
+  "stopped": ""
+ }
 }

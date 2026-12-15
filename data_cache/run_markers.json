@@ -1,11 +1,11 @@
 {
  "btst": {
-  "at": "2026-12-14 14:46 IST",
-  "key": "2026-12-14",
+  "at": "2026-12-15 11:17 IST",
+  "key": "2026-12-15",
   "live": true,
   "ok": true,
-  "picks": 2,
-  "source": "timer"
+  "picks": 1,
+  "source": "schedule"
  },
  "swing": {
   "at": "2026-12-14 16:53 IST",

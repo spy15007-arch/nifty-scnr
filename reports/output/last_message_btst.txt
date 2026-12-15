@@ -1,22 +1,21 @@
-🌙 <b>BTST SCAN</b> · Mon 14 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.2% today · global neutral
+🌙 <b>BTST SCAN</b> · Tue 15 Dec, 11:17 AM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.2% today · global hostile
 📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (11 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (14 Dec close) with live quotes; breadth is as of that close
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>LICI</b> 👀 · Quality 90/100 · picked 14 Dec
+Buy at <b>420.75</b> · order valid 5 more sessions
+Profit marks 440.15 · 459.50 · 478.85
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. LICI</b> 👀 About to break out (2.4% below the 50-day high) · Quality 93/100
-Buy at <b>420.75</b> · skip if it opens above 433.35
-Stop <b>401.35</b> (-4.6%) · trail 9.2%
-Profit marks 440.15 · 459.50 · 478.85
-very liquid · low volatility · delivery ~62%
+<b>1. GRANULES</b> 👀 About to break out (2.0% below the 50-day high) · Quality 87/100
+Buy at <b>864.45</b> · skip if it opens above 890.35
+Stop <b>815.55</b> (-5.7%) · trail 11.3%
+Profit marks 913.35 · 962.20 · 1,011.10
+200-day trend rising · strong 12-mo return · delivery ~48%
 
-<b>2. MEDANTA</b> 👀 About to break out (1.2% below the 50-day high) · Quality 65/100
-Buy at <b>1,546.50</b> · skip if it opens above 1,592.85
-Stop <b>1,415.75</b> (-8.5%) · trail 16.9%
-Profit marks 1,677.25 · 1,807.95 · 1,938.65
-near 52-wk high · 200-day trend rising · delivery ~54%
-
-+57 more qualify but are already on your list.
++53 more qualify but are already on your list.
