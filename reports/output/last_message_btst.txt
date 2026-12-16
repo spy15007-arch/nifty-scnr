@@ -1,30 +1,22 @@
-🌙 <b>BTST SCAN</b> · Wed 16 Dec, 9:29 AM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.4% today · global neutral
+🌙 <b>BTST SCAN</b> · Wed 16 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty -1.0% today · global hostile
 📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
 
 ℹ️ Quick check of last night's 150-stock watchlist (15 Dec close) with live quotes; breadth is as of that close
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>KALYANKJIL</b> 👀 💪 · Quality 56/100 · picked 9 Dec
-Buy at <b>730.85</b> · order valid 1 more session
-Profit marks 806.70 · 882.50 · 958.30
-<b>LICI</b> 👀 · Quality 91/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 4 more sessions
-Profit marks 440.15 · 459.50 · 478.85
-<b>GRANULES</b> 👀 · Quality 79/100 · picked 15 Dec
-Buy at <b>864.45</b> · order valid 5 more sessions
-Profit marks 913.35 · 962.20 · 1,011.10
-+1 more earlier pick also still qualifies (on your list)
-
-<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. MAXHEALTH</b> 👀 About to break out (0.7% below the 50-day high) · Quality 57/100 · Healthcare
-Buy at <b>1,117.65</b> · skip if it opens above 1,151.15
-Stop <b>1,041.60</b> (-6.8%) · trail 13.6%
-Profit marks 1,193.70 · 1,269.70 · 1,345.70
-near 52-wk high · very liquid · delivery ~50%
+<b>1. LGEINDIA</b> 👀 About to break out (2.8% below the 50-day high) · Quality 94/100
+Buy at <b>1,839.70</b> · skip if it opens above 1,894.85
+Stop <b>1,752.60</b> (-4.7%) · trail 9.5%
+Profit marks 1,926.80 · 2,013.85 · 2,100.90
+near 52-wk high · low volatility · delivery ~62%
 
-+54 more qualify but are already on your list.
+<b>2. BELRISE</b> 👀 About to break out (2.7% below the 50-day high) · Quality 51/100
+Buy at <b>251.80</b> · skip if it opens above 259.35
+Stop <b>235.25</b> (-6.6%) · trail 13.1%
+Profit marks 268.35 · 284.85 · 301.35
+strong 12-mo return · near 52-wk high · delivery ~39%
 
-<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
++46 more qualify but are already on your list.
