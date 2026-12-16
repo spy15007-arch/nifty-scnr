@@ -1,15 +1,30 @@
-🌙 <b>BTST SCAN</b> · Tue 15 Dec, 2:47 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty 0.0% today · global hostile
-📊 <b>BREADTH</b> 60% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Wed 16 Dec, 9:29 AM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.4% today · global neutral
+📊 <b>BREADTH</b> 57% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (14 Dec close) with live quotes; breadth is as of that close
-
-<b>NO NEW PICK.</b> 150 stocks checked, 67 in a breakout setup, 59 passed the quality filter - all already on your list.
+ℹ️ Quick check of last night's 150-stock watchlist (15 Dec close) with live quotes; breadth is as of that close
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LICI</b> 👀 · Quality 89/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 5 more sessions
+<b>KALYANKJIL</b> 👀 💪 · Quality 56/100 · picked 9 Dec
+Buy at <b>730.85</b> · order valid 1 more session
+Profit marks 806.70 · 882.50 · 958.30
+<b>LICI</b> 👀 · Quality 91/100 · picked 14 Dec
+Buy at <b>420.75</b> · order valid 4 more sessions
 Profit marks 440.15 · 459.50 · 478.85
-<b>ANURAS</b> 👀 · Quality 66/100 · picked 11 Dec
-Buy at <b>1,440.90</b> · order valid 4 more sessions
-Profit marks 1,514.95 · 1,588.95 · 1,663.00
+<b>GRANULES</b> 👀 · Quality 79/100 · picked 15 Dec
+Buy at <b>864.45</b> · order valid 5 more sessions
+Profit marks 913.35 · 962.20 · 1,011.10
++1 more earlier pick also still qualifies (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. MAXHEALTH</b> 👀 About to break out (0.7% below the 50-day high) · Quality 57/100 · Healthcare
+Buy at <b>1,117.65</b> · skip if it opens above 1,151.15
+Stop <b>1,041.60</b> (-6.8%) · trail 13.6%
+Profit marks 1,193.70 · 1,269.70 · 1,345.70
+near 52-wk high · very liquid · delivery ~50%
+
++54 more qualify but are already on your list.
+
+<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
