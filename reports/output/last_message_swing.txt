@@ -1,42 +1,51 @@
-📈 <b>SWING SCAN</b> · Wed 16 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty -0.9% today · global hostile
-📊 <b>BREADTH</b> 54% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Thu 17 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.2% today · global neutral
+📊 <b>BREADTH</b> 56% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 496 stocks checked, 72 in a breakout setup, 48 passed the quality filter - all already on your list.
+<b>NO NEW PICK.</b> 494 stocks checked, 76 in a breakout setup, 49 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LGEINDIA</b> 👀 · Quality 92/100 · picked 16 Dec
-Buy at <b>1,839.70</b> · order valid 5 more sessions
-Profit marks 1,926.80 · 2,013.85 · 2,100.90
 <b>LICI</b> 👀 · Quality 90/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 3 more sessions
+Buy at <b>420.75</b> · order valid 2 more sessions
 Profit marks 440.15 · 459.50 · 478.85
-<b>GRANULES</b> 👀 · Quality 78/100 · picked 15 Dec
-Buy at <b>864.45</b> · order valid 4 more sessions
+<b>GRANULES</b> 👀 · Quality 81/100 · picked 15 Dec
+Buy at <b>864.45</b> · order valid 3 more sessions
 Profit marks 913.35 · 962.20 · 1,011.10
+<b>BHEL</b> 👀 · Quality 78/100 · picked 17 Dec
+Buy at <b>464.95</b> · order valid 5 more sessions
+Profit marks 496.70 · 528.40 · 560.15
 +1 more earlier pick also still qualifies (on your list)
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>BHEL</b> · Quality 80/100 · 12-mo +61%
-3.7% below its 50-day high (464.00)
-<b>LENSKART</b> · Quality 98/100 · 12-mo +76%
-5.5% below its 50-day high (762.75)
-<b>BHARATFORG</b> · Quality 50/100 · 12-mo +40%
+<b>SYRMA</b> 💪 · Quality 76/100 · 12-mo +129%
+5.1% below its 50-day high (1,769.50)
+<b>LENSKART</b> · Quality 99/100 · 12-mo +80%
+4.6% below its 50-day high (762.75)
+<b>POWERINDIA</b> · Quality 56/100 · 12-mo +69%
+4.7% below its 50-day high (33,600.00)
+<b>BHARATFORG</b> · Quality 56/100 · 12-mo +40%
 5.7% below its 50-day high (2,049.00)
 
 📒 <b>YOUR LIST</b>
-• <b>RADICO</b> - sold at 4,302.32: stop-loss hit (-1.0R, -8.6% after costs)
-• <b>GESHIP</b> - sold at 1,539.34: stop-loss hit (-1.1R, -7.1% after costs)
-• <b>KALYANKJIL</b> - buy order expired; no trade
-• <b>ENGINERSIN</b> - buy order expired; no trade
-• <b>PVRINOX</b> - raise your stop-loss 1,395.28 → <b>1,401.38</b>
-• <b>BOSCHLTD</b> - raise your stop-loss 51,319.38 → <b>51,407.86</b>
-• <b>GLENMARK</b> - raise your stop-loss 2,644.96 → <b>2,681.08</b>
-• <b>HDFCBANK</b> - raise your stop-loss 780.99 → <b>784.56</b>
+• <b>MAXHEALTH</b> - bought at 1,119.10 (buy order triggered)
+• <b>PVRINOX</b> - raise your stop-loss 1,401.38 → <b>1,416.20</b>
+• <b>ANANDRATHI</b> - raise your stop-loss 2,173.94 → <b>2,223.20</b>
+• <b>SONACOMS</b> - raise your stop-loss 829.64 → <b>834.62</b>
+• <b>ETERNAL</b> - raise your stop-loss 343.84 → <b>346.99</b>
+• <b>ATHERENERG</b> - raise your stop-loss 1,610.94 → <b>1,700.05</b>
+• <b>MARICO</b> - raise your stop-loss 837.75 → <b>839.81</b>
+• <b>NAVINFLUOR</b> - raise your stop-loss 9,622.85 → <b>9,772.39</b>
+• <b>GLENMARK</b> - raise your stop-loss 2,681.08 → <b>2,823.32</b>
+• <b>HONASA</b> - raise your stop-loss 462.09 → <b>465.54</b>
+• <b>SAILIFE</b> - raise your stop-loss 1,709.35 → <b>1,775.79</b>
+• <b>ITCHOTELS</b> - raise your stop-loss 170.04 → <b>171.74</b>
+• ...and 2 more update(s) in the dashboard
 
 <b>WAITING TO BUY (8)</b> - buy when the price rises to:
-MAXHEALTH 1,117.65 · LGEINDIA 1,839.70
+BHEL 464.95 · LGEINDIA 1,839.70
 BELRISE 251.80 · GRANULES 864.45
 LTTS 4,619.25 · LICI 420.75
 VIJAYA 1,666.55 · ANURAS 1,440.90
+
+<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
