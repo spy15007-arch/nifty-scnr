@@ -1,25 +1,19 @@
-🌙 <b>BTST SCAN</b> · Thu 17 Dec, 2:47 PM · live prices
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.1% today · global neutral
-📊 <b>BREADTH</b> 54% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Fri 18 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.5% today · global supportive
+📊 <b>BREADTH</b> 56% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (16 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (17 Dec close) with live quotes; breadth is as of that close
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LICI</b> 👀 · Quality 88/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 3 more sessions
-Profit marks 440.15 · 459.50 · 478.85
-<b>GRANULES</b> 👀 · Quality 80/100 · picked 15 Dec
-Buy at <b>864.45</b> · order valid 4 more sessions
-Profit marks 913.35 · 962.20 · 1,011.10
-
-<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. BHEL</b> 👀 About to break out (2.2% below the 50-day high) · Quality 76/100 · Energy
-Buy at <b>464.95</b> · skip if it opens above 478.85
-Stop <b>433.20</b> (-6.8%) · trail 13.6%
-Profit marks 496.70 · 528.40 · 560.15
-near 52-wk high · strong 12-mo return · delivery ~44%
-⚠️ 200-day trend rising, but already spiked 6% in 5 days - buy in continuation, not on a dip
+<b>1. AEGISLOG</b> 👀 About to break out (2.5% below the 50-day high) · Quality 54/100
+Buy at <b>1,511.95</b> · skip if it opens above 1,557.30
+Stop <b>1,368.10</b> (-9.5%) · trail 19.0%
+Profit marks 1,655.80 · 1,799.60 · 1,943.40
+💪 strong uptrend · strong 12-mo return · near 52-wk high · delivery ~44%
+⚠️ Already spiked 5% in 5 days - buy in continuation, not on a dip
 
-+46 more qualify but are already on your list.
++49 more qualify but are already on your list.
+
+<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
