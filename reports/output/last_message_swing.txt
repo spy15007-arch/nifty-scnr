@@ -1,51 +1,69 @@
-📈 <b>SWING SCAN</b> · Thu 17 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty -0.2% today · global neutral
+📈 <b>SWING SCAN</b> · Fri 18 Dec · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.6% today · global supportive
 📊 <b>BREADTH</b> 56% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 494 stocks checked, 76 in a breakout setup, 49 passed the quality filter - all already on your list.
-
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>LICI</b> 👀 · Quality 90/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 2 more sessions
+<b>AEGISLOG</b> 👀 💪 · Quality 63/100 · picked 18 Dec
+Buy at <b>1,511.95</b> · order valid 5 more sessions
+Profit marks 1,655.80 · 1,799.60 · 1,943.40
+<b>LGEINDIA</b> 👀 · Quality 95/100 · picked 16 Dec
+Buy at <b>1,839.70</b> · order valid 3 more sessions
+Profit marks 1,926.80 · 2,013.85 · 2,100.90
+<b>LICI</b> 👀 · Quality 92/100 · picked 14 Dec
+Buy at <b>420.75</b> · order valid 1 more session
 Profit marks 440.15 · 459.50 · 478.85
-<b>GRANULES</b> 👀 · Quality 81/100 · picked 15 Dec
-Buy at <b>864.45</b> · order valid 3 more sessions
-Profit marks 913.35 · 962.20 · 1,011.10
-<b>BHEL</b> 👀 · Quality 78/100 · picked 17 Dec
-Buy at <b>464.95</b> · order valid 5 more sessions
-Profit marks 496.70 · 528.40 · 560.15
 +1 more earlier pick also still qualifies (on your list)
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. ENRIN</b> 👀 About to break out (2.4% below the 50-day high) · Quality 54/100 · Energy
+Buy at <b>3,520.25</b> · skip if it opens above 3,625.85
+Stop <b>3,256.70</b> (-7.5%) · trail 15.0%
+Profit marks 3,783.80 · 4,047.35 · 4,310.90
+very liquid · near 52-wk high · delivery ~40%
+
+<b>2. ALKEM</b> 👀 About to break out (1.5% below the 50-day high) · Quality 51/100 · Pharma
+Buy at <b>5,485.95</b> · skip if it opens above 5,650.50
+Stop <b>5,222.95</b> (-4.8%) · trail 9.6%
+Profit marks 5,748.95 · 6,011.90 · 6,274.85
+low volatility · near 52-wk high · delivery ~56%
+⚠️ Already spiked 5% in 5 days - buy in continuation, not on a dip
+
++56 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>SYRMA</b> 💪 · Quality 76/100 · 12-mo +129%
-5.1% below its 50-day high (1,769.50)
+<b>SYRMA</b> 💪 · Quality 80/100 · 12-mo +133%
+3.4% below its 50-day high (1,769.50)
+<b>JYOTICNC</b> · Quality 59/100 · 12-mo +23%
+3.6% below its 50-day high (1,222.90)
+<b>EMCURE</b> · Quality 84/100 · 12-mo +65%
+4.3% below its 50-day high (2,429.90)
 <b>LENSKART</b> · Quality 99/100 · 12-mo +80%
-4.6% below its 50-day high (762.75)
-<b>POWERINDIA</b> · Quality 56/100 · 12-mo +69%
-4.7% below its 50-day high (33,600.00)
-<b>BHARATFORG</b> · Quality 56/100 · 12-mo +40%
-5.7% below its 50-day high (2,049.00)
+4.4% below its 50-day high (762.75)
+<b>POWERINDIA</b> · Quality 50/100 · 12-mo +66%
+4.8% below its 50-day high (33,600.00)
++1 more building up (all of them are in the dashboard)
 
 📒 <b>YOUR LIST</b>
-• <b>MAXHEALTH</b> - bought at 1,119.10 (buy order triggered)
-• <b>PVRINOX</b> - raise your stop-loss 1,401.38 → <b>1,416.20</b>
-• <b>ANANDRATHI</b> - raise your stop-loss 2,173.94 → <b>2,223.20</b>
-• <b>SONACOMS</b> - raise your stop-loss 829.64 → <b>834.62</b>
-• <b>ETERNAL</b> - raise your stop-loss 343.84 → <b>346.99</b>
-• <b>ATHERENERG</b> - raise your stop-loss 1,610.94 → <b>1,700.05</b>
-• <b>MARICO</b> - raise your stop-loss 837.75 → <b>839.81</b>
-• <b>NAVINFLUOR</b> - raise your stop-loss 9,622.85 → <b>9,772.39</b>
-• <b>GLENMARK</b> - raise your stop-loss 2,681.08 → <b>2,823.32</b>
-• <b>HONASA</b> - raise your stop-loss 462.09 → <b>465.54</b>
-• <b>SAILIFE</b> - raise your stop-loss 1,709.35 → <b>1,775.79</b>
-• <b>ITCHOTELS</b> - raise your stop-loss 170.04 → <b>171.74</b>
-• ...and 2 more update(s) in the dashboard
+• <b>FEDERALBNK</b> - sold at 339.69: stop-loss hit (-1.1R, -6.3% after costs)
+• <b>VIJAYA</b> - buy order expired; no trade
+• <b>ANURAS</b> - buy order expired; no trade
+• <b>GRANULES</b> - bought at 864.45 (buy order triggered)
+• <b>ANANDRATHI</b> - raise your stop-loss 2,223.20 → <b>2,254.26</b>
+• <b>COFORGE</b> - raise your stop-loss 1,889.67 → <b>1,925.62</b>
+• <b>BSE</b> - raise your stop-loss 3,481.74 → <b>3,647.06</b>
+• <b>NYKAA</b> - raise your stop-loss 321.82 → <b>322.51</b>
+• <b>ATHERENERG</b> - raise your stop-loss 1,700.05 → <b>1,719.67</b>
+• <b>MARICO</b> - raise your stop-loss 839.81 → <b>852.66</b>
+• <b>BOSCHLTD</b> - raise your stop-loss 51,407.86 → <b>52,292.68</b>
+• <b>GROWW</b> - raise your stop-loss 199.96 → <b>204.13</b>
+• ...and 10 more update(s) in the dashboard
 
-<b>WAITING TO BUY (8)</b> - buy when the price rises to:
-BHEL 464.95 · LGEINDIA 1,839.70
-BELRISE 251.80 · GRANULES 864.45
+<b>WAITING TO BUY (6)</b> - buy when the price rises to:
+AEGISLOG 1,511.95 · BHEL 464.95
+LGEINDIA 1,839.70 · BELRISE 251.80
 LTTS 4,619.25 · LICI 420.75
-VIJAYA 1,666.55 · ANURAS 1,440.90
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
