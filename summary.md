@@ -1,4 +1,73 @@
 <!-- scan-section -->
+# 📈 Swing scan - Mon 21 Dec 2026, 4:59 PM IST
+
+*Based on the close of Mon 21 Dec 2026*
+
+**Market:** 🧭 🟢 Mildly bullish · Nifty -0.8% today · global supportive
+
+**Breadth:** 50% of liquid stocks are above their 50-day average (mixed)
+
+*Funnel: 496 stocks checked → 3 fresh breakouts + 59 about to break → 41 in the top half by quality → 0 listed, 41 already on the list*
+
+| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
+| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
+| - | No new pick | - | - | - | - | - | - |
+
+*💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
+
+**Earlier picks, still strong** (picked before, order still waiting - no new order):
+
+- **AEGISLOG** 💪 - picked 2026-12-18, buy at 1,511.95 (order still waiting, valid 4 more sessions), quality 51/100, profit marks 1,655.80 · 1,799.60 · 1,943.40
+- **BHEL** - picked 2026-12-17, buy at 464.95 (order still waiting, valid 3 more sessions), quality 82/100, profit marks 496.70 · 528.40 · 560.15
+
+Already on your list (not repeated): AEGISLOG, ANANDRATHI, APOLLOHOSP, ATHERENERG, AUROPHARMA, BHEL, BSE, COFORGE, EICHERMOT, GROWW, HDFCAMC, HDFCBANK, INDUSINDBK, KOTAKBANK, MANKIND, MARICO, MAXHEALTH, MCX, MEESHO, MOTILALOFS
+
+**Building up, near a breakout** (watch only - no order yet): strong stocks 3%-6% below their 50-day high; one joins the picks when it gets within 3% of that high.
+
+| Stock | Quality | Below its 50-day high | 50-day high | 12-month return |
+| :-- | :-: | :-: | --: | :-: |
+| **SYRMA** 💪 | 85 | 5.5% | 1,759.50 | +125% |
+| **JYOTICNC** | 62 | 4.6% | 1,222.90 | +22% |
+| **POWERINDIA** | 54 | 5.2% | 33,600.00 | +63% |
+
+## Trades already on your list
+
+YOUR LIST
+• MAHABANK - sold at 89.37: it opened below the stop-loss (+0.2R, +1.6% after costs)
+• ABDL - sold at 782.77: stop-loss hit (-1.0R, -9.0% after costs)
+• NH - sold at 1,937.69: stop-loss hit (-1.1R, -6.9% after costs)
+• LICI - buy order expired; no trade
+• BELRISE - bought at 258.02 (buy order triggered)
+
+BOUGHT, NOT SOLD YET (110) - sell if the price falls to:
+MAXHEALTH 1,042.99 · BELRISE 243.02
+GRANULES 815.58 · MEDANTA 1,415.79
+ASTERDM 745.86 · SUNPHARMA 1,933.51
+PIDILITIND 1,537.72 · ZYDUSLIFE 1,189.18
+INDUSINDBK 926.27 · CPPLUS 4,272.51
+NEULANDLAB 21,507.72 · MOTILALOFS 1,173.56
+ASAHIINDIA 1,124.49 · ABBOTINDIA 26,348.18
+HCLTECH 1,385.26 · INOXINDIA 2,172.74
+ABB 6,927.95 · LUPIN 2,041.11
+HAL 5,051.90↑ · HINDUNILVR 2,059.65
+RUBICON 1,715.73 · RKFORGE 751.84
+AETHER 1,637.46 · ANTHEM 953.43
+↑ = moved up today
+...and 86 more in the dashboard
+
+WAITING TO BUY (7) - buy when the price rises to:
+BALKRISIND 2,463.35 · AEGISLOG 1,511.95
+ENRIN 3,520.25 · ALKEM 5,485.95
+BHEL 464.95 · LGEINDIA 1,839.70
+LTTS 4,619.25
+
+---
+*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
+
+*Record since 21 Oct: 32 sold, 3% won, average -1.01R (-7.1% per trade after costs)
+Open now: 82 of 110 up, average +6.1% after costs (not final)*
+
+<!-- scan-section -->
 # 🌙 BTST scan - Mon 21 Dec 2026, 2:46 PM IST
 
 *Live prices at 2:46 PM IST (today's volume projected to a full day)*
@@ -1027,71 +1096,6 @@ Open now: 78 of 107 up, average +6.5% after costs (not final)*
 - **CPPLUS** 💪 - picked 2026-12-08, buy at 4,629.25 (order still waiting, valid 5 more sessions), quality 91/100, profit marks 4,986.00 · 5,342.75 · 5,699.50
 
 Already on your list (not repeated): GAIL, NAVINFLUOR, NYKAA, ATHERENERG, DRREDDY, 360ONE, MEESHO, CRAFTSMAN, MCX, SAILIFE, MANKIND, APOLLOHOSP, MARICO, HDFCBANK, HINDUNILVR, LAURUSLABS, ETERNAL, ICICIBANK, JSWSTEEL, HAL
-
----
-*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
-
-*Record since 21 Oct: 21 sold, 0% won, average -1.05R (-7.4% per trade after costs) - too few to judge yet (need 30+)
-Open now: 83 of 108 up, average +5.8% after costs (not final)*
-
-<!-- scan-section -->
-# 📈 Swing scan - Tue 8 Dec 2026, 4:50 PM IST
-
-*Based on the close of Tue 08 Dec 2026*
-
-**Market:** 🧭 🟢 Bullish · Nifty +0.4% today · global hostile
-
-**Breadth:** 61% of liquid stocks are above their 50-day average (healthy)
-
-*Funnel: 496 stocks checked → 9 fresh breakouts + 96 about to break → 60 in the top half by quality → 1 listed, 59 already on the list*
-
-| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
-| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **CPPLUS** 💪 | 👀 About to break out (2.1% below the 50-day high) | 90 | Buy at 4,629.25 (GTT / stop-limit buy order; skip if it opens above 4,768.10) | 4,272.50 (-7.7%) | 15.4% | 48% |
-
-*💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
-
-Already on your list (not repeated): 360ONE, ABB, ABBOTINDIA, ACE, ACUTAAS, ANANDRATHI, APOLLOHOSP, ASIANPAINT, ATHERENERG, AXISBANK, BOSCHLTD, BSE, CIPLA, CRAFTSMAN, DELHIVERY, DIVISLAB, DLF, DRREDDY, EICHERMOT, ETERNAL
-
-**Building up, near a breakout** (watch only - no order yet): strong stocks 3%-6% below their 50-day high; one joins the picks when it gets within 3% of that high.
-
-| Stock | Quality | Below its 50-day high | 50-day high | 12-month return |
-| :-- | :-: | :-: | --: | :-: |
-| **GRAPHITE** | 64 | 4.1% | 861.50 | +50% |
-| **GRANULES** | 76 | 4.2% | 884.00 | +49% |
-| **TITAN** | 83 | 4.5% | 5,056.60 | +24% |
-| **ZYDUSLIFE** | 90 | 4.9% | 1,266.60 | +29% |
-| **POWERINDIA** | 82 | 5.4% | 33,600.00 | +43% |
-| **BHEL** | 95 | 5.9% | 464.00 | +50% |
-
-## Trades already on your list
-
-YOUR LIST
-• SOLARINDS - buy order expired; no trade
-• GICRE - buy order expired; no trade
-• ASAHIINDIA - bought at 1,211.35 (buy order triggered)
-
-BOUGHT, NOT SOLD YET (108) - sell if the price falls to:
-ASAHIINDIA 1,124.49 · ABBOTINDIA 26,348.18
-GESHIP 1,539.34 · HCLTECH 1,371.35
-INOXINDIA 2,016.31 · ABB 6,927.95
-JSWCEMENT 123.73 · LUPIN 2,025.13
-PTCIL 24,011.08 · HAL 4,840.25
-HINDUNILVR 2,059.65 · ABDL 782.77
-RUBICON 1,693.92 · RKFORGE 730.20
-AETHER 1,637.46 · ANTHEM 953.43
-STARHEALTH 540.27 · MOTHERSON 154.71
-MRF 125,935.94 · ZENTEC 1,714.80
-INDIGO 5,326.52 · CIPLA 1,386.26
-LODHA 1,130.37 · TORNTPHARM 4,788.81
-...and 84 more in the dashboard
-
-WAITING TO BUY (10) - buy when the price rises to:
-JINDALSTEL 1,177.90 · NEULANDLAB 22,990.90
-ACE 1,370.75 · NH 2,074.15
-UNITDSPR 1,523.15 · RBLBANK 430.50
-BEL 429.70 · MOTILALOFS 1,280.40
-KAJARIACER 1,268.45 · JKCEMENT 5,606.20
 
 ---
 *Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
