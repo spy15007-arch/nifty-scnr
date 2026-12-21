@@ -1,19 +1,26 @@
-🌙 <b>BTST SCAN</b> · Sun 20 Dec · close of Fri 18 Dec
-🧭 <b>MARKET:</b> 🟢 <b>Bullish</b> · Nifty +0.6% last session · global supportive
+🌙 <b>BTST SCAN</b> · Mon 21 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty -0.7% today · global supportive
 📊 <b>BREADTH</b> 56% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 496 stocks checked, 93 in a breakout setup, 62 passed the quality filter - all already on your list.
+ℹ️ Quick check of last night's 150-stock watchlist (18 Dec close) with live quotes; breadth is as of that close
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>AEGISLOG</b> 👀 💪 · Quality 63/100 · picked 18 Dec
+<b>AEGISLOG</b> 👀 💪 · Quality 58/100 · picked 18 Dec
 Buy at <b>1,511.95</b> · order valid 5 more sessions
 Profit marks 1,655.80 · 1,799.60 · 1,943.40
-<b>LGEINDIA</b> 👀 · Quality 95/100 · picked 16 Dec
-Buy at <b>1,839.70</b> · order valid 3 more sessions
-Profit marks 1,926.80 · 2,013.85 · 2,100.90
-<b>LICI</b> 👀 · Quality 92/100 · picked 14 Dec
-Buy at <b>420.75</b> · order valid 1 more session
-Profit marks 440.15 · 459.50 · 478.85
-+4 more earlier picks also still qualify (on your list)
+<b>BHEL</b> 👀 · Quality 85/100 · picked 17 Dec
+Buy at <b>464.95</b> · order valid 4 more sessions
+Profit marks 496.70 · 528.40 · 560.15
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+
+<b>1. BALKRISIND</b> 👀 About to break out (2.9% below the 50-day high) · Quality 58/100
+Buy at <b>2,463.35</b> · skip if it opens above 2,537.25
+Stop <b>2,299.35</b> (-6.7%) · trail 13.3%
+Profit marks 2,627.35 · 2,791.35 · 2,955.35
+near 52-wk high · low volatility · delivery ~61%
+
++38 more qualify but are already on your list.
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>

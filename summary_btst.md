@@ -1,30 +1,27 @@
-# 🌙 BTST scan - Sun 20 Dec 2026, 3:03 PM IST
+# 🌙 BTST scan - Mon 21 Dec 2026, 2:46 PM IST
 
-*Based on the close of Fri 18 Dec 2026*
+*Live prices at 2:46 PM IST (today's volume projected to a full day)*
 
-**Market:** 🧭 🟢 Bullish · Nifty +0.6% last session · global supportive
+**Market:** 🧭 🟢 Mildly bullish · Nifty -0.7% today · global supportive
 
 **Breadth:** 56% of liquid stocks are above their 50-day average (mixed)
 
-*Funnel: 496 stocks checked → 14 fresh breakouts + 79 about to break → 62 in the top half by quality → 0 listed, 62 already on the list*
+*Quick check of last night's 150-stock watchlist (18 Dec close) with live quotes; breadth is as of that close*
+
+*Funnel: 150 stocks checked → 1 fresh breakouts + 43 about to break → 41 in the top half by quality → 1 listed, 40 already on the list*
 
 | # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
 | :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| - | No new pick | - | - | - | - | - | - |
+| 1 | **BALKRISIND** | 👀 About to break out (2.9% below the 50-day high) | 58 | Buy at 2,463.35 (GTT / stop-limit buy order; skip if it opens above 2,537.25) | 2,299.35 (-6.7%) | 13.3% | 61% |
 
 *💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
 
 **Earlier picks, still strong** (picked before, order still waiting - no new order):
 
-- **AEGISLOG** 💪 - picked 2026-12-18, buy at 1,511.95 (order still waiting, valid 5 more sessions), quality 63/100, profit marks 1,655.80 · 1,799.60 · 1,943.40
-- **LGEINDIA** - picked 2026-12-16, buy at 1,839.70 (order still waiting, valid 3 more sessions), quality 95/100, profit marks 1,926.80 · 2,013.85 · 2,100.90
-- **LICI** - picked 2026-12-14, buy at 420.75 (order still waiting, valid 1 more session), quality 92/100, profit marks 440.15 · 459.50 · 478.85
+- **AEGISLOG** 💪 - picked 2026-12-18, buy at 1,511.95 (order still waiting, valid 5 more sessions), quality 58/100, profit marks 1,655.80 · 1,799.60 · 1,943.40
 - **BHEL** - picked 2026-12-17, buy at 464.95 (order still waiting, valid 4 more sessions), quality 85/100, profit marks 496.70 · 528.40 · 560.15
-- **ENRIN** - picked 2026-12-18, buy at 3,520.25 (order still waiting, valid 5 more sessions), quality 54/100, profit marks 3,783.80 · 4,047.35 · 4,310.90
-- **LTTS** - picked 2026-12-15, buy at 4,619.25 (order still waiting, valid 2 more sessions), quality 53/100, profit marks 4,928.30 · 5,237.30 · 5,546.30
-- **ALKEM** - picked 2026-12-18, buy at 5,485.95 (order still waiting, valid 5 more sessions), quality 51/100, profit marks 5,748.95 · 6,011.90 · 6,274.85
 
-Already on your list (not repeated): 360ONE, ACUTAAS, AEGISLOG, AETHER, ALKEM, ANANDRATHI, ANGELONE, APOLLOHOSP, ATHERENERG, AUROPHARMA, BANKBARODA, BHEL, BOSCHLTD, BSE, CIPLA, COFORGE, DELHIVERY, DIVISLAB, DLF, EICHERMOT
+Already on your list (not repeated): MARICO, COFORGE, NAVINFLUOR, INDUSINDBK, MAXHEALTH, SUNPHARMA, BSE, GROWW, POONAWALLA, ANURAS, NYKAA, PRIVISCL, RKFORGE, LT, ETERNAL, APOLLOHOSP, PPLPHARMA, MOTILALOFS, HDFCBANK, MANKIND
 
 ---
 *Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
