@@ -1,41 +1,42 @@
-📈 <b>SWING SCAN</b> · Mon 21 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty -0.8% today · global supportive
-📊 <b>BREADTH</b> 50% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Tue 22 Dec · today's close
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.4% today · global neutral
+📊 <b>BREADTH</b> 46% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 496 stocks checked, 62 in a breakout setup, 41 passed the quality filter - all already on your list.
+<b>NO NEW PICK.</b> 493 stocks checked, 45 in a breakout setup, 28 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>AEGISLOG</b> 👀 💪 · Quality 51/100 · picked 18 Dec
-Buy at <b>1,511.95</b> · order valid 4 more sessions
+<b>AEGISLOG</b> 👀 💪 · Quality 59/100 · picked 18 Dec
+Buy at <b>1,511.95</b> · order valid 3 more sessions
 Profit marks 1,655.80 · 1,799.60 · 1,943.40
-<b>BHEL</b> 👀 · Quality 82/100 · picked 17 Dec
-Buy at <b>464.95</b> · order valid 3 more sessions
-Profit marks 496.70 · 528.40 · 560.15
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>SYRMA</b> 💪 · Quality 85/100 · 12-mo +125%
-5.5% below its 50-day high (1,759.50)
-<b>JYOTICNC</b> · Quality 62/100 · 12-mo +22%
-4.6% below its 50-day high (1,222.90)
-<b>POWERINDIA</b> · Quality 54/100 · 12-mo +63%
-5.2% below its 50-day high (33,600.00)
+<b>SYRMA</b> 💪 · Quality 77/100 · 12-mo +130%
+3.7% below its 50-day high (1,754.40)
+<b>JYOTICNC</b> · Quality 53/100 · 12-mo +24%
+4.0% below its 50-day high (1,222.90)
+<b>TITAN</b> · Quality 86/100 · 12-mo +25%
+5.1% below its 50-day high (5,056.60)
+<b>SOLARINDS</b> · Quality 84/100 · 12-mo +62%
+5.3% below its 50-day high (20,880.00)
+<b>AZAD</b> · Quality 51/100 · 12-mo +79%
+5.7% below its 50-day high (3,043.20)
 
 📒 <b>YOUR LIST</b>
-• <b>MAHABANK</b> - sold at 89.37: it opened below the stop-loss (+0.2R, +1.6% after costs)
-• <b>ABDL</b> - sold at 782.77: stop-loss hit (-1.0R, -9.0% after costs)
-• <b>NH</b> - sold at 1,937.69: stop-loss hit (-1.1R, -6.9% after costs)
-• <b>LICI</b> - buy order expired; no trade
-• <b>BELRISE</b> - bought at 258.02 (buy order triggered)
-• <b>ATHERENERG</b> - raise your stop-loss 1,719.67 → <b>1,723.50</b>
-• <b>AUROPHARMA</b> - raise your stop-loss 1,676.83 → <b>1,685.35</b>
-• <b>PRIVISCL</b> - raise your stop-loss 3,413.83 → <b>3,508.54</b>
-• <b>HAL</b> - raise your stop-loss 4,875.69 → <b>5,051.90</b>
+• <b>UNIONBANK</b> - sold at 190.43: trailing stop-loss hit (-0.2R, -1.6% after costs)
+• <b>OBEROIRLTY</b> - sold at 1,749.06: stop-loss hit (-1.0R, -7.6% after costs)
+• <b>CPPLUS</b> - sold at 4,272.51: stop-loss hit (-1.0R, -8.1% after costs)
+• <b>LTTS</b> - bought at 4,619.25 (buy order triggered)
+• <b>LAURUSLABS</b> - raise your stop-loss 2,410.44 → <b>2,439.01</b>
+• <b>ACUTAAS</b> - raise your stop-loss 3,501.93 → <b>3,520.47</b>
+• <b>AUROPHARMA</b> - raise your stop-loss 1,685.35 → <b>1,705.25</b>
+• <b>GLENMARK</b> - raise your stop-loss 2,823.32 → <b>2,857.46</b>
+• <b>STARHEALTH</b> - raise your stop-loss 540.93 → <b>543.32</b>
+• <b>INOXINDIA</b> - raise your stop-loss 2,172.74 → <b>2,186.17</b>
 
-<b>WAITING TO BUY (7)</b> - buy when the price rises to:
+<b>WAITING TO BUY (6)</b> - buy when the price rises to:
 BALKRISIND 2,463.35 · AEGISLOG 1,511.95
 ENRIN 3,520.25 · ALKEM 5,485.95
 BHEL 464.95 · LGEINDIA 1,839.70
-LTTS 4,619.25
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
