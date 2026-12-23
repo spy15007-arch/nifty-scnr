@@ -1,17 +1,16 @@
-🌙 <b>BTST SCAN</b> · Tue 22 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.5% today · global neutral
-📊 <b>BREADTH</b> 50% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Wed 23 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.4% today · global supportive
+📊 <b>BREADTH</b> 46% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (21 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (22 Dec close) with live quotes; breadth is as of that close
 
-<b>NO NEW PICK.</b> 150 stocks checked, 29 in a breakout setup, 27 passed the quality filter - all already on your list.
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>AEGISLOG</b> 👀 💪 · Quality 57/100 · picked 18 Dec
-Buy at <b>1,511.95</b> · order valid 4 more sessions
-Profit marks 1,655.80 · 1,799.60 · 1,943.40
+<b>1. BIOCON</b> 👀 About to break out (1.9% below the 50-day high) · Quality 57/100 · Pharma
+Buy at <b>438.10</b> · skip if it opens above 451.20
+Stop <b>411.30</b> (-6.1%) · trail 12.2%
+Profit marks 464.90 · 491.65 · 518.45
+near 52-wk high · low volatility · delivery ~47%
 
-📒 <b>YOUR LIST</b>
-• <b>STARHEALTH</b> - raise your stop-loss 540.27 → <b>540.93</b>
-
-<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
++36 more qualify but are already on your list.
