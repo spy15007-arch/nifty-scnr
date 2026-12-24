@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 16:56 IST",
+ "at": "2026-12-24 16:53 IST",
  "budget_s": 4500,
  "kind": "universe",
  "loaded": 496,
@@ -9,17 +9,13 @@
  "route": "candles",
  "scan": "swing",
  "scored": 490,
- "seconds": 3061,
+ "seconds": 2856,
  "store": {
   "cooldowns": 0,
   "errors": [
    [
     "Access denied because of exceeding access rate",
-    29
-   ],
-   [
-    "Too many requests [AB1021]",
-    1
+    33
    ]
   ],
   "failed": 4,
@@ -27,26 +23,26 @@
   "no_data": [],
   "no_data_n": 0,
   "not_found": [
-   "EMBASSY",
    "BAGMANE",
+   "EMBASSY",
    "STLTECH",
    "BIRET"
   ],
   "not_found_n": 4,
   "not_reached": 0,
   "pace": {
-   "calls": 808,
-   "rate_limited": 312,
-   "refused": 312,
-   "slowed_calls": 803,
-   "slowest_calls": 803,
+   "calls": 785,
+   "rate_limited": 289,
+   "refused": 289,
+   "slowed_calls": 778,
+   "slowest_calls": 778,
    "wait_now_s": 2.5
   },
-  "recovered": 30,
+  "recovered": 33,
   "refused": [],
   "refused_n": 0,
   "requested": 500,
-  "seconds": 3061,
+  "seconds": 2856,
   "stopped": ""
  }
 }

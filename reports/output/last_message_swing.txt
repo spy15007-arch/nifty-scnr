@@ -1,66 +1,42 @@
-📈 <b>SWING SCAN</b> · Wed 23 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty 0.0% today · global supportive
-📊 <b>BREADTH</b> 46% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Thu 24 Dec · today's close
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.6% today · global supportive
+📊 <b>BREADTH</b> 42% (stocks above their 50-day average) - mixed market
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+<b>NO NEW PICK.</b> 496 stocks checked, 43 in a breakout setup, 32 passed the quality filter - all already on your list.
 
-<b>1. URBANCO</b> 👀 About to break out (1.0% below the 50-day high) · Quality 63/100
-Buy at <b>209.35</b> · skip if it opens above 215.60
-Stop <b>188.20</b> (-10.1%) · trail 20.2%
-Profit marks 230.50 · 251.65 · 272.80
-💪 strong uptrend · near 52-wk high · strong 12-mo return · delivery ~35%
-⚠️ Already spiked 7% in 5 days - buy in continuation, not on a dip
-
-<b>2. DATAPATTNS</b> 👀 About to break out (1.9% below the 50-day high) · Quality 61/100
-Buy at <b>5,331.65</b> · skip if it opens above 5,491.55
-Stop <b>4,753.35</b> (-10.8%) · trail 21.7%
-Profit marks 5,909.95 · 6,488.20 · 7,066.45
-strong 12-mo return · very liquid · delivery ~20%
-
-<b>3. JYOTICNC</b> 👀 About to break out (2.8% below the 50-day high) · Quality 60/100
-Buy at <b>1,225.35</b> · skip if it opens above 1,262.10
-Stop <b>1,107.85</b> (-9.6%) · trail 19.2%
-Profit marks 1,342.85 · 1,460.35 · 1,577.85
-near 52-wk high · 200-day trend rising · delivery ~48%
-
-<b>4. MINDACORP</b> 👀 About to break out (1.9% below the 50-day high) · Quality 54/100
-Buy at <b>836.80</b> · skip if it opens above 861.90
-Stop <b>764.30</b> (-8.7%) · trail 17.3%
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>MINDACORP</b> 👀 · Quality 51/100 · picked 23 Dec
+Buy at <b>836.80</b> · order valid 4 more sessions
 Profit marks 909.30 · 981.75 · 1,054.25
-near 52-wk high · 200-day trend rising · delivery ~42%
-
-+47 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>SYRMA</b> 💪 · Quality 89/100 · 12-mo +136%
-3.2% below its 50-day high (1,754.40)
-<b>CEMPRO</b> 💪 · Quality 68/100 · 12-mo +69%
-5.2% below its 50-day high (1,457.20)
-<b>TITAN</b> · Quality 85/100 · 12-mo +23%
-4.2% below its 50-day high (5,056.60)
-<b>PTCIL</b> · Quality 68/100 · 12-mo +52%
-5.3% below its 50-day high (27,890.00)
-<b>EMCURE</b> · Quality 90/100 · 12-mo +66%
-5.9% below its 50-day high (2,429.90)
+<b>SYRMA</b> 💪 · Quality 92/100 · 12-mo +135%
+3.7% below its 50-day high (1,746.90)
+<b>CEMPRO</b> 💪 · Quality 62/100 · 12-mo +74%
+4.9% below its 50-day high (1,457.20)
+<b>MTARTECH</b> 💪 · Quality 90/100 · 12-mo +218%
+5.3% below its 50-day high (7,780.00)
+<b>CYIENT</b> · Quality 56/100 · 12-mo +30%
+4.5% below its 50-day high (1,543.00)
+<b>TITAN</b> · Quality 86/100 · 12-mo +22%
+5.5% below its 50-day high (5,056.60)
 
 📒 <b>YOUR LIST</b>
-• <b>BOSCHLTD</b> - price series jumped (split/demerger?), dropped from the record
-• <b>INDIGO</b> - sold at 5,326.52: stop-loss hit (-1.1R, -7.3% after costs)
-• <b>LGEINDIA</b> - buy order expired; no trade
-• <b>AEGISLOG</b> - bought at 1,511.95 (buy order triggered)
-• <b>LAURUSLABS</b> - raise your stop-loss 2,439.01 → <b>2,457.17</b>
-• <b>ACUTAAS</b> - raise your stop-loss 3,520.47 → <b>3,585.04</b>
-• <b>HONASA</b> - raise your stop-loss 476.75 → <b>480.12</b>
-• <b>SAILIFE</b> - raise your stop-loss 1,775.79 → <b>1,825.92</b>
-• <b>STARHEALTH</b> - raise your stop-loss 543.32 → <b>544.74</b>
-• <b>INOXINDIA</b> - raise your stop-loss 2,186.17 → <b>2,208.01</b>
-• <b>BELRISE</b> - raise your stop-loss 243.02 → <b>247.43</b>
+• <b>SRF</b> - sold at 2,459.26: trailing stop-loss hit (-1.0R, -4.8% after costs)
+• <b>BHEL</b> - buy order expired; no trade
+• <b>DATAPATTNS</b> - bought at 5,331.65 (buy order triggered)
+• <b>LAURUSLABS</b> - raise your stop-loss 2,457.17 → <b>2,486.77</b>
+• <b>ACUTAAS</b> - raise your stop-loss 3,585.04 → <b>3,596.93</b>
+• <b>SAILIFE</b> - raise your stop-loss 1,825.92 → <b>1,852.85</b>
+• <b>AETHER</b> - raise your stop-loss 1,637.46 → <b>1,675.83</b>
+• <b>STARHEALTH</b> - raise your stop-loss 544.74 → <b>547.39</b>
+• <b>BELRISE</b> - raise your stop-loss 247.43 → <b>256.03</b>
 
-<b>WAITING TO BUY (5)</b> - buy when the price rises to:
-BIOCON 438.10 · BALKRISIND 2,463.35
-ENRIN 3,520.25 · ALKEM 5,485.95
-BHEL 464.95
+<b>WAITING TO BUY (7)</b> - buy when the price rises to:
+BIOCON 438.10 · URBANCO 209.35
+JYOTICNC 1,225.35 · MINDACORP 836.80
+BALKRISIND 2,463.35 · ENRIN 3,520.25
+ALKEM 5,485.95
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
