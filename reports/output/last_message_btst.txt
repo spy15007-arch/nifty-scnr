@@ -1,16 +1,18 @@
-🌙 <b>BTST SCAN</b> · Wed 23 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.4% today · global supportive
+🌙 <b>BTST SCAN</b> · Thu 24 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -1.0% today · global supportive
 📊 <b>BREADTH</b> 46% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (22 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (23 Dec close) with live quotes; breadth is as of that close
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+<b>NO NEW PICK.</b> 150 stocks checked, 40 in a breakout setup, 36 passed the quality filter - all already on your list.
 
-<b>1. BIOCON</b> 👀 About to break out (1.9% below the 50-day high) · Quality 57/100 · Pharma
-Buy at <b>438.10</b> · skip if it opens above 451.20
-Stop <b>411.30</b> (-6.1%) · trail 12.2%
-Profit marks 464.90 · 491.65 · 518.45
-near 52-wk high · low volatility · delivery ~47%
-
-+36 more qualify but are already on your list.
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>BHEL</b> 👀 · Quality 93/100 · picked 17 Dec
+Buy at <b>464.95</b> · order valid 1 more session
+Profit marks 496.70 · 528.40 · 560.15
+<b>MINDACORP</b> 👀 · Quality 56/100 · picked 23 Dec
+Buy at <b>836.80</b> · order valid 5 more sessions
+Profit marks 909.30 · 981.75 · 1,054.25
+<b>ALKEM</b> 👀 · Quality 53/100 · picked 18 Dec
+Buy at <b>5,485.95</b> · order valid 2 more sessions
+Profit marks 5,748.95 · 6,011.90 · 6,274.85

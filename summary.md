@@ -1,4 +1,35 @@
 <!-- scan-section -->
+# 🌙 BTST scan - Thu 24 Dec 2026, 2:46 PM IST
+
+*Live prices at 2:46 PM IST (today's volume projected to a full day)*
+
+**Market:** 🧭 🟡 Sideways / mixed · Nifty -1.0% today · global supportive
+
+**Breadth:** 46% of liquid stocks are above their 50-day average (mixed)
+
+*Quick check of last night's 150-stock watchlist (23 Dec close) with live quotes; breadth is as of that close*
+
+*Funnel: 150 stocks checked → 2 fresh breakouts + 38 about to break → 36 in the top half by quality → 0 listed, 36 already on the list*
+
+| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
+| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
+| - | No new pick | - | - | - | - | - | - |
+
+**Earlier picks, still strong** (picked before, order still waiting - no new order):
+
+- **BHEL** - picked 2026-12-17, buy at 464.95 (order still waiting, valid 1 more session), quality 93/100, profit marks 496.70 · 528.40 · 560.15
+- **MINDACORP** - picked 2026-12-23, buy at 836.80 (order still waiting, valid 5 more sessions), quality 56/100, profit marks 909.30 · 981.75 · 1,054.25
+- **ALKEM** - picked 2026-12-18, buy at 5,485.95 (order still waiting, valid 2 more sessions), quality 53/100, profit marks 5,748.95 · 6,011.90 · 6,274.85
+
+Already on your list (not repeated): AEGISLOG, SAILIFE, NEULANDLAB, LAURUSLABS, POONAWALLA, GLENMARK, ETERNAL, PRIVISCL, MANKIND, ACUTAAS, MARICO, DIVISLAB, SUNPHARMA, HONASA, EICHERMOT, STARHEALTH, MOTILALOFS, LT, ZYDUSLIFE, PPLPHARMA
+
+---
+*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
+
+*Record since 21 Oct: 36 sold, 3% won, average -0.99R (-7.0% per trade after costs)
+Open now: 79 of 107 up, average +6.6% after costs (not final)*
+
+<!-- scan-section -->
 # 📈 Swing scan - Wed 23 Dec 2026, 4:56 PM IST
 
 *Based on the close of Wed 23 Dec 2026*
@@ -1051,37 +1082,3 @@ RBLBANK 430.50
 
 *Record since 21 Oct: 25 sold, 0% won, average -1.05R (-7.4% per trade after costs) - too few to judge yet (need 30+)
 Open now: 81 of 108 up, average +6.2% after costs (not final)*
-
-<!-- scan-section -->
-# 🌙 BTST scan - Fri 11 Dec 2026, 2:47 PM IST
-
-*Live prices at 2:47 PM IST (today's volume projected to a full day)*
-
-**Market:** 🧭 🟢 Bullish · Nifty +0.8% today · global supportive
-
-**Breadth:** 59% of liquid stocks are above their 50-day average (mixed)
-
-*Quick check of last night's 150-stock watchlist (10 Dec close) with live quotes; breadth is as of that close*
-
-*Funnel: 150 stocks checked → 1 fresh breakouts + 62 about to break → 61 in the top half by quality → 3 listed, 58 already on the list*
-
-| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
-| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **VIJAYA** | 👀 About to break out (2.5% below the 50-day high) | 56 | Buy at 1,666.55 (GTT / stop-limit buy order; skip if it opens above 1,716.50) | 1,522.40 (-8.6%) | 17.3% | 37% |
-| 2 | **ASTERDM** | 👀 About to break out (1.1% below the 50-day high) | 55 | Buy at 804.45 (GTT / stop-limit buy order; skip if it opens above 828.55) | 743.10 (-7.6%) | 15.2% | 54% |
-| 3 | **ANURAS** | 👀 About to break out (1.0% below the 50-day high) | 54 | Buy at 1,440.90 (GTT / stop-limit buy order; skip if it opens above 1,484.10) | 1,366.85 (-5.1%) | 10.3% | 47% |
-
-**Earlier picks, still strong** (picked before, order still waiting - no new order):
-
-- **SUNPHARMA** - picked 2026-12-10, buy at 1,973.95 (order still waiting, valid 5 more sessions), quality 88/100, profit marks 2,081.85 · 2,189.75 · 2,297.65
-- **NEULANDLAB** - picked 2026-12-07, buy at 22,990.90 (order still waiting, valid 2 more sessions), quality 79/100, profit marks 24,474.10 · 25,957.30 · 27,440.45
-- **ZYDUSLIFE** - picked 2026-12-09, buy at 1,269.15 (order still waiting, valid 4 more sessions), quality 76/100, profit marks 1,349.15 · 1,429.10 · 1,509.10
-- **RBLBANK** - picked 2026-12-07, buy at 430.50 (order still waiting, valid 2 more sessions), quality 69/100, profit marks 462.65 · 494.80 · 526.90
-
-Already on your list (not repeated): MOTILALOFS, GAIL, ETERNAL, SAILIFE, CUPID, BANKBARODA, MARICO, PRIVISCL, EICHERMOT, LAURUSLABS, ATHERENERG, ZYDUSLIFE, NH, BOSCHLTD, APOLLOHOSP, ICICIBANK, PPLPHARMA, MAHABANK, ANANDRATHI, ABB
-
----
-*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
-
-*Record since 21 Oct: 24 sold, 0% won, average -1.05R (-7.5% per trade after costs) - too few to judge yet (need 30+)
-Open now: 74 of 108 up, average +5.7% after costs (not final)*
