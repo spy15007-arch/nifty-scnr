@@ -8,8 +8,10 @@ import logging
 import os
 import random
 import shutil
+import socket
 import sys
 import tempfile
+import types
 import unittest
 from collections import Counter
 from datetime import date
@@ -22,9 +24,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from data import history_cache  # noqa: E402
-from data.brokers.angelone_client import (AngelOneDataClient, BrokerRefused, Pace, clean_reply,  # noqa: E402
-                                          is_permanent_reply, is_rate_limit_error, is_transient_error, read_candle_reply,
-                                          read_quote_record)
+from data.brokers import angelone_client as ac  # noqa: E402
+from data.brokers.angelone_client import (AngelOneDataClient, BrokerRefused, BrokerUnreachable, Pace, clean_reply,  # noqa: E402
+                                          describe_no_answer, is_permanent_reply, is_rate_limit_error, is_transient_error,
+                                          open_session, probe_host, read_candle_reply, read_quote_record)
 from data.historical import HistoricalStore, classify_failure  # noqa: E402
 
 REFUSAL = {"status": False, "message": "Something Went Wrong, Please Try After Sometime", "errorcode": "AB1004", "data": None}
@@ -636,6 +639,214 @@ class SavedCandles(unittest.TestCase):
         self.assertEqual(len(history_cache.merge_live({"OK": bars_frame()}, close_enough, today)[0]), 1)
         too_far = {"OK": {**q, "prev_close": 1.5 * 1.01}}
         self.assertEqual(len(history_cache.merge_live({"OK": bars_frame()}, too_far, today)[0]), 0)
+
+
+# The words of the manual "Run All" of 26 Dec 2026, as the SDK logged them (the host and the 7 seconds are the real ones).
+NO_ANSWER_LINE = ("HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: "
+                  "/rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', "
+                  "port=443) at 0x7f4013722550>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))")
+LOGIN_OK = {"status": True, "message": "SUCCESS", "errorcode": "", "data": {"jwtToken": "x"}}
+
+
+class FakeSdk:
+    """Stands in for the SmartApi and pyotp modules. `script` says what each login try does: an Exception to raise or the reply to return."""
+
+    def __init__(self, script, totp_error=None):
+        self.script = list(script)
+        self.built = []                                   # the keyword arguments of every SmartConnect(...)
+        self.codes = []                                   # the TOTP code each try sent
+        self.made = 0                                     # TOTP codes made
+        sdk = self
+
+        class SmartConnect:
+            def __init__(self, **kw):
+                sdk.built.append(kw)
+
+            def generateSession(self, client_id, password, totp):
+                sdk.codes.append(totp)
+                step = sdk.script.pop(0)
+                if isinstance(step, Exception):
+                    raise step
+                return step
+
+        class TOTP:
+            def __init__(self, secret):
+                if totp_error:
+                    raise totp_error
+
+            def now(self):
+                sdk.made += 1
+                return f"{sdk.made:06d}"
+
+        self.modules = {"SmartApi": types.SimpleNamespace(SmartConnect=SmartConnect), "pyotp": types.SimpleNamespace(TOTP=TOTP)}
+
+    def patched(self):
+        return mock.patch.dict(sys.modules, self.modules)
+
+
+class NoAnswerWords(unittest.TestCase):
+    def test_the_real_log_line_reads_as_a_timeout_worth_another_try(self):
+        self.assertEqual(describe_no_answer(NO_ANSWER_LINE), "the connection timed out")
+        self.assertTrue(is_transient_error(NO_ANSWER_LINE))
+
+    def test_other_ways_of_not_getting_an_answer(self):
+        cases = {
+            "HTTPSConnectionPool(host='x', port=443): Max retries exceeded (Caused by NameResolutionError(\"Failed to resolve 'x' ([Errno -2] Name or service not known)\"))":
+                "the server name could not be looked up",
+            "HTTPSConnectionPool(host='x', port=443): Max retries exceeded (Caused by NewConnectionError('Failed to establish a new connection: [Errno 111] Connection refused'))":
+                "the connection was refused",
+            "HTTPSConnectionPool(host='x', port=443): Max retries exceeded (Caused by NewConnectionError('Failed to establish a new connection: [Errno 101] Network is unreachable'))":
+                "the network route was unreachable",
+            "HTTPSConnectionPool(host='x', port=443): Max retries exceeded (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol')))":
+                "the secure connection failed",
+            "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))": "the connection was cut off",
+        }
+        for text, words in cases.items():
+            self.assertEqual(describe_no_answer(text), words, text)
+            self.assertTrue(is_transient_error(text), text)
+        self.assertEqual(describe_no_answer("Couldn't parse the JSON response received from the server: b'<html>502 Bad Gateway</html>'"), "502 Bad Gateway")
+
+
+class LoginRetries(NoSleep):
+    """26 Dec 2026: the login was tried once, waited 7 seconds, and a time-out was reported as a wrong password."""
+
+    def login(self, sdk, **kw):
+        probes = []
+        kw.setdefault("probe", lambda: probes.append(1) or ["a probe line"])
+        with sdk.patched():
+            return open_session("KEY", "CLIENT", "PASSWORD", "SECRET", **kw), probes
+
+    def test_no_answer_is_tried_again_with_a_fresh_code_and_a_longer_wait(self):
+        sdk = FakeSdk([ConnectionError(NO_ANSWER_LINE), ConnectionError(NO_ANSWER_LINE), LOGIN_OK])
+        client, probes = self.login(sdk)
+        self.assertIsNotNone(client)
+        self.assertEqual(len(sdk.built), 3)
+        for kw in sdk.built:
+            self.assertEqual((kw["api_key"], kw["timeout"]), ("KEY", ac.LOGIN_TIMEOUT_S))        # not the SDK's 7 seconds
+        self.assertGreater(ac.LOGIN_TIMEOUT_S, 7)
+        self.assertEqual(sdk.codes, ["000001", "000002", "000003"])                              # a TOTP code lasts 30 s: every try makes its own
+        self.assertEqual(self.sleeps, [15.0, 30.0])                                              # a pause before the 2nd and the 3rd try only
+        self.assertEqual(probes, [])                                                             # it worked, so nothing to probe
+
+    def test_four_tries_then_it_says_nobody_answered(self):
+        sdk = FakeSdk([ConnectionError(NO_ANSWER_LINE)] * 4)
+        with self.assertRaises(BrokerUnreachable) as cm:
+            self.login(sdk)
+        err = cm.exception
+        self.assertEqual((err.tries, err.last), (4, "the connection timed out"))
+        self.assertIn("did not answer", str(err))
+        self.assertEqual(len(sdk.built), 4)
+        self.assertEqual(self.sleeps, [15.0, 30.0, 45.0])
+        self.assertNotIsInstance(err, AssertionError)
+
+    def test_the_probe_runs_once_after_the_last_try_and_its_lines_reach_the_log(self):
+        sdk = FakeSdk([ConnectionError(NO_ANSWER_LINE)] * 4)
+        probes = []
+        with sdk.patched(), self.assertLogs(ac.logger, level="WARNING") as logs:
+            with self.assertRaises(BrokerUnreachable):
+                open_session("KEY", "CLIENT", "PASSWORD", "SECRET", probe=lambda: probes.append(1) or ["host resolves to 1.2.3.4 (IPv4)"])
+        self.assertEqual(probes, [1])
+        self.assertTrue(any("probe: host resolves to 1.2.3.4" in line for line in logs.output), logs.output)
+        self.assertTrue(any("waiting 15 s, then try 2 of 4" in line for line in logs.output), logs.output)
+
+    def test_a_probe_that_breaks_cannot_hide_the_real_failure(self):
+        sdk = FakeSdk([ConnectionError(NO_ANSWER_LINE)] * 4)
+        with sdk.patched(), self.assertLogs(ac.logger, level="WARNING"):
+            with self.assertRaises(BrokerUnreachable):
+                open_session("KEY", "CLIENT", "PASSWORD", "SECRET", probe=lambda: 1 / 0)
+
+    def test_a_clear_no_is_never_tried_again(self):
+        for message in ("Invalid Totp", "Invalid API Key", "Your account is temporarily blocked", "Please enter the correct password. Account locked"):
+            self.sleeps.clear()
+            sdk = FakeSdk([{"status": False, "message": message, "errorcode": "AB1050", "data": None}] * 4)
+            with self.assertRaises(RuntimeError) as cm:
+                self.login(sdk)
+            self.assertNotIsInstance(cm.exception, BrokerUnreachable)
+            self.assertEqual(str(cm.exception), f"Angel One login failed: {message}")
+            self.assertEqual((len(sdk.built), self.sleeps), (1, []), message)                    # one try: every wrong password counts against the account
+
+    def test_a_try_again_later_reply_is_tried_again(self):
+        sdk = FakeSdk([{"status": False, "message": "Something Went Wrong, Please Try After Sometime", "errorcode": "AB1004", "data": None}, LOGIN_OK])
+        client, _ = self.login(sdk)
+        self.assertIsNotNone(client)
+        self.assertEqual((len(sdk.built), self.sleeps), (2, [15.0]))
+
+    def test_an_unreadable_reply_is_tried_again_and_then_called_no_answer(self):
+        sdk = FakeSdk([None, LOGIN_OK])
+        self.assertIsNotNone(self.login(sdk)[0])
+        self.sleeps.clear()
+        sdk = FakeSdk([None] * 4)
+        with self.assertRaises(BrokerUnreachable) as cm:
+            self.login(sdk)
+        self.assertEqual(cm.exception.last, "unexpected reply of type NoneType")
+
+    def test_a_bad_totp_secret_is_reported_at_once(self):
+        sdk = FakeSdk([LOGIN_OK], totp_error=ValueError("Non-base32 digit found"))
+        with self.assertRaises(ValueError):
+            self.login(sdk)
+        self.assertEqual((len(sdk.built), self.sleeps), (1, []))
+
+    def test_a_dead_broker_cannot_hold_a_scan_for_long(self):
+        self.assertEqual(len(ac.LOGIN_PAUSES_S), ac.LOGIN_TRIES - 1)
+        worst = ac.LOGIN_TRIES * ac.LOGIN_TIMEOUT_S + sum(ac.LOGIN_PAUSES_S)                     # one address, every try waiting its full time
+        self.assertLessEqual(worst, 5 * 60)
+
+    def test_the_client_logs_in_through_the_retrying_function(self):
+        sdk = FakeSdk([ConnectionError(NO_ANSWER_LINE), LOGIN_OK])
+        with sdk.patched():
+            client = AngelOneDataClient("KEY", "CLIENT", "PASSWORD", "SECRET")
+        self.assertEqual(len(sdk.built), 2)
+        self.assertEqual((client.error_counts, client._instrument_cache), (Counter(), {}))
+        self.assertEqual(self.sleeps, [15.0])
+
+
+class ProbeHost(unittest.TestCase):
+    def addresses(self, *rows):
+        return [(fam, socket.SOCK_STREAM, 6, "", sa) for fam, sa in rows]
+
+    def test_it_lists_every_address_and_how_a_plain_connection_went(self):
+        rows = self.addresses((socket.AF_INET, ("1.2.3.4", 443)), (socket.AF_INET6, ("2001:db8::1", 443, 0, 0)), (socket.AF_INET, ("1.2.3.4", 443)))
+
+        def connect(addr, timeout=None):
+            if addr[0] == "1.2.3.4":
+                raise socket.timeout("timed out")
+            raise OSError(101, "Network is unreachable")
+
+        with mock.patch("socket.getaddrinfo", lambda *a, **k: rows), mock.patch("socket.create_connection", connect), \
+                mock.patch("requests.get", lambda *a, **k: mock.Mock(text=" 20.1.2.3\n")):
+            lines = probe_host()
+        text = "\n".join(lines)
+        self.assertIn("apiconnect.angelone.in resolves to 1.2.3.4 (IPv4), 2001:db8::1 (IPv6)", lines[0])         # the repeated address appears once
+        self.assertIn("1.2.3.4 (IPv4): no connection - the connection timed out", text)
+        self.assertIn("2001:db8::1 (IPv6): no connection - the network route was unreachable", text)
+        self.assertIn("this run reaches the internet from 20.1.2.3", lines[-1])
+
+    def test_an_open_connection_is_reported_and_closed(self):
+        sock = mock.Mock()
+        with mock.patch("socket.getaddrinfo", lambda *a, **k: self.addresses((socket.AF_INET, ("1.2.3.4", 443)))), \
+                mock.patch("socket.create_connection", lambda addr, timeout=None: sock), \
+                mock.patch("requests.get", lambda *a, **k: mock.Mock(text="20.1.2.3")):
+            lines = probe_host()
+        self.assertTrue(any("a plain connection opened" in line for line in lines), lines)
+        sock.close.assert_called_once()
+
+    def test_a_name_that_cannot_be_looked_up_ends_the_probe_there(self):
+        def no_dns(*a, **k):
+            raise socket.gaierror(-2, "Name or service not known")
+
+        with mock.patch("socket.getaddrinfo", no_dns), mock.patch("socket.create_connection", side_effect=AssertionError("no address to try")):
+            lines = probe_host()
+        self.assertEqual(lines, ["apiconnect.angelone.in: the server name could not be looked up"])
+
+    def test_not_finding_its_own_address_changes_nothing_else(self):
+        def no_net(*a, **k):
+            raise ConnectionError(NO_ANSWER_LINE)
+
+        with mock.patch("socket.getaddrinfo", lambda *a, **k: self.addresses((socket.AF_INET, ("1.2.3.4", 443)))), \
+                mock.patch("socket.create_connection", lambda addr, timeout=None: mock.Mock()), mock.patch("requests.get", no_net):
+            lines = probe_host()
+        self.assertIn("a plain connection opened", lines[1])
+        self.assertIn("could not be looked up (the connection timed out)", lines[-1])
 
 
 if __name__ == "__main__":

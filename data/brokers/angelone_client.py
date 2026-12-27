@@ -36,6 +36,24 @@ WHAT WENT WRONG, AND WHAT EACH FIX DOES
   A simulated broker that refuses 36% of calls in these words reproduces the real numbers (12 Nov: 729 calls, 279 refused,
   2,706 s) and shows that 75 minutes completes every stock up to about 45% refused (tests/test_broker.py::WeekdayEvening).
 
+2026-12-26 - the login had no second try, and "Angel One did not answer" was reported as "check your password".
+  The last full scans were on Thu 24 Dec. From Fri 25 Dec (14:45 IST) every run that needs the broker - the timer's BTST and
+  Swing scans, GitHub's own Swing run that evening, the next day's two scans and a manual "Run All" - stopped within 9 seconds,
+  in the login step, with the same words: "Connection to apiconnect.angelone.in timed out. (connect timeout=7)". The broker's
+  login server did not answer at all, so no password, TOTP code or API key was ever checked; the machine could reach other
+  sites (the log of the manual run shows no failure of the SDK's own look-up of its public address, made when it is imported), no
+  code had changed since the good runs of 24 Dec, and the packages that carry the login (the SDK, requests, urllib3, certifi, pyotp)
+  had no new release in between. Angel One's own forum has many threads with the same line, mostly from cloud servers and mostly
+  "works on my computer, not on the server".
+  The code tried once, with the SDK's 7-second wait, and then told Telegram to "check the broker secrets / TOTP" - advice
+  that is wrong for a time-out and sent the owner looking at the wrong thing. Now `open_session` tries up to 4 times (waiting 20 s for an
+  answer, then pausing 15, 30 and 45 s), each time with a fresh TOTP code (a code lasts 30 seconds); it retries only when there was
+  NO answer or the answer was a "try again later" one, never after a clear refusal (a wrong password counts against the account);
+  if all tries fail it raises `BrokerUnreachable`, which main.py turns into a message that says Angel One did not answer, and the
+  run log gets `probe_host`'s few lines: what the host name resolves to, whether a plain connection to each address opens, and which
+  public address the run comes from - the facts needed to tell a broker-side block from a hiccup. Whether Angel One answers GitHub's
+  machines again is not something this code can change (tests/test_broker.py::LoginRetries).
+
 LIVE QUOTES: `get_quotes` returns today's price, open/high/low, previous close and traded volume for up to 50
 stocks per call. The afternoon BTST scan uses it instead of 150 slow candle calls (see data/history_cache.py).
 """
@@ -164,6 +182,131 @@ def read_quote_record(q: dict) -> dict | None:
     return {"ltp": ltp, "open": op, "high": hi, "low": lo, "prev_close": prev, "volume": vol}
 
 
+# --------------------------------------------------------------------------- login
+LOGIN_HOST = "apiconnect.angelone.in"
+LOGIN_TRIES = 4                          # tries before a run gives up
+LOGIN_TIMEOUT_S = 20                     # how long one try waits for the broker (the SDK's own default is 7 seconds, for the connection AND the answer)
+LOGIN_PAUSES_S = (15.0, 30.0, 45.0)      # the wait before the 2nd, 3rd and 4th try
+
+# what a failed request looked like, in words a person can use (first match wins)
+_NO_ANSWER_WORDS = (
+    (re.compile(r"timed out|timeout", re.IGNORECASE), "the connection timed out"),
+    (re.compile(r"name or service not known|failed to resolve|nameresolution|getaddrinfo|temporary failure in name", re.IGNORECASE), "the server name could not be looked up"),
+    (re.compile(r"refused", re.IGNORECASE), "the connection was refused"),
+    (re.compile(r"unreachable|no route to host", re.IGNORECASE), "the network route was unreachable"),
+    (re.compile(r"ssl|certificate|handshake", re.IGNORECASE), "the secure connection failed"),
+    (re.compile(r"reset|aborted|broken pipe|eof occurred|remote end closed|connection closed", re.IGNORECASE), "the connection was cut off"),
+)
+
+
+# words of a reply that is a clear "no" to THESE credentials, whatever else the message says ("temporarily blocked" is not a hiccup)
+_LOGIN_SAID_NO = re.compile(r"invalid|incorrect|wrong (?:password|pin|totp|otp|client|user|credential|api|key)|block|lock|disabled|suspend|expired|"
+                            r"not registered|unauthori[sz]ed", re.IGNORECASE)               # ("Something Went Wrong, Please Try After Sometime" is a hiccup, not a no)
+
+
+def describe_no_answer(error) -> str:
+    """A request that got no answer, in plain words ('the connection timed out'), instead of the library's long, wrapped message."""
+    text = str(error)
+    for pattern, words in _NO_ANSWER_WORDS:
+        if pattern.search(text):
+            return words
+    return clean_reply(text, 100)
+
+
+class BrokerUnreachable(RuntimeError):
+    """
+    Angel One never answered the login (time-outs, refused connections, error pages), so the client ID, the password, the TOTP
+    secret and the API key were not even checked. `last` is how the last try failed, in plain words.
+    """
+
+    def __init__(self, tries: int, last: str):
+        self.tries, self.last = tries, last
+        super().__init__(f"Angel One did not answer the login after {tries} {'try' if tries == 1 else 'tries'} (last: {last})")
+
+
+def probe_host(host: str = LOGIN_HOST, port: int = 443, connect_timeout: float = 6.0, max_addresses: int = 4) -> list[str]:
+    """
+    For the run log, after the broker did not answer: what its name resolves to, whether a plain connection to each address
+    opens, and which public address this run comes from. Best effort - it never raises and takes about 30 seconds at most.
+    """
+    import socket
+
+    lines: list[str] = []
+    try:
+        rows = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
+    except Exception as e:  # noqa: BLE001
+        return [f"{host}: {describe_no_answer(e)}"]
+    found: list[tuple[str, str]] = []
+    for family, _kind, _proto, _canon, sockaddr in rows:
+        ip = str(sockaddr[0])
+        if ip not in [a for a, _ in found]:
+            found.append((ip, "IPv6" if family == socket.AF_INET6 else "IPv4"))
+    lines.append(f"{host} resolves to " + (", ".join(f"{ip} ({v})" for ip, v in found[:max_addresses]) or "nothing"))
+    for ip, v in found[:max_addresses]:
+        started = time.monotonic()
+        try:
+            socket.create_connection((ip, port), timeout=connect_timeout).close()
+            lines.append(f"  {ip} ({v}): a plain connection opened in {time.monotonic() - started:.1f} s")
+        except Exception as e:  # noqa: BLE001
+            lines.append(f"  {ip} ({v}): no connection - {describe_no_answer(e)} (after {time.monotonic() - started:.1f} s)")
+    try:
+        import requests
+
+        mine = requests.get("https://api.ipify.org", timeout=6).text.strip()
+        lines.append(f"this run reaches the internet from {mine}")
+    except Exception as e:  # noqa: BLE001
+        lines.append(f"this run's own public address could not be looked up ({describe_no_answer(e)})")
+    return lines
+
+
+def open_session(api_key: str, client_id: str, password: str, totp_secret: str, *, tries: int = LOGIN_TRIES,
+                 timeout: float = LOGIN_TIMEOUT_S, pauses=LOGIN_PAUSES_S, probe=probe_host):
+    """
+    Log in to SmartAPI and return the connected SDK client.
+
+    No answer at all (a time-out, a failed connection, an error page) or a "try again later" reply: wait and try again, up to
+    `tries` times, each time with a FRESH TOTP code (a code lasts 30 seconds). After the last try `BrokerUnreachable` is raised, after
+    `probe` has written what it can find out about the connection to the run log.
+    A clear refusal (wrong ID, password, TOTP code or API key) is raised at once as a RuntimeError and never retried: every wrong
+    password counts against the account.
+    """
+    from SmartApi import SmartConnect
+    import pyotp
+
+    last = ""
+    for n in range(1, max(1, int(tries)) + 1):
+        if n > 1:
+            wait = float(pauses[min(n - 2, len(pauses) - 1)]) if pauses else 0.0
+            logger.warning(f"Angel One login: no usable answer ({last}) - waiting {wait:.0f} s, then try {n} of {tries}")
+            time.sleep(wait)
+        try:
+            client = SmartConnect(api_key=api_key, timeout=timeout)
+            session = client.generateSession(client_id, password, pyotp.TOTP(totp_secret).now())
+        except Exception as e:  # noqa: BLE001
+            if not is_transient_error(e):
+                raise                                           # not a connection problem (a bad TOTP secret, a changed SDK ...): say so at once
+            last = describe_no_answer(e)
+            continue
+        if isinstance(session, dict) and session.get("status"):
+            if n > 1:
+                logger.info(f"Angel One login worked on try {n} of {tries}")
+            return client
+        if isinstance(session, dict):
+            reply = clean_reply(session.get("message") or session.get("errorcode") or "no data and no message")
+        else:
+            reply = f"unexpected reply of type {type(session).__name__}"
+        if _LOGIN_SAID_NO.search(reply) or not is_transient_error(reply):
+            raise RuntimeError(f"Angel One login failed: {reply}")      # the broker ANSWERED, and said no
+        last = reply
+    if probe is not None:
+        try:
+            for line in probe():
+                logger.warning(f"Angel One login probe: {line}")
+        except Exception:  # noqa: BLE001
+            logger.warning("Angel One login probe: could not run", exc_info=True)
+    raise BrokerUnreachable(max(1, int(tries)), last)
+
+
 class BrokerRefused(RuntimeError):
     """The broker kept refusing one stock's request. `reply` is its last answer, in its own words."""
 
@@ -235,14 +378,7 @@ class AngelOneDataClient:
     QUOTE_CHUNK = 50               # tokens per quote call (the broker's maximum)
 
     def __init__(self, api_key: str, client_id: str, password: str, totp_secret: str):
-        from SmartApi import SmartConnect
-        import pyotp
-
-        totp = pyotp.TOTP(totp_secret).now()
-        self.client = SmartConnect(api_key=api_key)
-        session = self.client.generateSession(client_id, password, totp)
-        if not session.get("status"):
-            raise RuntimeError(f"Angel One login failed: {session.get('message')}")
+        self.client = open_session(api_key, client_id, password, totp_secret)     # retries a login that got no answer (2026-12-26 note above)
 
         self._instrument_cache: dict[str, str] = {}
         self.pace = Pace(0.4)

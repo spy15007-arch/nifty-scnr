@@ -4414,6 +4414,67 @@ class EndToEnd(E2EHarness, unittest.TestCase):
 
 
 # --------------------------------------------------------------------------- #
+class LoginAlerts(E2EHarness, unittest.TestCase):
+    """26 Dec 2026: Angel One's login server did not answer GitHub's machines (a time-out), and the Telegram notice said "check the broker
+    secrets / TOTP". The notice now says which kind of failure it was."""
+
+    def _login_fails(self, argv, error):
+        def post(url, json=None, timeout=None, **kw):
+            self.sent.append(json["text"])
+            return mock.Mock(ok=True, status_code=200, text="ok")
+
+        def no_login():
+            raise error
+
+        os.environ["TRADING_RUN_SOURCE"] = "manual"
+        with mock.patch.object(self.M, "_get_store", no_login), \
+                mock.patch.object(config, "TELEGRAM_BOT_TOKEN", "123456:TESTTOKENVALUE"), \
+                mock.patch.object(config, "TELEGRAM_CHAT_ID", "1"), \
+                mock.patch("requests.post", post), \
+                mock.patch.object(session, "now_ist", lambda: at(2026, 10, 13, 17, 0)):
+            logging.disable(logging.CRITICAL)
+            try:
+                return self.M.main(argv)
+            finally:
+                logging.disable(logging.NOTSET)
+
+    def test_no_answer_is_not_blamed_on_the_secrets(self):
+        from data.brokers.angelone_client import BrokerUnreachable
+        for argv, what in ((["scan_swing"], "The SWING scan"), (["scan_btst"], "The BTST scan"), (["run_all"], "The scans")):
+            self.sent.clear()
+            code = self._login_fails(argv, BrokerUnreachable(4, "the connection timed out"))
+            self.assertEqual(code, 1, argv)
+            self.assertEqual(len(self.sent), 1, self.sent)
+            text = self.sent[0]
+            self.assertIn(f"{what} could not start: Angel One did not answer (the connection timed out, 4 tries)", text)
+            self.assertIn("not a password problem", text)
+            self.assertIn("next scheduled scan will try again", text)
+            self.assertNotIn("secrets", text)
+            self.assertNotIn("TOTP", text)
+            self.assertLessEqual(len(text), 220)                                    # short, like every other message
+
+    def test_a_clear_no_still_points_at_the_secrets_and_quotes_the_brokers_words(self):
+        code = self._login_fails(["scan_swing"], RuntimeError("Angel One login failed: Invalid Totp"))
+        self.assertEqual(code, 1)
+        self.assertEqual(len(self.sent), 1, self.sent)
+        self.assertIn("Angel One refused the login (Invalid Totp)", self.sent[0])
+        self.assertIn("Check the broker secrets / TOTP in the repo settings", self.sent[0])
+        self.assertNotIn("did not answer", self.sent[0])
+
+    def test_a_login_that_broke_before_anything_was_sent_says_so(self):
+        code = self._login_fails(["run_all"], ValueError("Non-base32 digit found"))
+        self.assertEqual(code, 1)
+        self.assertEqual(len(self.sent), 1, self.sent)
+        self.assertIn("the login failed (ValueError: Non-base32 digit found)", self.sent[0])
+        self.assertIn("Check the broker secrets / TOTP", self.sent[0])
+
+    def test_the_brokers_words_are_scrubbed_of_secrets(self):
+        with mock.patch.object(config, "ANGEL_PASSWORD", "hunter2hunter2"):
+            self._login_fails(["scan_swing"], RuntimeError("Angel One login failed: bad value hunter2hunter2"))
+        self.assertEqual(len(self.sent), 1, self.sent)
+        self.assertNotIn("hunter2hunter2", self.sent[0])
+
+
 class EarlierPicksEndToEnd(E2EHarness, unittest.TestCase):
     """The whole run: the next evening the stocks picked yesterday come back as "EARLIER PICKS", and nothing is logged twice."""
 

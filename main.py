@@ -90,6 +90,25 @@ def _alert(text: str) -> None:
         pass
 
 
+def _login_failed(e: Exception, what: str) -> None:
+    """
+    Log why the broker login failed and send ONE short notice to Telegram that says which kind of failure it was (26 Dec 2026: a
+    time-out - Angel One not answering GitHub's machines at all - was reported as "check the broker secrets / TOTP", which sent the owner
+    looking at the wrong thing): the broker never answered, it answered "no", or the login broke before anything was sent.
+    """
+    from data.brokers.angelone_client import BrokerUnreachable
+
+    logger.error(f"Broker login failed: {_safe(e)}")
+    if isinstance(e, BrokerUnreachable):
+        _alert(f"⚠️ {what} could not start: Angel One did not answer ({_safe(e.last)}, {e.tries} tries). "
+               "This is not a password problem. The next scheduled scan will try again.")
+    elif str(e).startswith("Angel One login failed:"):
+        why = _safe(str(e).split(":", 1)[1].strip())[:120]
+        _alert(f"⚠️ {what} could not start: Angel One refused the login ({why}). Check the broker secrets / TOTP in the repo settings.")
+    else:
+        _alert(f"⚠️ {what} could not start: the login failed ({type(e).__name__}: {_safe(e)[:120]}). Check the broker secrets / TOTP in the repo settings.")
+
+
 # --------------------------------------------------------------------------- #
 # Small helpers
 # --------------------------------------------------------------------------- #
@@ -641,8 +660,7 @@ def cmd_scan(scan_mode: str, test_limit=None, source: str | None = None) -> int:
     try:
         store = _get_store()
     except Exception as e:  # noqa: BLE001
-        logger.error(f"Broker login failed: {_safe(e)}")
-        _alert(f"⚠️ The {scan_mode.upper()} scan could not start: Angel One login failed. Check the broker secrets / TOTP in the repo settings.")
+        _login_failed(e, f"The {scan_mode.upper()} scan")
         return 1
     ctx = fetch_phase(store, [scan_mode], test_limit, source, now0)
     return analyse(scan_mode, ctx, source)
@@ -663,8 +681,7 @@ def cmd_run_all(test_limit=None, source: str | None = None) -> int:
     try:
         store = _get_store()
     except Exception as e:  # noqa: BLE001
-        logger.error(f"Broker login failed: {_safe(e)}")
-        _alert("⚠️ The scans could not start: Angel One login failed. Check the broker secrets / TOTP in the repo settings.")
+        _login_failed(e, "The scans")
         return 1
     logger.info("⚡ Central data lake: downloading the market once for both scans...")
     ctx = fetch_phase(store, ["all"] if len(modes) > 1 else modes, test_limit, source, now0)

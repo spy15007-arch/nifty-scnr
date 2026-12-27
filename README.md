@@ -170,6 +170,8 @@ GitHub Actions workflows (all have a **Run workflow** button): **BTST Scan**, **
 
 Repository **secrets**: `ANGEL_API_KEY`, `ANGEL_CLIENT_ID`, `ANGEL_PASSWORD`, `ANGEL_TOTP_SECRET`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`. Never put them in code or commit them; the logs mask them.
 
+**If the Telegram notice says "Angel One did not answer"** the login server could not be reached from GitHub's machines (a time-out - no password or code was even checked, so the secrets are not the problem). The program tries the login 4 times over about 3 minutes, each time with a fresh code; the next scheduled scan tries again; and the run log lists what the server's name resolves to, whether a plain connection to each address opens and which public address the run comes from (`probe_host` in `data/brokers/angelone_client.py`), which is what to take to Angel One's SmartAPI forum. A notice that says Angel One **refused the login** (with its words) is the one that points at the secrets or the TOTP code. First seen 25-26 Dec 2026, when every scan from Fri 14:45 IST on stopped at the login with "connect timeout=7"; the retries cannot make Angel One answer a machine it is not answering.
+
 Locally: `python main.py scan_swing | scan_btst | run_all | market | calibrate | backtest` (needs the same environment variables). `python -m unittest discover tests` runs the self-contained tests (no network, no broker).
 
 ## Layout
