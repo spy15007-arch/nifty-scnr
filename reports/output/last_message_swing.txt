@@ -1,42 +1,40 @@
-📈 <b>SWING SCAN</b> · Thu 24 Dec · today's close
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.6% today · global supportive
-📊 <b>BREADTH</b> 42% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Mon 28 Dec · today's close
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty +0.1% today · global neutral
+📊 <b>BREADTH</b> 44% (stocks above their 50-day average) - mixed market
 
-<b>NO NEW PICK.</b> 496 stocks checked, 43 in a breakout setup, 32 passed the quality filter - all already on your list.
+<b>NO NEW PICK.</b> 496 stocks checked, 52 in a breakout setup, 33 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>MINDACORP</b> 👀 · Quality 51/100 · picked 23 Dec
-Buy at <b>836.80</b> · order valid 4 more sessions
-Profit marks 909.30 · 981.75 · 1,054.25
+<b>BIOCON</b> 👀 · Quality 54/100 · picked 23 Dec
+Buy at <b>438.10</b> · order valid 3 more sessions
+Profit marks 464.90 · 491.65 · 518.45
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>SYRMA</b> 💪 · Quality 92/100 · 12-mo +135%
-3.7% below its 50-day high (1,746.90)
-<b>CEMPRO</b> 💪 · Quality 62/100 · 12-mo +74%
-4.9% below its 50-day high (1,457.20)
-<b>MTARTECH</b> 💪 · Quality 90/100 · 12-mo +218%
-5.3% below its 50-day high (7,780.00)
-<b>CYIENT</b> · Quality 56/100 · 12-mo +30%
-4.5% below its 50-day high (1,543.00)
-<b>TITAN</b> · Quality 86/100 · 12-mo +22%
-5.5% below its 50-day high (5,056.60)
+<b>CEMPRO</b> 💪 · Quality 66/100 · 12-mo +73%
+5.7% below its 50-day high (1,457.20)
+<b>SHRIPISTON</b> · Quality 50/100 · 12-mo +51%
+4.2% below its 50-day high (4,828.00)
+<b>TITAN</b> · Quality 79/100 · 12-mo +22%
+5.2% below its 50-day high (5,056.60)
+<b>SOLARINDS</b> · Quality 82/100 · 12-mo +67%
+5.7% below its 50-day high (20,880.00)
+<b>ACE</b> · Quality 72/100 · 12-mo +43%
+5.9% below its 50-day high (1,407.00)
++1 more building up (all of them are in the dashboard)
 
 📒 <b>YOUR LIST</b>
-• <b>SRF</b> - sold at 2,459.26: trailing stop-loss hit (-1.0R, -4.8% after costs)
-• <b>BHEL</b> - buy order expired; no trade
-• <b>DATAPATTNS</b> - bought at 5,331.65 (buy order triggered)
-• <b>LAURUSLABS</b> - raise your stop-loss 2,457.17 → <b>2,486.77</b>
-• <b>ACUTAAS</b> - raise your stop-loss 3,585.04 → <b>3,596.93</b>
-• <b>SAILIFE</b> - raise your stop-loss 1,825.92 → <b>1,852.85</b>
-• <b>AETHER</b> - raise your stop-loss 1,637.46 → <b>1,675.83</b>
-• <b>STARHEALTH</b> - raise your stop-loss 544.74 → <b>547.39</b>
-• <b>BELRISE</b> - raise your stop-loss 247.43 → <b>256.03</b>
+• <b>CUPID</b> - sold at 386.92: trailing stop-loss hit (+0.1R, +0.6% after costs)
+• <b>HCLTECH</b> - sold at 1,385.26: trailing stop-loss hit (-0.9R, -6.2% after costs)
+• <b>ENRIN</b> - buy order expired; no trade
+• <b>ALKEM</b> - buy order expired; no trade
+• <b>DIVISLAB</b> - raise your stop-loss 11,187.51 → <b>11,209.14</b>
+• <b>PHOENIXLTD</b> - raise your stop-loss 1,977.93 → <b>2,023.23</b>
+• <b>STARHEALTH</b> - raise your stop-loss 547.39 → <b>555.05</b>
 
-<b>WAITING TO BUY (7)</b> - buy when the price rises to:
-BIOCON 438.10 · URBANCO 209.35
-JYOTICNC 1,225.35 · MINDACORP 836.80
-BALKRISIND 2,463.35 · ENRIN 3,520.25
-ALKEM 5,485.95
+<b>WAITING TO BUY (6)</b> - buy when the price rises to:
+RBLBANK 426.80 · BIOCON 438.10
+URBANCO 209.35 · JYOTICNC 1,225.35
+MINDACORP 836.80 · BALKRISIND 2,463.35
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
