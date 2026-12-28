@@ -1,18 +1,16 @@
-🌙 <b>BTST SCAN</b> · Thu 24 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -1.0% today · global supportive
-📊 <b>BREADTH</b> 46% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Mon 28 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty +0.2% today · global neutral
+📊 <b>BREADTH</b> 42% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (23 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (24 Dec close) with live quotes; breadth is as of that close
 
-<b>NO NEW PICK.</b> 150 stocks checked, 40 in a breakout setup, 36 passed the quality filter - all already on your list.
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>BHEL</b> 👀 · Quality 93/100 · picked 17 Dec
-Buy at <b>464.95</b> · order valid 1 more session
-Profit marks 496.70 · 528.40 · 560.15
-<b>MINDACORP</b> 👀 · Quality 56/100 · picked 23 Dec
-Buy at <b>836.80</b> · order valid 5 more sessions
-Profit marks 909.30 · 981.75 · 1,054.25
-<b>ALKEM</b> 👀 · Quality 53/100 · picked 18 Dec
-Buy at <b>5,485.95</b> · order valid 2 more sessions
-Profit marks 5,748.95 · 6,011.90 · 6,274.85
+<b>1. RBLBANK</b> 👀 About to break out (3.0% below the 50-day high) · Quality 85/100
+Buy at <b>426.80</b> · skip if it opens above 439.60
+Stop <b>397.30</b> (-6.9%) · trail 13.8%
+Profit marks 456.30 · 485.80 · 515.30
+near 52-wk high · 200-day trend rising · delivery ~47%
+
++31 more qualify but are already on your list.
