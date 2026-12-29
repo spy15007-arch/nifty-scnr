@@ -1,16 +1,12 @@
-🌙 <b>BTST SCAN</b> · Mon 28 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty +0.2% today · global neutral
-📊 <b>BREADTH</b> 42% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Tue 29 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🔴 <b>Mildly bearish</b> · Nifty -0.9% today · global hostile
+📊 <b>BREADTH</b> 44% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (24 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (28 Dec close) with live quotes; breadth is as of that close
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
+<b>NO NEW PICK.</b> 150 stocks checked, 37 in a breakout setup, 27 passed the quality filter - all already on your list.
 
-<b>1. RBLBANK</b> 👀 About to break out (3.0% below the 50-day high) · Quality 85/100
-Buy at <b>426.80</b> · skip if it opens above 439.60
-Stop <b>397.30</b> (-6.9%) · trail 13.8%
-Profit marks 456.30 · 485.80 · 515.30
-near 52-wk high · 200-day trend rising · delivery ~47%
-
-+31 more qualify but are already on your list.
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>BIOCON</b> 👀 · Quality 56/100 · picked 23 Dec
+Buy at <b>438.10</b> · order valid 3 more sessions
+Profit marks 464.90 · 491.65 · 518.45
