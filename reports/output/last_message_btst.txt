@@ -1,12 +1,19 @@
-🌙 <b>BTST SCAN</b> · Tue 29 Dec, 2:46 PM · live prices
-🧭 <b>MARKET:</b> 🔴 <b>Mildly bearish</b> · Nifty -0.9% today · global hostile
-📊 <b>BREADTH</b> 44% (stocks above their 50-day average) - mixed market
+🌙 <b>BTST SCAN</b> · Wed 30 Dec, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.7% today · global supportive
+📊 <b>BREADTH</b> 41% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (28 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (29 Dec close) with live quotes; breadth is as of that close
 
-<b>NO NEW PICK.</b> 150 stocks checked, 37 in a breakout setup, 27 passed the quality filter - all already on your list.
+<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>BIOCON</b> 👀 · Quality 56/100 · picked 23 Dec
-Buy at <b>438.10</b> · order valid 3 more sessions
-Profit marks 464.90 · 491.65 · 518.45
+<b>1. CPPLUS</b> 👀 About to break out (2.0% below the 50-day high) · Quality 68/100
+Buy at <b>4,712.95</b> · skip if it opens above 4,854.30
+Stop <b>4,275.60</b> (-9.3%) · trail 18.6%
+Profit marks 5,150.30 · 5,587.60 · 6,024.90
+💪 strong uptrend · strong 12-mo return · near 52-wk high · delivery ~46%
+⚠️ Already spiked 10% in 5 days - buy in continuation, not on a dip
+
++25 more qualify but are already on your list.
+
+<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>

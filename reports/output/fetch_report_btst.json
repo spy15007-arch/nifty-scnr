@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29 14:46 IST",
- "budget_s": 1117,
+ "at": "2026-12-30 14:46 IST",
+ "budget_s": 1127,
  "kind": "watchlist",
  "loaded": 150,
  "market_line_source": "^NSEI",
@@ -9,30 +9,30 @@
  "route": "quotes",
  "scan": "btst",
  "scored": 150,
- "seconds": 31,
+ "seconds": 28,
  "store": {
   "cooldowns": 0,
   "errors": [],
   "failed": 0,
-  "loaded": 5,
+  "loaded": 3,
   "no_data": [],
   "no_data_n": 0,
   "not_found": [],
   "not_found_n": 0,
   "not_reached": 0,
   "pace": {
-   "calls": 7,
-   "rate_limited": 2,
-   "refused": 2,
-   "slowed_calls": 2,
-   "slowest_calls": 2,
+   "calls": 6,
+   "rate_limited": 3,
+   "refused": 3,
+   "slowed_calls": 3,
+   "slowest_calls": 3,
    "wait_now_s": 2.5
   },
   "recovered": 0,
   "refused": [],
   "refused_n": 0,
-  "requested": 5,
-  "seconds": 16,
+  "requested": 3,
+  "seconds": 17,
   "stopped": ""
  }
 }
