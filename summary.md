@@ -1,4 +1,67 @@
 <!-- scan-section -->
+# 📈 Swing scan - Thu 31 Dec 2026, 4:54 PM IST
+
+*Based on the close of Thu 31 Dec 2026*
+
+**Market:** 🧭 🟢 Mildly bullish · Nifty +0.7% today · global neutral
+
+**Breadth:** 41% of liquid stocks are above their 50-day average (mixed)
+
+*Funnel: 496 stocks checked → 2 fresh breakouts + 51 about to break → 40 in the top half by quality → 3 listed, 37 already on the list*
+
+| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
+| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
+| 1 | **BAJAJ-AUTO** | 👀 About to break out (3.0% below the 50-day high) | 66 | Buy at 11,195.35 (GTT / stop-limit buy order; skip if it opens above 11,531.20) | 10,572.90 (-5.6%) | 11.1% | 55% |
+| 2 | **ENGINERSIN** | 👀 About to break out (2.5% below the 50-day high) | 51 | Buy at 348.10 (GTT / stop-limit buy order; skip if it opens above 358.50) | 315.50 (-9.4%) | 18.7% | 34% |
+| 3 | **KIMS** | 👀 About to break out (1.9% below the 50-day high) | 50 | Buy at 809.50 (GTT / stop-limit buy order; skip if it opens above 833.75) | 750.35 (-7.3%) | 14.6% | 59% |
+
+*💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
+
+Already on your list (not repeated): 360ONE, ABB, APOLLOHOSP, AUROPHARMA, COFORGE, CRAFTSMAN, DIVISLAB, EICHERMOT, ETERNAL, FORTIS, GLENMARK, GROWW, HONASA, INDHOTEL, INDUSINDBK, IOC, JYOTICNC, KOTAKBANK, KPRMILL, M&M
+
+**Building up, near a breakout** (watch only - no order yet): strong stocks 3%-6% below their 50-day high; one joins the picks when it gets within 3% of that high.
+
+| Stock | Quality | Below its 50-day high | 50-day high | 12-month return |
+| :-- | :-: | :-: | --: | :-: |
+| **MTARTECH** 💪 | 95 | 4.2% | 7,500.00 | +196% |
+| **ACE** | 56 | 3.4% | 1,407.00 | +40% |
+
+## Trades already on your list
+
+YOUR LIST
+• ASAHIINDIA - sold at 1,124.49: stop-loss hit (-1.0R, -7.5% after costs)
+• LTTS - sold at 4,310.24: stop-loss hit (-1.1R, -7.0% after costs)
+• URBANCO - buy order expired; no trade
+• JYOTICNC - bought at 1,225.35 (buy order triggered)
+
+BOUGHT, NOT SOLD YET (102) - sell if the price falls to:
+BIOCON 411.33 · DATAPATTNS 4,753.39
+JYOTICNC 1,107.85 · MINDACORP 764.33
+AEGISLOG 1,368.14 · MAXHEALTH 1,042.99
+BELRISE 256.03 · MEDANTA 1,415.79
+ASTERDM 745.86 · SUNPHARMA 1,965.04
+PIDILITIND 1,537.72 · ZYDUSLIFE 1,189.18
+INDUSINDBK 926.27 · NEULANDLAB 21,507.72
+MOTILALOFS 1,173.56 · ABBOTINDIA 26,348.18
+INOXINDIA 2,206.07 · ABB 6,927.95
+LUPIN 2,041.11 · HAL 5,051.90
+HINDUNILVR 2,059.65 · RUBICON 1,715.73
+RKFORGE 751.84 · AETHER 1,723.52
+...and 78 more in the dashboard
+
+WAITING TO BUY (8) - buy when the price rises to:
+FORTIS 933.90 · CPPLUS 4,712.95
+SYRMA 1,743.50 · KALYANKJIL 735.50
+LENSKART 764.30 · GRASIM 3,256.50
+SOLARINDS 20,921.80 · RBLBANK 426.80
+
+---
+*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
+
+*Record since 21 Oct: 45 sold, 4% won, average -0.96R (-6.7% per trade after costs)
+Open now: 73 of 102 up, average +6.9% after costs (not final)*
+
+<!-- scan-section -->
 # 🌙 BTST scan - Thu 31 Dec 2026, 2:47 PM IST
 
 *Live prices at 2:47 PM IST (today's volume projected to a full day)*
@@ -1057,40 +1120,6 @@ Open now: 79 of 111 up, average +5.5% after costs (not final)*
 | 2 | **BELRISE** | 👀 About to break out (2.7% below the 50-day high) | 51 | Buy at 251.80 (GTT / stop-limit buy order; skip if it opens above 259.35) | 235.25 (-6.6%) | 13.1% | 39% |
 
 Already on your list (not repeated): ATHERENERG, LT, SUNPHARMA, GRANULES, INDIGO, CIPLA, MARICO, BEL, MANKIND, GLENMARK, APOLLOHOSP, COFORGE, DLF, INOXINDIA, EICHERMOT, ZYDUSLIFE, DELHIVERY, ANURAS, LICI, NAVINFLUOR
-
----
-*Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
-
-*Record since 21 Oct: 26 sold, 0% won, average -1.05R (-7.3% per trade after costs) - too few to judge yet (need 30+)
-Open now: 86 of 113 up, average +6.0% after costs (not final)*
-
-<!-- scan-section -->
-# 🌙 BTST scan - Wed 16 Dec 2026, 9:29 AM IST
-
-*Live prices at 9:29 AM IST (today's volume projected to a full day)*
-
-**Market:** 🧭 🟢 Bullish · Nifty -0.4% today · global neutral
-
-**Breadth:** 57% of liquid stocks are above their 50-day average (mixed)
-
-*Quick check of last night's 150-stock watchlist (15 Dec close) with live quotes; breadth is as of that close*
-
-*Funnel: 150 stocks checked → 1 fresh breakouts + 65 about to break → 59 in the top half by quality → 1 listed, 58 already on the list*
-
-| # | Stock | Setup | Quality | Buy | Stop-loss | Trailing stop-loss (% below highest close) | Delivery % (20-day avg) |
-| :-: | :-- | :-- | :-: | :-- | :-: | :-: | :-: |
-| 1 | **MAXHEALTH** | 👀 About to break out (0.7% below the 50-day high) | 57 | Buy at 1,117.65 (GTT / stop-limit buy order; skip if it opens above 1,151.15) | 1,041.60 (-6.8%) | 13.6% | 50% |
-
-*💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first*
-
-**Earlier picks, still strong** (picked before, order still waiting - no new order):
-
-- **KALYANKJIL** 💪 - picked 2026-12-09, buy at 730.85 (order still waiting, valid 1 more session), quality 56/100, profit marks 806.70 · 882.50 · 958.30
-- **LICI** - picked 2026-12-14, buy at 420.75 (order still waiting, valid 4 more sessions), quality 91/100, profit marks 440.15 · 459.50 · 478.85
-- **GRANULES** - picked 2026-12-15, buy at 864.45 (order still waiting, valid 5 more sessions), quality 79/100, profit marks 913.35 · 962.20 · 1,011.10
-- **ANURAS** - picked 2026-12-11, buy at 1,440.90 (order still waiting, valid 3 more sessions), quality 66/100, profit marks 1,514.95 · 1,588.95 · 1,663.00
-
-Already on your list (not repeated): ATHERENERG, LT, SUNPHARMA, LAURUSLABS, GRANULES, INDIGO, DIVISLAB, CIPLA, MARICO, BEL, MANKIND, GLENMARK, APOLLOHOSP, COFORGE, DLF, INOXINDIA, EICHERMOT, ZYDUSLIFE, DELHIVERY, ANURAS
 
 ---
 *Ranked shortlist, not a guarantee. Quality is a filter (top half of liquid stocks), not a ladder: a higher number did not mean a better result in the back-test. Risk at most 1% of capital per trade (half in a weak market) and sell only when the stop-loss is hit - it trails up behind the price. Back-test 2019-2026: about 4 trades in 10 won and a few big winners paid for the many small stop-loss exits; 2019-23 was strong, 2024-26 was about break-even after costs. Judge it over 30+ trades.*
