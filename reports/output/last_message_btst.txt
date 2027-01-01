@@ -1,23 +1,19 @@
-🌙 <b>BTST SCAN</b> · Thu 31 Dec, 2:47 PM · live prices
-🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty +0.4% today · global neutral
-📊 <b>BREADTH</b> 37% (stocks above their 50-day average) - <b>weak market: half size</b>
+🌙 <b>BTST SCAN</b> · Fri 01 Jan, 2:46 PM · live prices
+🧭 <b>MARKET:</b> 🟡 <b>Sideways / mixed</b> · Nifty -0.1% today · global neutral
+📊 <b>BREADTH</b> 41% (stocks above their 50-day average) - mixed market
 
-ℹ️ Quick check of last night's 150-stock watchlist (30 Dec close) with live quotes; breadth is as of that close
+ℹ️ Quick check of last night's 150-stock watchlist (31 Dec close) with live quotes; breadth is as of that close
+
+<b>NO NEW PICK.</b> 150 stocks checked, 36 in a breakout setup, 34 passed the quality filter - all already on your list.
 
 ⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
-<b>URBANCO</b> 👀 💪 · Quality 64/100 · picked 23 Dec
-Buy at <b>209.35</b> · order valid 1 more session
-Profit marks 230.50 · 251.65 · 272.80
-
-<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
-Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
-
-<b>1. FORTIS</b> 👀 About to break out (2.8% below the 50-day high) · Quality 52/100
-Buy at <b>933.90</b> · skip if it opens above 961.90
-Stop <b>870.30</b> (-6.8%) · trail 13.6%
-Profit marks 997.50 · 1,061.10 · 1,124.65
-near 52-wk high · very liquid · delivery ~47%
-
-+23 more qualify but are already on your list.
-
-<i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
+<b>SOLARINDS</b> 👀 · Quality 68/100 · picked 30 Dec
+Buy at <b>20,921.80</b> · order valid 4 more sessions
+Profit marks 22,306.35 · 23,690.90 · 25,075.40
+<b>BAJAJ-AUTO</b> 👀 · Quality 67/100 · picked 31 Dec
+Buy at <b>11,195.35</b> · order valid 5 more sessions
+Profit marks 11,817.80 · 12,440.25 · 13,062.70
+<b>ENGINERSIN</b> 👀 · Quality 53/100 · picked 31 Dec
+Buy at <b>348.10</b> · order valid 5 more sessions
+Profit marks 380.70 · 413.30 · 445.90
++1 more earlier pick also still qualifies (on your list)
