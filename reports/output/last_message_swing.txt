@@ -1,55 +1,60 @@
-📈 <b>SWING SCAN</b> · Thu 31 Dec · today's close
-🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty +0.7% today · global neutral
-📊 <b>BREADTH</b> 41% (stocks above their 50-day average) - mixed market
+📈 <b>SWING SCAN</b> · Fri 01 Jan · today's close
+🧭 <b>MARKET:</b> 🟢 <b>Mildly bullish</b> · Nifty +0.4% today · global neutral
+📊 <b>BREADTH</b> 40% (stocks above their 50-day average) - <b>weak market: half size</b>
 
-<b>PLACE THESE BUY ORDERS</b> (valid 5 sessions)
+⭐ <b>EARLIER PICKS, STILL STRONG</b> (picked before, order still waiting - no new order)
+<b>SOLARINDS</b> 👀 · Quality 70/100 · picked 30 Dec
+Buy at <b>20,921.80</b> · order valid 3 more sessions
+Profit marks 22,306.35 · 23,690.90 · 25,075.40
+<b>BAJAJ-AUTO</b> 👀 · Quality 70/100 · picked 31 Dec
+Buy at <b>11,195.35</b> · order valid 4 more sessions
+Profit marks 11,817.80 · 12,440.25 · 13,062.70
+<b>ENGINERSIN</b> 👀 · Quality 56/100 · picked 31 Dec
+Buy at <b>348.10</b> · order valid 4 more sessions
+Profit marks 380.70 · 413.30 · 445.90
+
+<b>NEW · PLACE THESE BUY ORDERS</b> (valid 5 sessions)
 Set each as a GTT / stop-limit order: it buys only if the price rises to its "Buy at" price.
 
-<b>1. BAJAJ-AUTO</b> 👀 About to break out (3.0% below the 50-day high) · Quality 66/100 · Auto
-Buy at <b>11,195.35</b> · skip if it opens above 11,531.20
-Stop <b>10,572.90</b> (-5.6%) · trail 11.1%
-Profit marks 11,817.80 · 12,440.25 · 13,062.70
-very liquid · low volatility · delivery ~55%
-⚠️ Already spiked 5% in 5 days - buy in continuation, not on a dip
-
-<b>2. ENGINERSIN</b> 👀 About to break out (2.5% below the 50-day high) · Quality 51/100
-Buy at <b>348.10</b> · skip if it opens above 358.50
-Stop <b>315.50</b> (-9.4%) · trail 18.7%
-Profit marks 380.70 · 413.30 · 445.90
-strong 12-mo return · near 52-wk high · delivery ~34%
+<b>1. SHRIPISTON</b> 👀 About to break out (2.5% below the 50-day high) · Quality 53/100
+Buy at <b>4,849.70</b> · skip if it opens above 4,995.15
+Stop <b>4,371.55</b> (-9.9%) · trail 19.7%
+Profit marks 5,327.85 · 5,805.95 · 6,284.05
+near 52-wk high · strong 12-mo return · delivery ~49%
 ⚠️ 200-day trend rising, but already spiked 4% in 5 days - buy in continuation, not on a dip
 
-<b>3. KIMS</b> 👀 About to break out (1.9% below the 50-day high) · Quality 50/100 · Healthcare
-Buy at <b>809.50</b> · skip if it opens above 833.75
-Stop <b>750.35</b> (-7.3%) · trail 14.6%
-Profit marks 868.65 · 927.80 · 986.95
-near 52-wk high · strong 12-mo return · delivery ~59%
-
-+37 more qualify but are already on your list.
++29 more qualify but are already on your list.
 
 🔭 <b>BUILDING UP</b> (watch only - no order yet)
 Strong stocks 3%-6% below their 50-day high. One joins the picks when it gets within 3% of that high.
-<b>MTARTECH</b> 💪 · Quality 95/100 · 12-mo +196%
-4.2% below its 50-day high (7,500.00)
-<b>ACE</b> · Quality 56/100 · 12-mo +40%
-3.4% below its 50-day high (1,407.00)
+<b>MTARTECH</b> 💪 · Quality 97/100 · 12-mo +189%
+5.6% below its 50-day high (7,500.00)
+<b>GLAXO</b> · Quality 53/100 · 12-mo +16%
+4.5% below its 50-day high (3,020.00)
+<b>VIJAYA</b> · Quality 78/100 · 12-mo +53%
+5.1% below its 50-day high (1,663.20)
+<b>ACE</b> · Quality 64/100 · 12-mo +39%
+5.1% below its 50-day high (1,407.00)
+<b>AEGISVOPAK</b> · Quality 58/100 · 12-mo +27%
+5.4% below its 50-day high (332.85)
 
 📒 <b>YOUR LIST</b>
-• <b>ASAHIINDIA</b> - sold at 1,124.49: stop-loss hit (-1.0R, -7.5% after costs)
-• <b>LTTS</b> - sold at 4,310.24: stop-loss hit (-1.1R, -7.0% after costs)
-• <b>URBANCO</b> - buy order expired; no trade
-• <b>JYOTICNC</b> - bought at 1,225.35 (buy order triggered)
-• <b>INDHOTEL</b> - raise your stop-loss 802.84 → <b>806.59</b>
-• <b>NYKAA</b> - raise your stop-loss 322.51 → <b>323.01</b>
-• <b>ETERNAL</b> - raise your stop-loss 347.96 → <b>350.91</b>
-• <b>PHOENIXLTD</b> - raise your stop-loss 2,037.91 → <b>2,048.26</b>
-• <b>HONASA</b> - raise your stop-loss 480.12 → <b>484.83</b>
-• <b>MEESHO</b> - raise your stop-loss 224.54 → <b>227.15</b>
+• <b>SBILIFE</b> - sold at 1,699.56: stop-loss hit (-1.1R, -6.1% after costs)
+• <b>DELHIVERY</b> - sold at 433.41: stop-loss hit (-1.0R, -7.5% after costs)
+• <b>NYKAA</b> - raise your stop-loss 323.01 → <b>325.23</b>
+• <b>ETERNAL</b> - raise your stop-loss 350.91 → <b>351.71</b>
+• <b>HONASA</b> - raise your stop-loss 484.83 → <b>503.82</b>
+• <b>MEESHO</b> - raise your stop-loss 227.15 → <b>236.31</b>
+• <b>EICHERMOT</b> - raise your stop-loss 7,436.18 → <b>7,675.74</b>
+• <b>RKFORGE</b> - raise your stop-loss 751.84 → <b>763.30</b>
+• <b>STARHEALTH</b> - raise your stop-loss 556.07 → <b>556.54</b>
 
-<b>WAITING TO BUY (8)</b> - buy when the price rises to:
-FORTIS 933.90 · CPPLUS 4,712.95
-SYRMA 1,743.50 · KALYANKJIL 735.50
-LENSKART 764.30 · GRASIM 3,256.50
-SOLARINDS 20,921.80 · RBLBANK 426.80
+<b>WAITING TO BUY (11)</b> - buy when the price rises to:
+FORTIS 933.90 · BAJAJ-AUTO 11,195.35
+ENGINERSIN 348.10 · KIMS 809.50
+CPPLUS 4,712.95 · SYRMA 1,743.50
+KALYANKJIL 735.50 · LENSKART 764.30
+GRASIM 3,256.50 · SOLARINDS 20,921.80
+RBLBANK 426.80
 
 <i>💪 strong uptrend = the 200-day average is up 5%+ in a month; these are listed first</i>
